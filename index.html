@@ -1,1 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROPERTY AND LAND LAW REVIEWER BY PCGNG</title>
+  <style>
+    :root {
+      --bg-canvas: #070b13;
+      --pane-dark: #0d1524;
+      --border-line: #1c2a3f;
+      --accent-yellow: #f59e0b;
+      --accent-cyan: #38bdf8;
+      --accent-pink: #f472b6;
+      --cream-card: #f8f6f0;
+      --cream-text: #1a1a1a;
+      --text-main: #f1f5f9;
+      --text-muted: #8492a6;
+      --read-green: #34d399;
+      --bookmark-blue: #38bdf8;
+      --pin-red: #ef4444;
+    }
 
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Header Bar */
+    header {
+      background-color: #0b111c;
+      border-bottom: 1px solid var(--border-line);
+      padding: 0 20px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .app-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent-pink);
+    }
+    .badge-mode {
+      font-size: 0.93rem;
+      color: #34d399;
+      border: 1px solid #059669;
+      background: rgba(5, 150, 105, 0.15);
+      padding: 3px 10px;
+      border-radius: 14px;
+      font-weight: 700;
+    }
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-postit {
+      background: #fef08a;
+      color: #422006;
+      font-weight: 700;
+      font-size: 1.02rem;
+      padding: 7px 14px;
+      border: 1px solid #eab308;
+      border-radius: 5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-postit:hover {
+      background: #fde047;
+    }
+    .btn-print {
+      background: var(--accent-yellow);
+      color: #000;
+      font-weight: 700;
+      font-size: 1.02rem;
+      padding: 7px 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* 3-Pane Workspace Grid */
+    .reviewer-workspace {
+      display: grid;
+      grid-template-columns: 390px 1.15fr 1.35fr;
+      gap: 14px;
+      padding: 14px;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .pane-card {
+      background: var(--pane-dark);
+      border: 1px solid var(--border-line);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .pane-titlebar {
+      height: 48px;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-line);
+      background: rgba(11, 17, 28, 0.85);
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+      gap: 8px;
+    }
+
+    .pane-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .pane-content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+    }
+
+    /* Tree Header Toggle Controls */
+    .btn-tree-toggle {
+      background: transparent;
+      border: 1px solid var(--border-line);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+      text-transform: none;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn-tree-toggle:hover {
+      color: #fff;
+      border-color: #64748b;
+    }
+    .btn-jump-bookmark {
+      color: var(--bookmark-blue);
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+    .btn-jump-bookmark:hover:not(:disabled) {
+      background: rgba(56, 189, 248, 0.15);
+      border-color: var(--bookmark-blue);
+      color: #fff;
+    }
+    .btn-jump-bookmark:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      color: var(--text-muted);
+      border-color: var(--border-line);
+    }
+
+    /* Column 1: Collapsible Tree Styles */
+    .module-group { 
+      margin-bottom: 14px;
+      border-bottom: 1px solid rgba(30, 41, 59, 0.5);
+      padding-bottom: 8px;
+    }
+    
+    .module-header {
+      font-size: 1.10rem;
+      font-weight: 700;
+      color: var(--accent-yellow);
+      padding: 6px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+      transition: background 0.15s ease;
+    }
+    .module-header:hover {
+      background: rgba(245, 158, 11, 0.12);
+    }
+    .module-header-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.35;
+    }
+    .module-toggle-arrow {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .module-subtopics {
+      margin-top: 6px;
+      margin-left: 6px;
+      display: block;
+    }
+    .module-subtopics.collapsed {
+      display: none;
+    }
+
+    /* Subtopic Row with Bookmark */
+    .subtopic-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 7px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 3px;
+      border-left: 3px solid transparent;
+      transition: background 0.15s ease;
+    }
+    .subtopic-row:hover, .subtopic-row.active {
+      background: rgba(56, 189, 248, 0.15);
+    }
+    .subtopic-row.active .subtopic-label {
+      font-weight: 700;
+    }
+    .subtopic-row.bookmarked-item {
+      border-left: 3px solid var(--bookmark-blue);
+      background: rgba(56, 189, 248, 0.10);
+    }
+    .subtopic-label {
+      flex: 1;
+      font-size: 1.08rem;
+      color: var(--accent-cyan);
+      line-height: 1.35;
+      word-break: break-word;
+    }
+    .subtopic-row.read-subtopic .subtopic-label {
+      color: var(--read-green);
+      opacity: 0.9;
+    }
+
+    .case-tree-list {
+      list-style: none;
+      margin-left: 14px;
+      margin-top: 4px;
+      margin-bottom: 8px;
+    }
+    .case-tree-item {
+      font-size: 1.00rem;
+      color: #94a3b8;
+      padding: 5px 8px;
+      border-radius: 5px;
+      cursor: pointer;
+      line-height: 1.35;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+      border-left: 3px solid transparent;
+      transition: background 0.15s ease;
+    }
+    .case-tree-item:hover, .case-tree-item.active {
+      color: var(--accent-pink);
+      background: rgba(244, 114, 182, 0.18);
+      font-weight: 600;
+    }
+    .case-tree-item.read-case {
+      color: #6ee7b7;
+      opacity: 0.88;
+    }
+    .case-tree-item.read-case:hover {
+      color: #a7f3d0;
+    }
+    .case-tree-item.bookmarked-item {
+      border-left: 3px solid var(--bookmark-blue);
+      background: rgba(56, 189, 248, 0.12);
+    }
+
+    .case-title-label {
+      flex: 1;
+      word-break: break-word;
+    }
+
+    /* Pin, Star & Bookmark Icon Controls inside Syllabus */
+    .item-markers {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .marker-btn {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      font-size: 1.05rem;
+      line-height: 1;
+      padding: 2px 3px;
+      border-radius: 3px;
+      color: #475569;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.12s ease, color 0.15s ease;
+    }
+    .marker-btn:hover {
+      transform: scale(1.2);
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .marker-btn.has-note {
+      color: var(--pin-red);
+      filter: drop-shadow(0 0 4px rgba(239, 68, 68, 0.7));
+    }
+    .marker-btn.has-note svg {
+      fill: var(--pin-red);
+    }
+    .marker-btn.starred {
+      color: var(--accent-yellow);
+      text-shadow: 0 0 6px rgba(245, 158, 11, 0.45);
+    }
+    .marker-btn.bookmarked {
+      color: var(--bookmark-blue);
+      filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.65));
+    }
+    .marker-btn.bookmarked svg {
+      fill: var(--bookmark-blue);
+    }
+
+    /* Column 2: Overview (Parchment Card & Embedded PDF Viewer) */
+    .overview-container {
+      background-color: #0b111c;
+      padding: 12px;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .parchment-sheet {
+      background: var(--cream-card);
+      color: var(--cream-text);
+      height: 100%;
+      border-radius: 8px;
+      padding: 28px;
+      overflow-y: auto;
+      font-size: 1.35rem;
+      line-height: 1.75;
+      white-space: pre-wrap;
+      word-break: break-word;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+    .parchment-sheet strong {
+      font-weight: 800;
+      color: #000;
+    }
+    .parchment-sheet em {
+      font-style: italic;
+    }
+
+    /* Embedded PDF Frame */
+    .pdf-viewer-frame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 8px;
+      background: #1e293b;
+    }
+
+    /* Subtopic Divider (---) */
+    .subtopic-divider {
+      border: 0;
+      height: 2px;
+      background: linear-gradient(to right, #cbd5e1, #94a3b8, #cbd5e1);
+      margin: 26px 0 22px 0;
+    }
+
+    /* Bullet Lists in Overview */
+    .overview-bullet {
+      margin-left: 24px;
+      text-indent: -16px;
+      margin-bottom: 6px;
+    }
+    .overview-sub-bullet {
+      margin-left: 44px;
+      text-indent: -16px;
+      margin-bottom: 6px;
+    }
+
+    /* Article Highlighter (Active ONLY at the start of lines in Middle Pane) */
+    .article-badge {
+      color: #0369a1; 
+      background-color: #fce7f3;
+      border: 1px solid #fbcfe8;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 800;
+      display: inline-block;
+      line-height: 1.35;
+      text-indent: 0;
+    }
+
+    /* Column 3: Case Digest */
+    .digest-path {
+      font-size: 1.02rem;
+      color: var(--accent-yellow);
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .case-headline {
+      font-family: Georgia, serif;
+      font-size: 2.02rem;
+      font-weight: 700;
+      color: var(--accent-pink);
+      margin-bottom: 22px;
+      line-height: 1.35;
+    }
+
+    /* Section Headings with Distinct Separator Line */
+    .badge-label {
+      font-size: 1.10rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .color-doctrines { color: #f97316; }
+    .color-facts     { color: #f59e0b; }
+    .color-issue     { color: #ec4899; }
+    .color-held      { color: #10b981; }
+    .color-ratio     { color: #38bdf8; }
+    .color-fallo     { color: #a78bfa; }
+
+    .digest-block {
+      margin-bottom: 24px;
+      font-size: 1.28rem;
+      color: #cbd5e1;
+      line-height: 1.75;
+      white-space: pre-wrap;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+    .digest-block strong {
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .digest-block em {
+      font-style: italic;
+      color: #e2e8f0;
+    }
+
+    .btn-pane-action {
+      background: transparent;
+      border: 1px solid var(--border-line);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-transform: none;
+      white-space: nowrap;
+    }
+    .btn-pane-action:hover { color: #fff; border-color: #64748b; }
+    .btn-pane-action:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      border-color: var(--border-line);
+      color: var(--text-muted);
+    }
+    
+    .btn-read-toggle.is-read {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: #059669;
+      color: #34d399;
+    }
+
+    .btn-pdf-toggle {
+      color: var(--accent-pink);
+      border-color: rgba(244, 114, 182, 0.35);
+    }
+    .btn-pdf-toggle:hover:not(:disabled) {
+      background: rgba(244, 114, 182, 0.15);
+      border-color: var(--accent-pink);
+      color: #fff;
+    }
+    .btn-pdf-toggle.active-pdf {
+      background: rgba(244, 114, 182, 0.25);
+      border-color: var(--accent-pink);
+      color: #fff;
+    }
+
+    .btn-pdf-newtab {
+      color: #c084fc;
+      border-color: rgba(192, 132, 252, 0.35);
+    }
+    .btn-pdf-newtab:hover:not(:disabled) {
+      background: rgba(192, 132, 252, 0.15);
+      border-color: #c084fc;
+      color: #fff;
+    }
+
+    .btn-next-case {
+      color: var(--accent-cyan);
+      border-color: rgba(56, 189, 248, 0.3);
+    }
+    .btn-next-case:hover:not(:disabled) {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: var(--accent-cyan);
+      color: #fff;
+    }
+
+    /* Floating Post-It Sticky Note */
+    .postit-window {
+      position: fixed;
+      top: 75px;
+      right: 28px;
+      width: 390px;
+      min-width: 280px;
+      min-height: 250px;
+      height: 370px;
+      background: #fef08a;
+      color: #422006;
+      border: 2px solid #eab308;
+      border-radius: 8px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+      display: none;
+      flex-direction: column;
+      z-index: 9999;
+      resize: both;
+      overflow: hidden;
+    }
+    .postit-window.open {
+      display: flex;
+    }
+    .postit-header {
+      background: #fde047;
+      padding: 8px 12px;
+      cursor: move;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #eab308;
+      user-select: none;
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+    .postit-mode-bar {
+      background: #fef9c3;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px dashed #ca8a04;
+      font-size: 0.78rem;
+      gap: 4px;
+    }
+    .postit-tab-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .postit-tab {
+      background: transparent;
+      border: 1px solid #ca8a04;
+      color: #713f12;
+      padding: 2px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.74rem;
+    }
+    .postit-tab.active {
+      background: #ca8a04;
+      color: #fff;
+    }
+    .postit-context-label {
+      padding: 6px 12px 0 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #854d0e;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .postit-textarea {
+      flex: 1;
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      padding: 10px 12px;
+      font-family: "Comic Sans MS", "Segoe Print", "Segoe UI", sans-serif;
+      font-size: 1.02rem;
+      line-height: 1.55;
+      color: #271504;
+      resize: none;
+    }
+    .postit-footer {
+      background: #fef9c3;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid #fde047;
+      font-size: 0.75rem;
+      color: #854d0e;
+    }
+    .postit-btn-small {
+      background: #eab308;
+      color: #422006;
+      border: none;
+      border-radius: 3px;
+      padding: 2px 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.75rem;
+    }
+    .postit-btn-small:hover {
+      background: #ca8a04;
+      color: #fff;
+    }
+    .postit-close {
+      background: transparent;
+      border: none;
+      color: #713f12;
+      font-weight: 900;
+      font-size: 1.1rem;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0 4px;
+    }
+    .postit-close:hover {
+      color: #dc2626;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand-group">
+      <div class="app-title">⚖️ PROPERTY AND LAND LAW REVIEWER BY PCGNG</div>
+      <div class="badge-mode">3-PANE SYLLABUS VIEW</div>
+    </div>
+    <div class="header-controls">
+      <button class="btn-postit" id="btnTogglePostit">📌 Post-It Note</button>
+      <button class="btn-print" onclick="window.print()">Print / PDF</button>
+    </div>
+  </header>
+
+  <!-- Floating Post-It Sticky Note -->
+  <div class="postit-window" id="postitWindow">
+    <div class="postit-header" id="postitDragHandle">
+      <span>📌 STUDY POST-IT NOTE</span>
+      <button class="postit-close" id="btnClosePostit" title="Close note">✕</button>
+    </div>
+    <div class="postit-mode-bar">
+      <div class="postit-tab-group">
+        <button class="postit-tab active" id="tabCaseNote">Current Case</button>
+        <button class="postit-tab" id="tabTopicNote">Current Topic</button>
+        <button class="postit-tab" id="tabGlobalNote">Scratchpad</button>
+      </div>
+      <span id="postitSaveStatus">Saved</span>
+    </div>
+    <div class="postit-context-label" id="postitContextLabel">Case: None selected</div>
+    <textarea class="postit-textarea" id="postitTextarea" placeholder="Type your case notes, doctrine takeaways, or codal mnemonics here..."></textarea>
+    <div class="postit-footer">
+      <span>Auto-saved locally</span>
+      <button class="postit-btn-small" id="btnExportNotes">Export All (.txt)</button>
+    </div>
+  </div>
+
+  <main class="reviewer-workspace">
+    <!-- Col 1: Left Pane (Syllabus Hierarchy) -->
+    <section class="pane-card">
+      <div class="pane-titlebar">
+        <span>📁 Syllabus</span>
+        <div class="pane-actions">
+          <button class="btn-tree-toggle btn-jump-bookmark" id="btnJumpBookmark" title="Jump to bookmarked position">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+            Bookmark
+          </button>
+          <button class="btn-tree-toggle" id="btnToggleAll">Collapse All</button>
+        </div>
+      </div>
+      <div class="pane-content" id="syllabusTree">Loading syllabus...</div>
+    </section>
+
+    <!-- Col 2: Middle Pane (Topic Overview, Inline PDF Toggle, & Open in New Tab) -->
+    <section class="pane-card">
+      <div class="pane-titlebar">
+        <span style="white-space: nowrap;">• Overview</span>
+        <span style="color: var(--accent-yellow); font-size: 0.90rem; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" id="activeSubtopicLabel">OUTLINE</span>
+        <div class="pane-actions">
+          <button class="btn-pane-action btn-pdf-toggle" id="btnTogglePdf" title="Toggle inline PDF viewer inside this pane">📄 View PDF</button>
+          <button class="btn-pane-action btn-pdf-newtab" id="btnOpenPdfTab" title="Open subtopic PDF in a new browser tab">↗ New Tab</button>
+          <button class="btn-pane-action btn-read-toggle" id="btnMarkOverviewRead">Mark as Read</button>
+        </div>
+      </div>
+      <div class="overview-container" id="overviewContainer">
+        <div class="parchment-sheet" id="overviewDisplay">
+          Select a topic or subtopic from the syllabus tree on the left.
+        </div>
+      </div>
+    </section>
+
+    <!-- Col 3: Right Pane (Case Digest) -->
+    <section class="pane-card">
+      <div class="pane-titlebar">
+        <span># Case Digest</span>
+        <div class="pane-actions">
+          <button class="btn-pane-action btn-read-toggle" id="btnMarkRead">Mark as Read</button>
+          <button class="btn-pane-action btn-next-case" id="btnNextCase">Next Case ⏭</button>
+          <button class="btn-pane-action" id="btnCopyRatio">Copy Ratio</button>
+        </div>
+      </div>
+      <div class="pane-content" id="digestDisplay">
+        <p style="color: var(--text-muted); font-size: 1.25rem;">Select any case from the syllabus to view its digest.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let currentSyllabus = [];
+    let currentRatioText = "";
+    let currentCaseItem = null;
+    let currentSubtopicItem = null;
+    let currentCaseIndex = -1;
+    let flattenedCases = [];
+    let flattenedSubtopics = [];
+    let allCollapsed = false;
+    let isPdfMode = false;
+    let postitMode = 'case'; // 'case', 'topic', or 'global'
+
+    const BOOKMARK_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>`;
+    const PIN_SVG = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v5"></path><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"></path></svg>`;
+
+    /* --- LocalStorage Helpers (Unique to Property & Land Law) --- */
+    function getReadCases() {
+      try {
+        const stored = localStorage.getItem('prop_read_cases');
+        return stored ? new Set(JSON.parse(stored)) : new Set();
+      } catch (e) { return new Set(); }
+    }
+    function saveReadCases(set) {
+      localStorage.setItem('prop_read_cases', JSON.stringify([...set]));
+    }
+
+    function getReadSubtopics() {
+      try {
+        const stored = localStorage.getItem('prop_read_subtopics');
+        return stored ? new Set(JSON.parse(stored)) : new Set();
+      } catch (e) { return new Set(); }
+    }
+    function saveReadSubtopics(set) {
+      localStorage.setItem('prop_read_subtopics', JSON.stringify([...set]));
+    }
+
+    function getStarredCases() {
+      try {
+        const stored = localStorage.getItem('prop_starred_cases');
+        return stored ? new Set(JSON.parse(stored)) : new Set();
+      } catch (e) { return new Set(); }
+    }
+    function saveStarredCases(set) {
+      localStorage.setItem('prop_starred_cases', JSON.stringify([...set]));
+    }
+
+    function getBookmark() {
+      try {
+        const raw = localStorage.getItem('prop_bookmark_v2');
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) { return null; }
+    }
+
+    function setBookmark(type, id) {
+      if (type && id) {
+        localStorage.setItem('prop_bookmark_v2', JSON.stringify({ type, id }));
+      } else {
+        localStorage.removeItem('prop_bookmark_v2');
+      }
+      updateAllBookmarkUI();
+    }
+
+    function toggleBookmark(type, id) {
+      const current = getBookmark();
+      if (current && current.type === type && current.id === id) {
+        setBookmark(null, null);
+      } else {
+        setBookmark(type, id);
+      }
+    }
+
+    function updateAllBookmarkUI() {
+      const bm = getBookmark();
+      const jumpBtn = document.getElementById('btnJumpBookmark');
+      jumpBtn.disabled = !bm;
+
+      document.querySelectorAll('.case-tree-item').forEach(li => {
+        const id = li.getAttribute('data-case-id');
+        const btn = li.querySelector('.bookmark-toggle-btn');
+        const isMatch = bm && bm.type === 'case' && bm.id === id;
+        li.classList.toggle('bookmarked-item', !!isMatch);
+        if (btn) {
+          btn.classList.toggle('bookmarked', !!isMatch);
+          btn.title = isMatch ? 'Bookmarked (Where I stopped) - Click to remove' : 'Bookmark this case';
+        }
+      });
+
+      document.querySelectorAll('.subtopic-row').forEach(row => {
+        const id = row.getAttribute('data-sub-id');
+        const btn = row.querySelector('.bookmark-toggle-btn');
+        const isMatch = bm && bm.type === 'subtopic' && bm.id === id;
+        row.classList.toggle('bookmarked-item', !!isMatch);
+        if (btn) {
+          btn.classList.toggle('bookmarked', !!isMatch);
+          btn.title = isMatch ? 'Bookmarked (Where I stopped) - Click to remove' : 'Bookmark this subtopic';
+        }
+      });
+    }
+
+    /* --- Post-It Note & Pin Indicator Logic --- */
+    function getAllPostitNotes() {
+      try {
+        const raw = localStorage.getItem('prop_postit_notes');
+        return raw ? JSON.parse(raw) : { global: "" };
+      } catch (e) { return { global: "" }; }
+    }
+
+    function caseHasNote(caseId) {
+      const notes = getAllPostitNotes();
+      const val = notes['case_' + caseId];
+      return !!(val && val.trim().length > 0);
+    }
+
+    function getActiveNoteKey() {
+      if (postitMode === 'global') return 'global';
+      if (postitMode === 'case' && currentCaseItem) {
+        return 'case_' + (currentCaseItem.id || currentCaseItem.title);
+      }
+      if (currentSubtopicItem) {
+        return 'sub_' + (currentSubtopicItem.subtopic_id || currentSubtopicItem.subtopic_title);
+      }
+      return 'global';
+    }
+
+    function setPostitTabMode(mode) {
+      postitMode = mode;
+      document.getElementById('tabCaseNote').classList.toggle('active', mode === 'case');
+      document.getElementById('tabTopicNote').classList.toggle('active', mode === 'topic');
+      document.getElementById('tabGlobalNote').classList.toggle('active', mode === 'global');
+      refreshPostitDisplay();
+    }
+
+    function refreshPostitDisplay() {
+      const notes = getAllPostitNotes();
+      const key = getActiveNoteKey();
+      const textarea = document.getElementById('postitTextarea');
+      const label = document.getElementById('postitContextLabel');
+
+      textarea.value = notes[key] || "";
+      if (postitMode === 'global') {
+        label.textContent = "Scope: General Scratchpad (All Topics)";
+      } else if (postitMode === 'case') {
+        const cTitle = currentCaseItem ? currentCaseItem.title : "None selected";
+        label.textContent = "Case Digest: " + cTitle;
+      } else {
+        const sTitle = currentSubtopicItem ? currentSubtopicItem.subtopic_title : "General";
+        label.textContent = "Topic Overview: " + sTitle;
+      }
+    }
+
+    function saveCurrentPostitNote() {
+      const notes = getAllPostitNotes();
+      const key = getActiveNoteKey();
+      const text = document.getElementById('postitTextarea').value;
+
+      if (text && text.trim().length > 0) {
+        notes[key] = text;
+      } else {
+        delete notes[key];
+      }
+
+      localStorage.setItem('prop_postit_notes', JSON.stringify(notes));
+      document.getElementById('postitSaveStatus').textContent = "Saved ✓";
+
+      if (postitMode === 'case' && currentCaseItem) {
+        const caseKey = currentCaseItem.id || currentCaseItem.title;
+        updateCaseTreeItem(caseKey);
+      }
+    }
+
+    function openPostitForCase(caseItem, subtopic) {
+      const win = document.getElementById('postitWindow');
+      const caseKey = caseItem.id || caseItem.title;
+      const activeKey = currentCaseItem ? (currentCaseItem.id || currentCaseItem.title) : null;
+
+      if (activeKey !== caseKey) {
+        loadOverviewText(subtopic);
+        loadCaseFile(caseItem, subtopic.subtopic_title);
+      }
+      setPostitTabMode('case');
+      win.classList.add('open');
+      document.getElementById('postitTextarea').focus();
+    }
+
+    function initPostitControls() {
+      const win = document.getElementById('postitWindow');
+      const toggleBtn = document.getElementById('btnTogglePostit');
+      const closeBtn = document.getElementById('btnClosePostit');
+      const tabCase = document.getElementById('tabCaseNote');
+      const tabTopic = document.getElementById('tabTopicNote');
+      const tabGlobal = document.getElementById('tabGlobalNote');
+      const textarea = document.getElementById('postitTextarea');
+      const exportBtn = document.getElementById('btnExportNotes');
+
+      toggleBtn.onclick = () => {
+        win.classList.toggle('open');
+        if (win.classList.contains('open')) {
+          refreshPostitDisplay();
+          textarea.focus();
+        }
+      };
+
+      closeBtn.onclick = () => win.classList.remove('open');
+
+      tabCase.onclick = () => setPostitTabMode('case');
+      tabTopic.onclick = () => setPostitTabMode('topic');
+      tabGlobal.onclick = () => setPostitTabMode('global');
+
+      textarea.addEventListener('input', () => {
+        document.getElementById('postitSaveStatus').textContent = "Saving...";
+        saveCurrentPostitNote();
+      });
+
+      exportBtn.onclick = () => {
+        const notes = getAllPostitNotes();
+        let output = "PROPERTY AND LAND LAW REVIEWER - POST-IT NOTES\n==============================================\n\n";
+        if (notes.global) {
+          output += "[GENERAL SCRATCHPAD]\n" + notes.global + "\n\n----------------------------------------------\n\n";
+        }
+        flattenedSubtopics.forEach(item => {
+          const k = 'sub_' + (item.subtopic.subtopic_id || item.subtopic.subtopic_title);
+          if (notes[k] && notes[k].trim()) {
+            output += `[TOPIC: ${item.subtopic.subtopic_title}]\n${notes[k].trim()}\n\n----------------------------------------------\n\n`;
+          }
+        });
+        flattenedCases.forEach(item => {
+          const k = 'case_' + (item.caseItem.id || item.caseItem.title);
+          if (notes[k] && notes[k].trim()) {
+            output += `[CASE: ${item.caseItem.title}]\n${notes[k].trim()}\n\n----------------------------------------------\n\n`;
+          }
+        });
+        const blob = new Blob([output], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Property_and_Land_Law_Notes.txt';
+        a.click();
+        URL.revokeObjectURL(url);
+      };
+
+      const handle = document.getElementById('postitDragHandle');
+      let isDragging = false, startX = 0, startY = 0, initLeft = 0, initTop = 0;
+
+      handle.addEventListener('mousedown', (e) => {
+        if (e.target === closeBtn) return;
+        isDragging = true;
+        const rect = win.getBoundingClientRect();
+        initLeft = rect.left;
+        initTop = rect.top;
+        startX = e.clientX;
+        startY = e.clientY;
+        win.style.right = 'auto';
+        win.style.left = initLeft + 'px';
+        win.style.top = initTop + 'px';
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        win.style.left = Math.max(0, Math.min(window.innerWidth - 100, initLeft + dx)) + 'px';
+        win.style.top = Math.max(0, Math.min(window.innerHeight - 60, initTop + dy)) + 'px';
+      });
+
+      window.addEventListener('mouseup', () => {
+        isDragging = false;
+      });
+    }
+
+    /* --- Star & Read Toggles --- */
+    function toggleStarCase(caseId) {
+      const starred = getStarredCases();
+      if (starred.has(caseId)) {
+        starred.delete(caseId);
+      } else {
+        starred.add(caseId);
+      }
+      saveStarredCases(starred);
+      updateCaseTreeItem(caseId);
+    }
+
+    function toggleCaseReadStatus(caseId) {
+      const readSet = getReadCases();
+      if (readSet.has(caseId)) {
+        readSet.delete(caseId);
+      } else {
+        readSet.add(caseId);
+      }
+      saveReadCases(readSet);
+      updateReadButton(caseId);
+      updateCaseTreeItem(caseId);
+    }
+
+    function toggleSubtopicReadStatus(subId) {
+      const readSet = getReadSubtopics();
+      if (readSet.has(subId)) {
+        readSet.delete(subId);
+      } else {
+        readSet.add(subId);
+      }
+      saveReadSubtopics(readSet);
+      updateOverviewReadButton(subId);
+      updateSubtopicTreeItem(subId);
+    }
+
+    function updateReadButton(caseId) {
+      const btn = document.getElementById('btnMarkRead');
+      if (!caseId) {
+        btn.style.display = 'none';
+        return;
+      }
+      btn.style.display = 'inline-flex';
+      const readSet = getReadCases();
+      if (readSet.has(caseId)) {
+        btn.classList.add('is-read');
+        btn.textContent = '✓ Read';
+      } else {
+        btn.classList.remove('is-read');
+        btn.textContent = 'Mark as Read';
+      }
+    }
+
+    function updateOverviewReadButton(subId) {
+      const btn = document.getElementById('btnMarkOverviewRead');
+      if (!subId) {
+        btn.style.display = 'none';
+        return;
+      }
+      btn.style.display = 'inline-flex';
+      const readSet = getReadSubtopics();
+      if (readSet.has(subId)) {
+        btn.classList.add('is-read');
+        btn.textContent = '✓ Read';
+      } else {
+        btn.classList.remove('is-read');
+        btn.textContent = 'Mark as Read';
+      }
+    }
+
+    function updateCaseTreeItem(caseId) {
+      const li = document.querySelector(`.case-tree-item[data-case-id="${caseId}"]`);
+      if (!li) return;
+      const readSet = getReadCases();
+      const starredSet = getStarredCases();
+      const isRead = readSet.has(caseId);
+      const isStarred = starredSet.has(caseId);
+      const hasNote = caseHasNote(caseId);
+      const title = li.getAttribute('data-case-title');
+
+      const titleSpan = li.querySelector('.case-title-label');
+      if (titleSpan) {
+        titleSpan.textContent = isRead ? `✓ ${title}` : `# ${title}`;
+      }
+
+      li.classList.toggle('read-case', isRead);
+
+      const pinBtn = li.querySelector('.pin-toggle-btn');
+      if (pinBtn) {
+        pinBtn.classList.toggle('has-note', hasNote);
+        pinBtn.title = hasNote ? 'Has Post-It Note - Click to view/edit' : 'Add Post-It Note to this digest';
+      }
+
+      const starBtn = li.querySelector('.star-toggle-btn');
+      if (starBtn) {
+        starBtn.classList.toggle('starred', isStarred);
+        starBtn.textContent = isStarred ? '★' : '☆';
+        starBtn.title = isStarred ? 'Starred (Important) - Click to unstar' : 'Star as important';
+      }
+    }
+
+    function updateSubtopicTreeItem(subId) {
+      const row = document.querySelector(`.subtopic-row[data-sub-id="${subId}"]`);
+      if (!row) return;
+      const readSet = getReadSubtopics();
+      const isRead = readSet.has(subId);
+      const title = row.getAttribute('data-sub-title');
+
+      row.classList.toggle('read-subtopic', isRead);
+      const labelSpan = row.querySelector('.subtopic-label');
+      if (labelSpan) {
+        labelSpan.textContent = isRead ? `✓ ${title}` : `▪ ${title}`;
+      }
+    }
+
+    function updateNextButton() {
+      const btn = document.getElementById('btnNextCase');
+      btn.disabled = !(currentCaseIndex >= 0 && currentCaseIndex < flattenedCases.length - 1);
+    }
+
+    function buildFlattenedLists() {
+      flattenedCases = [];
+      flattenedSubtopics = [];
+      currentSyllabus.forEach(topic => {
+        topic.subtopics.forEach(sub => {
+          flattenedSubtopics.push({ subtopic: sub, topicTitle: topic.topic_title });
+          if (sub.cases && sub.cases.length > 0) {
+            sub.cases.forEach(c => {
+              flattenedCases.push({
+                caseItem: c,
+                subtopic: sub,
+                topicTitle: topic.topic_title
+              });
+            });
+          }
+        });
+      });
+    }
+
+    /* 1. Parser for Middle Pane (Overview) */
+    function formatOverviewMarkdown(text) {
+      if (!text) return "";
+      return text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/^\s*---+\s*$/gim, '<hr class="subtopic-divider">')
+        .replace(/^####\s+(.*$)/gim, '<h4 style="font-size:1.35rem; font-weight:800; margin:14px 0 8px; color:#b45309;">$1</h4>')
+        .replace(/^###\s+(.*$)/gim, '<h3 style="font-size:1.55rem; font-weight:800; margin:16px 0 10px; color:#1e293b;">$1</h3>')
+        .replace(/^##\s+(.*$)/gim, '<h2 style="font-size:1.75rem; font-weight:800; margin:18px 0 12px; color:#0f172a;">$1</h2>')
+        .replace(/^#\s+(.*$)/gim, '<h1 style="font-size:1.95rem; font-weight:900; margin:20px 0 14px; color:#0f172a;">$1</h1>')
+        .replace(/^(?: {2,}|\t+)[-\*•]\s+(.*$)/gim, '<div class="overview-sub-bullet">◦ $1</div>')
+        .replace(/^\s*[-\*•]\s+(.*$)/gim, '<div class="overview-bullet">• $1</div>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/(^|[^\*])\*([^\*\n]+?)\*([^\*]|$)/g, '$1<em>$2</em>$3')
+        .replace(/^(\s*)(Arts?\.|Articles?)\s*(\d+[\d\w\-,\s\(\)]*?\b)/gim, function(match, spaces, prefix, num) {
+          return `${spaces}<span class="article-badge">${prefix} ${num}</span>`;
+        });
+    }
+
+    /* 2. Parser for Right Pane (Case Digest) */
+    function formatDigestMarkdown(text) {
+      if (!text) return "";
+      return text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/^\s*---+\s*$/gim, '<hr style="border:0; height:1px; background:rgba(255,255,255,0.15); margin:18px 0;">')
+        .replace(/^####\s+(.*$)/gim, '<h4 style="font-size:1.35rem; font-weight:800; margin:14px 0 8px; color:var(--accent-yellow);">$1</h4>')
+        .replace(/^###\s+(.*$)/gim, '<h3 style="font-size:1.55rem; font-weight:800; margin:16px 0 10px; color:#f8fafc;">$1</h3>')
+        .replace(/^##\s+(.*$)/gim, '<h2 style="font-size:1.75rem; font-weight:800; margin:18px 0 12px; color:#f8fafc;">$1</h2>')
+        .replace(/^#\s+(.*$)/gim, '<h1 style="font-size:1.95rem; font-weight:900; margin:20px 0 14px; color:#f8fafc;">$1</h1>')
+        .replace(/^\s*[-\*•]\s+(.*$)/gim, '<div style="margin-left: 18px; text-indent: -14px; margin-bottom: 6px;">• $1</div>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/(^|[^\*])\*([^\*\n]+?)\*([^\*]|$)/g, '$1<em>$2</em>$3');
+    }
+
+    async function initializeReviewer() {
+      initPostitControls();
+      try {
+        const response = await fetch('./syllabus.json?t=' + Date.now());
+        if (!response.ok) {
+          throw new Error('HTTP ' + response.status + ' (' + response.statusText + ')');
+        }
+        currentSyllabus = await response.json();
+        buildFlattenedLists();
+        renderTree();
+
+        if (flattenedCases.length > 0) {
+          const first = flattenedCases[0];
+          loadOverviewText(first.subtopic);
+          loadCaseFile(first.caseItem, first.subtopic.subtopic_title);
+        } else if (currentSyllabus.length > 0 && currentSyllabus[0].subtopics.length > 0) {
+          loadOverviewText(currentSyllabus[0].subtopics[0]);
+        }
+      } catch (err) {
+        document.getElementById('syllabusTree').innerHTML = `
+          <div style="color:#f87171; font-size:1.05rem; padding:10px;">
+            <strong>Failed to load syllabus.json</strong><br><br>
+            <span style="font-size:0.9rem; color:#cbd5e1;">Error: ${err.message}</span>
+          </div>`;
+      }
+    }
+
+    function renderTree() {
+      const container = document.getElementById('syllabusTree');
+      container.innerHTML = '';
+      const readCases = getReadCases();
+      const readSubtopics = getReadSubtopics();
+      const starredCases = getStarredCases();
+
+      currentSyllabus.forEach((topic, tIndex) => {
+        const group = document.createElement('div');
+        group.className = 'module-group';
+
+        const tTitle = document.createElement('div');
+        tTitle.className = 'module-header';
+
+        const titleText = document.createElement('div');
+        titleText.className = 'module-header-title';
+        titleText.innerHTML = `📁 <span>${topic.topic_title}</span>`;
+
+        const arrow = document.createElement('span');
+        arrow.className = 'module-toggle-arrow';
+        arrow.textContent = (tIndex === 0) ? '▼' : '▶';
+
+        tTitle.appendChild(titleText);
+        tTitle.appendChild(arrow);
+        group.appendChild(tTitle);
+
+        const subContainer = document.createElement('div');
+        subContainer.className = 'module-subtopics' + (tIndex === 0 ? '' : ' collapsed');
+
+        tTitle.onclick = () => {
+          const isCollapsed = subContainer.classList.toggle('collapsed');
+          arrow.textContent = isCollapsed ? '▶' : '▼';
+        };
+
+        topic.subtopics.forEach((sub, sIndex) => {
+          const subKey = sub.subtopic_id || sub.subtopic_title;
+          const isSubRead = readSubtopics.has(subKey);
+
+          const subRow = document.createElement('div');
+          subRow.className = 'subtopic-row' + 
+                             (tIndex === 0 && sIndex === 0 ? ' active' : '') +
+                             (isSubRead ? ' read-subtopic' : '');
+          subRow.setAttribute('data-sub-id', subKey);
+          subRow.setAttribute('data-sub-title', sub.subtopic_title);
+
+          const subLabel = document.createElement('span');
+          subLabel.className = 'subtopic-label';
+          subLabel.textContent = isSubRead ? `✓ ${sub.subtopic_title}` : `▪ ${sub.subtopic_title}`;
+
+          const subMarkers = document.createElement('div');
+          subMarkers.className = 'item-markers';
+
+          const subBmBtn = document.createElement('button');
+          subBmBtn.className = 'marker-btn bookmark-toggle-btn';
+          subBmBtn.innerHTML = BOOKMARK_SVG;
+          subBmBtn.title = 'Bookmark this subtopic';
+          subBmBtn.onclick = (e) => {
+            e.stopPropagation();
+            toggleBookmark('subtopic', subKey);
+          };
+
+          subMarkers.appendChild(subBmBtn);
+          subRow.appendChild(subLabel);
+          subRow.appendChild(subMarkers);
+
+          subRow.onclick = () => {
+            document.querySelectorAll('.subtopic-row').forEach(r => r.classList.remove('active'));
+            subRow.classList.add('active');
+            loadOverviewText(sub);
+          };
+          subContainer.appendChild(subRow);
+
+          if (sub.cases && sub.cases.length > 0) {
+            const ul = document.createElement('ul');
+            ul.className = 'case-tree-list';
+
+            sub.cases.forEach((c, cIndex) => {
+              const caseKey = c.id || c.title;
+              const isRead = readCases.has(caseKey);
+              const isStarred = starredCases.has(caseKey);
+              const hasNote = caseHasNote(caseKey);
+
+              const li = document.createElement('li');
+              li.className = 'case-tree-item' + 
+                             (tIndex === 0 && sIndex === 0 && cIndex === 0 ? ' active' : '') +
+                             (isRead ? ' read-case' : '');
+              li.setAttribute('data-case-id', caseKey);
+              li.setAttribute('data-case-title', c.title);
+
+              const titleSpan = document.createElement('span');
+              titleSpan.className = 'case-title-label';
+              titleSpan.textContent = isRead ? `✓ ${c.title}` : `# ${c.title}`;
+
+              const markersDiv = document.createElement('div');
+              markersDiv.className = 'item-markers';
+
+              const pinBtn = document.createElement('button');
+              pinBtn.className = 'marker-btn pin-toggle-btn' + (hasNote ? ' has-note' : '');
+              pinBtn.innerHTML = PIN_SVG;
+              pinBtn.title = hasNote ? 'Has Post-It Note - Click to view/edit' : 'Add Post-It Note to this digest';
+              pinBtn.onclick = (e) => {
+                e.stopPropagation();
+                openPostitForCase(c, sub);
+              };
+
+              const starBtn = document.createElement('button');
+              starBtn.className = 'marker-btn star-toggle-btn' + (isStarred ? ' starred' : '');
+              starBtn.textContent = isStarred ? '★' : '☆';
+              starBtn.title = isStarred ? 'Starred (Important) - Click to unstar' : 'Star as important';
+              starBtn.onclick = (e) => {
+                e.stopPropagation();
+                toggleStarCase(caseKey);
+              };
+
+              const bmBtn = document.createElement('button');
+              bmBtn.className = 'marker-btn bookmark-toggle-btn';
+              bmBtn.innerHTML = BOOKMARK_SVG;
+              bmBtn.title = 'Bookmark this case';
+              bmBtn.onclick = (e) => {
+                e.stopPropagation();
+                toggleBookmark('case', caseKey);
+              };
+
+              markersDiv.appendChild(pinBtn);
+              markersDiv.appendChild(starBtn);
+              markersDiv.appendChild(bmBtn);
+
+              li.appendChild(titleSpan);
+              li.appendChild(markersDiv);
+
+              li.onclick = (e) => {
+                e.stopPropagation();
+                document.querySelectorAll('.case-tree-item').forEach(i => i.classList.remove('active'));
+                li.classList.add('active');
+                loadOverviewText(sub);
+                loadCaseFile(c, sub.subtopic_title);
+              };
+              ul.appendChild(li);
+            });
+            subContainer.appendChild(ul);
+          }
+        });
+
+        group.appendChild(subContainer);
+        container.appendChild(group);
+      });
+
+      updateAllBookmarkUI();
+
+      const toggleAllBtn = document.getElementById('btnToggleAll');
+      toggleAllBtn.onclick = () => {
+        allCollapsed = !allCollapsed;
+        document.querySelectorAll('.module-subtopics').forEach(el => {
+          el.classList.toggle('collapsed', allCollapsed);
+        });
+        document.querySelectorAll('.module-toggle-arrow').forEach(arr => {
+          arr.textContent = allCollapsed ? '▶' : '▼';
+        });
+        toggleAllBtn.textContent = allCollapsed ? 'Expand All' : 'Collapse All';
+      };
+    }
+
+    function expandParentOfElement(el) {
+      if (!el) return;
+      const parentModule = el.closest('.module-subtopics');
+      if (parentModule && parentModule.classList.contains('collapsed')) {
+        parentModule.classList.remove('collapsed');
+        const parentHeader = parentModule.previousElementSibling;
+        if (parentHeader) {
+          const arr = parentHeader.querySelector('.module-toggle-arrow');
+          if (arr) arr.textContent = '▼';
+        }
+      }
+      el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function sanitizeFilename(name) {
+      return name.replace(/[\/\\:\*\?"<>\|]/g, '').replace(/\s+/g, ' ').trim();
+    }
+
+    function getTxtCandidatePaths(subtopic) {
+      const paths = [];
+      if (subtopic.overview_file) {
+        paths.push(subtopic.overview_file);
+        const folder = subtopic.overview_file.substring(0, subtopic.overview_file.lastIndexOf('/'));
+
+        if (folder && subtopic.subtopic_title) {
+          const raw = subtopic.subtopic_title;
+          const stripped = sanitizeFilename(raw);
+          const noSemi = sanitizeFilename(raw.replace(/;/g, ''));
+          const spaceSlash = sanitizeFilename(raw.replace(/[\/;]/g, ' '));
+          const dashSlash = sanitizeFilename(raw.replace(/\//g, '-').replace(/;/g, ''));
+
+          paths.push(`${folder}/${stripped}.txt`);
+          paths.push(`${folder}/${noSemi}.txt`);
+          paths.push(`${folder}/${spaceSlash}.txt`);
+          paths.push(`${folder}/${dashSlash}.txt`);
+        }
+      }
+      return [...new Set(paths)];
+    }
+
+    function getPdfCandidatePaths(subtopic) {
+      const paths = [];
+      if (subtopic.pdf_file) paths.push(subtopic.pdf_file);
+
+      if (subtopic.subtopic_title) {
+        const rawTitle = subtopic.subtopic_title;
+        const cleanTitle = sanitizeFilename(rawTitle);
+        const noSemiTitle = sanitizeFilename(rawTitle.replace(/;/g, ''));
+        const spaceTitle = sanitizeFilename(rawTitle.replace(/[\/;]/g, ' '));
+
+        paths.push(`PDFs/${rawTitle}.pdf`);
+        paths.push(`PDFs/${rawTitle.toUpperCase()}.pdf`);
+        paths.push(`PDFs/${cleanTitle}.pdf`);
+        paths.push(`PDFs/${cleanTitle.toUpperCase()}.pdf`);
+        paths.push(`PDFs/${noSemiTitle}.pdf`);
+        paths.push(`PDFs/${noSemiTitle.toUpperCase()}.pdf`);
+        paths.push(`PDFs/${spaceTitle}.pdf`);
+        paths.push(`PDFs/${spaceTitle.toUpperCase()}.pdf`);
+      }
+
+      if (subtopic.overview_file) {
+        const baseName = subtopic.overview_file.split('/').pop().replace(/\.txt$/i, '');
+        paths.push(`PDFs/${baseName}.pdf`);
+        paths.push(`PDFs/${baseName.toUpperCase()}.pdf`);
+      }
+
+      return [...new Set(paths)];
+    }
+
+    async function resolveSubtopicPdfUrl(subtopic) {
+      const candidates = getPdfCandidatePaths(subtopic);
+      for (const path of candidates) {
+        const encoded = encodeURI(path);
+        try {
+          const check = await fetch(encoded, { method: 'HEAD' });
+          if (check.ok) {
+            return { url: encoded, candidates };
+          }
+        } catch (e) {}
+      }
+      return { url: null, candidates };
+    }
+
+    function updatePdfToggleButton() {
+      const btn = document.getElementById('btnTogglePdf');
+      const tabBtn = document.getElementById('btnOpenPdfTab');
+      if (!currentSubtopicItem) {
+        btn.style.display = 'none';
+        tabBtn.style.display = 'none';
+        return;
+      }
+      btn.style.display = 'inline-flex';
+      tabBtn.style.display = 'inline-flex';
+      if (isPdfMode) {
+        btn.classList.add('active-pdf');
+        btn.textContent = '📝 View Overview';
+      } else {
+        btn.classList.remove('active-pdf');
+        btn.textContent = '📄 View PDF';
+      }
+    }
+
+    async function openSubtopicPdfInNewTab() {
+      if (!currentSubtopicItem) return;
+      const tabBtn = document.getElementById('btnOpenPdfTab');
+      const originalLabel = tabBtn.textContent;
+      tabBtn.textContent = '⏳ Opening...';
+      tabBtn.disabled = true;
+
+      const { url } = await resolveSubtopicPdfUrl(currentSubtopicItem);
+
+      tabBtn.textContent = originalLabel;
+      tabBtn.disabled = false;
+
+      if (url) {
+        window.open(url, '_blank', 'noopener');
+      } else {
+        const suggestedName = sanitizeFilename(currentSubtopicItem.subtopic_title.replace(/;/g, '')) + '.pdf';
+        alert(`PDF not found in the PDFs/ folder.\n\nSave your PDF inside PDFs/ as:\n${suggestedName}`);
+      }
+    }
+
+    async function loadOverviewText(subtopic) {
+      currentSubtopicItem = subtopic;
+      isPdfMode = false;
+      updatePdfToggleButton();
+
+      const subKey = subtopic.subtopic_id || subtopic.subtopic_title;
+      updateOverviewReadButton(subKey);
+
+      document.querySelectorAll('.subtopic-row').forEach(r => r.classList.remove('active'));
+      const activeSubRow = document.querySelector(`.subtopic-row[data-sub-id="${subKey}"]`);
+      if (activeSubRow) {
+        activeSubRow.classList.add('active');
+        expandParentOfElement(activeSubRow);
+      }
+
+      document.getElementById('activeSubtopicLabel').textContent = subtopic.subtopic_title;
+      if (postitMode === 'topic') {
+        refreshPostitDisplay();
+      }
+      renderMiddlePaneContent();
+    }
+
+    async function renderMiddlePaneContent() {
+      const container = document.getElementById('overviewContainer');
+      if (!currentSubtopicItem) return;
+
+      // Mode 1: Inline PDF Viewer inside Middle Pane
+      if (isPdfMode) {
+        container.innerHTML = `<div class="parchment-sheet">Loading PDF...</div>`;
+        const { url, candidates } = await resolveSubtopicPdfUrl(currentSubtopicItem);
+
+        if (!url) {
+          const suggestedName = sanitizeFilename(currentSubtopicItem.subtopic_title.replace(/;/g, '')) + '.pdf';
+          container.innerHTML = `
+            <div class="parchment-sheet" style="color:#64748b; text-align:left;">
+              <strong style="color:#ef4444;">PDF not found in the PDFs/ folder.</strong><br><br>
+              Save your PDF inside the <code>PDFs/</code> folder using this clean filename (special characters removed):<br>
+              <code style="background:#e2e8f0; padding:3px 6px; border-radius:4px; color:#0f172a;">${suggestedName}</code><br><br>
+              <small>Checked paths:<br>${candidates.map(p => '• ' + p).join('<br>')}</small>
+            </div>`;
+          return;
+        }
+
+        container.innerHTML = `
+          <iframe class="pdf-viewer-frame" src="${url}">
+            <div class="parchment-sheet">
+              Your browser cannot display embedded PDFs directly. 
+              <a href="${url}" target="_blank" style="color:#0369a1; font-weight:bold;">Click here to open the PDF in a new tab.</a>
+            </div>
+          </iframe>
+        `;
+        return;
+      }
+
+      // Mode 2: Text Overview
+      container.innerHTML = `<div class="parchment-sheet" id="overviewDisplay">Loading outline...</div>`;
+      const display = document.getElementById('overviewDisplay');
+
+      const txtCandidates = getTxtCandidatePaths(currentSubtopicItem);
+      if (txtCandidates.length === 0) {
+        display.textContent = 'No overview file linked for this subtopic.';
+        return;
+      }
+
+      let loadedText = null;
+      for (const path of txtCandidates) {
+        try {
+          const fileUrl = encodeURI(path) + '?t=' + Date.now();
+          const res = await fetch(fileUrl);
+          if (res.ok) {
+            loadedText = await res.text();
+            break;
+          }
+        } catch (e) {}
+      }
+
+      if (loadedText !== null) {
+        display.innerHTML = formatOverviewMarkdown(loadedText.trim()) || "(Overview file is empty)";
+      } else {
+        display.innerHTML = `
+          <div style="color: #64748b; font-size: 1.15rem; line-height: 1.6; text-align:left;">
+            <strong style="color: #f59e0b;">Overview outline for this section is being prepared.</strong><br><br>
+            Expected file path: <code>${currentSubtopicItem.overview_file}</code><br><br>
+            <em>Once the text file is added to your Overviews folder in GitHub, its contents will appear automatically.</em>
+          </div>
+        `;
+      }
+    }
+
+    async function loadCaseFile(caseItem, breadcrumb) {
+      currentCaseItem = caseItem;
+      const caseKey = caseItem.id || caseItem.title;
+      
+      currentCaseIndex = flattenedCases.findIndex(item => (item.caseItem.id || item.caseItem.title) === caseKey);
+
+      updateReadButton(caseKey);
+      updateNextButton();
+
+      if (postitMode === 'case') {
+        refreshPostitDisplay();
+      }
+
+      document.querySelectorAll('.case-tree-item').forEach(i => i.classList.remove('active'));
+      const activeTreeItem = document.querySelector(`.case-tree-item[data-case-id="${caseKey}"]`);
+      if (activeTreeItem) {
+        activeTreeItem.classList.add('active');
+        expandParentOfElement(activeTreeItem);
+      }
+
+      const display = document.getElementById('digestDisplay');
+      display.innerHTML = '<p style="color:var(--text-muted); font-size:1.25rem;">Loading case digest...</p>';
+
+      try {
+        const fileUrl = encodeURI(caseItem.file);
+        const res = await fetch(fileUrl);
+        if (!res.ok) throw new Error(`HTTP ${res.status}: Could not load file`);
+        const raw = await res.text();
+        display.innerHTML = parseDigestText(raw, caseItem.title, breadcrumb);
+      } catch (err) {
+        display.innerHTML = `
+          <p style="color:#f87171; font-size:1.2rem;">Could not load digest: <code>${caseItem.file}</code></p>
+          <p style="color:var(--text-muted); font-size:1.05rem; margin-top:8px;">Verify file existence inside the <code>digests/</code> folder.</p>
+        `;
+      }
+    }
+
+    function parseDigestText(rawText, title, breadcrumb) {
+      currentRatioText = "";
+
+      const pattern = /(?:^|\n)\s*(?:###\s*)?(KEY DOCTRINES?|DOCTRINES?|RELEVANT FACTS|FACTS|ISSUES?|HELD|RULINGS?|RATIO DECIDENDI|RATIO|FALLO|DISPOSITIVE PORTION)[:\s-]*/i;
+      const parts = rawText.split(pattern);
+
+      let sections = {
+        general: "",
+        doctrines: "",
+        facts: "",
+        issue: "",
+        held: "",
+        ratio: "",
+        fallo: ""
+      };
+
+      if (parts.length > 1) {
+        sections.general = parts[0].trim();
+        for (let i = 1; i < parts.length; i += 2) {
+          const header = parts[i].toUpperCase();
+          const content = (parts[i + 1] || "").trim();
+
+          if (header.includes("DOCTRINE")) sections.doctrines = content;
+          else if (header.includes("FACT")) sections.facts = content;
+          else if (header.includes("ISSUE")) sections.issue = content;
+          else if (header.includes("HELD") || header.includes("RULING")) sections.held = content;
+          else if (header.includes("RATIO")) {
+            sections.ratio = content;
+            currentRatioText = content;
+          }
+          else if (header.includes("FALLO") || header.includes("DISPOSITIVE")) sections.fallo = content;
+        }
+      } else {
+        sections.general = rawText.trim();
+      }
+
+      if (!currentRatioText && sections.held) {
+        currentRatioText = sections.held;
+      }
+
+      let html = `
+        <div class="digest-path">${breadcrumb}</div>
+        <div class="case-headline">${title}</div>
+      `;
+
+      if (sections.general) {
+        html += `<div class="digest-block">${formatDigestMarkdown(sections.general)}</div>`;
+      }
+      if (sections.doctrines) {
+        html += `
+          <div class="badge-label color-doctrines">⚡ KEY DOCTRINES</div>
+          <div class="digest-block">${formatDigestMarkdown(sections.doctrines)}</div>
+        `;
+      }
+      if (sections.facts) {
+        html += `
+          <div class="badge-label color-facts">◼ RELEVANT FACTS</div>
+          <div class="digest-block">${formatDigestMarkdown(sections.facts)}</div>
+        `;
+      }
+      if (sections.issue) {
+        html += `
+          <div class="badge-label color-issue">? ISSUE / ISSUES</div>
+          <div class="digest-block">${formatDigestMarkdown(sections.issue)}</div>
+        `;
+      }
+      if (sections.held) {
+        html += `
+          <div class="badge-label color-held">✓ HELD / RULING</div>
+          <div class="digest-block">${formatDigestMarkdown(sections.held)}</div>
+        `;
+      }
+      if (sections.ratio) {
+        html += `
+          <div class="badge-label color-ratio">⚖ RATIO DECIDENDI</div>
+          <div class="digest-block">${formatDigestMarkdown(sections.ratio)}</div>
+        `;
+      }
+      if (sections.fallo) {
+        html += `
+          <div class="badge-label color-fallo">▶ FALLO / DISPOSITIVE</div>
+          <div class="digest-block">${formatDigestMarkdown(sections.fallo)}</div>
+        `;
+      }
+
+      return html;
+    }
+
+    document.getElementById('btnJumpBookmark').onclick = () => {
+      const bm = getBookmark();
+      if (!bm) return;
+      if (bm.type === 'case') {
+        const found = flattenedCases.find(item => (item.caseItem.id || item.caseItem.title) === bm.id);
+        if (found) {
+          loadOverviewText(found.subtopic);
+          loadCaseFile(found.caseItem, found.subtopic.subtopic_title);
+        }
+      } else if (bm.type === 'subtopic') {
+        const foundSub = flattenedSubtopics.find(item => (item.subtopic.subtopic_id || item.subtopic.subtopic_title) === bm.id);
+        if (foundSub) {
+          loadOverviewText(foundSub.subtopic);
+        }
+      }
+    };
+
+    document.getElementById('btnTogglePdf').onclick = () => {
+      if (!currentSubtopicItem) return;
+      isPdfMode = !isPdfMode;
+      updatePdfToggleButton();
+      renderMiddlePaneContent();
+    };
+
+    document.getElementById('btnOpenPdfTab').onclick = openSubtopicPdfInNewTab;
+
+    document.getElementById('btnMarkRead').onclick = () => {
+      if (currentCaseItem) {
+        const caseKey = currentCaseItem.id || currentCaseItem.title;
+        toggleCaseReadStatus(caseKey);
+      }
+    };
+
+    document.getElementById('btnMarkOverviewRead').onclick = () => {
+      if (currentSubtopicItem) {
+        const subKey = currentSubtopicItem.subtopic_id || currentSubtopicItem.subtopic_title;
+        toggleSubtopicReadStatus(subKey);
+      }
+    };
+
+    document.getElementById('btnNextCase').onclick = () => {
+      if (currentCaseIndex >= 0 && currentCaseIndex < flattenedCases.length - 1) {
+        const next = flattenedCases[currentCaseIndex + 1];
+        loadOverviewText(next.subtopic);
+        loadCaseFile(next.caseItem, next.subtopic.subtopic_title);
+      }
+    };
+
+    document.getElementById('btnCopyRatio').onclick = () => {
+      if (currentRatioText) {
+        navigator.clipboard.writeText(currentRatioText);
+        alert("Ratio decidendi copied to clipboard!");
+      } else {
+        alert("No ratio found to copy.");
+      }
+    };
+
+    window.addEventListener('DOMContentLoaded', initializeReviewer);
+  </script>
+</body>
+</html>
