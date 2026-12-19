@@ -1130,9 +1130,33 @@
     "topic_title": "VIII. EASEMENT OR SERVITUDES",
     "subtopics": [
       {
-        "subtopic_id": "VIII_AE",
-        "subtopic_title": "A-G. Concept, Classification, Modes of Acquisition & Extinguishment",
-        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/A-G. Modes of Acquisition and Extinguishment.txt",
+        "subtopic_id": "VIII_A",
+        "subtopic_title": "A. Definition",
+        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/A. Definition.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VIII_B",
+        "subtopic_title": "B. Essential features of easements or real servitudes",
+        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/B. Essential features of easements or real servitudes.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VIII_C",
+        "subtopic_title": "C. Classification of Servitudes",
+        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/C. Classification of Servitudes.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VIII_D",
+        "subtopic_title": "D. General rules relating to servitudes",
+        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/D. General rules relating to servitudes.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VIII_E",
+        "subtopic_title": "E. Modes of Acquiring Easements",
+        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/E. Modes of Acquiring Easements.txt",
         "cases": [
           {
             "id": "VIII_E_01",
@@ -1147,8 +1171,20 @@
         ]
       },
       {
+        "subtopic_id": "VIII_F",
+        "subtopic_title": "F. Rights and Obligations of Owners of Dominant and Servient Estate",
+        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/F. Rights and Obligations of Owners of Dominant and Servient Estate.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VIII_G",
+        "subtopic_title": "G. Modes of Extinguishment",
+        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/G. Modes of Extinguishment.txt",
+        "cases": []
+      },
+      {
         "subtopic_id": "VIII_H",
-        "subtopic_title": "H. Legal Easements (Right of Way, Party Wall, Light & View, Distances)",
+        "subtopic_title": "H. Legal Easements",
         "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/H. Legal Easements.txt",
         "cases": [
           {
@@ -1280,12 +1316,30 @@
     ]
   },
   {
-    "topic_title": "X. MODES OF ACQUIRING OWNERSHIP & DONATIONS",
+    "topic_title": "X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY",
     "subtopics": [
       {
-        "subtopic_id": "X_1_5",
-        "subtopic_title": "1-5. Modes of Acquiring Ownership & Donations (Concept, Forms, Kinds)",
-        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/1-5. Donations Overview.txt",
+        "subtopic_id": "X_A",
+        "subtopic_title": "A. Mode of Acquiring v. Title",
+        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/A. Mode of Acquiring v. Title.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "X_B",
+        "subtopic_title": "B. Ownership by Public Grant v. Private Grant; Voluntary v. Involuntary Transfer",
+        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/B. Ownership by Public Grant v. Private Grant.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "X_C",
+        "subtopic_title": "C. Modes of Acquiring Ownership",
+        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/C. Modes of Acquiring Ownership.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "X_DON_1_6a",
+        "subtopic_title": "DONATIONS 1-6a. Definition, Distinctions, Elements, Formalities, Kinds & Donor",
+        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/DONATIONS 1-6a. Overview.txt",
         "cases": [
           {
             "id": "X_1_01",
@@ -1386,8 +1440,8 @@
       },
       {
         "subtopic_id": "X_6b_8",
-        "subtopic_title": "6b-8. Donee, Effects, Revocation & Reduction of Donations",
-        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/6b-8. Donee and Revocation.txt",
+        "subtopic_title": "DONATIONS 6b-8. Donee, Effects, Revocation & Reduction of Donations",
+        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/6b-8. Donee and Revocation.txt",
         "cases": [
           {
             "id": "X_6b_01",
@@ -1462,9 +1516,15 @@
     "topic_title": "XI. LAND TITLES AND DEEDS",
     "subtopics": [
       {
-        "subtopic_id": "XI_I_AD",
-        "subtopic_title": "I A-D. General Concepts, Torrens System & Proceeding in Rem",
-        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/I A-D. General Concepts and Torrens System.txt",
+        "subtopic_id": "XI_PART_I",
+        "subtopic_title": "PART I - I. GENERAL CONCEPTS AND PRINCIPLES",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/PART I - I. General Concepts and Principles.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "XI_IA",
+        "subtopic_title": "A. The Concept of Title and Modes of Acquisition of Title",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/A. The Concept of Title and Modes of Acquisition of Title.txt",
         "cases": [
           {
             "id": "XI_IA_01",
@@ -1505,7 +1565,20 @@
             "id": "XI_IA_08",
             "title": "Garcia vs. CA, G.R. No. L-48971, Jan. 21, 1980 (95 SCRA 380)",
             "file": "digests/XI. LAND TITLES AND DEEDS/Garcia v. CA, 21 January 1980.txt"
-          },
+          }
+        ]
+      },
+      {
+        "subtopic_id": "XI_IB",
+        "subtopic_title": "B. Laws Governing Land Registration",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/B. Laws Governing Land Registration.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "XI_IC",
+        "subtopic_title": "C. The Torrens System",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/C. The Torrens System.txt",
+        "cases": [
           {
             "id": "XI_IC_01",
             "title": "Cheng vs. Genato, G.R. No. 129760, Dec. 29, 1998",
@@ -1565,7 +1638,14 @@
             "id": "XI_IC_12",
             "title": "Pinagcamaligan Indo-Agro Dev. Corp. vs. Peralta, G.R. No. L-25459, June 28, 1968",
             "file": "digests/XI. LAND TITLES AND DEEDS/Pinagcamaligan v. Peralta, 28 June 1968.txt"
-          },
+          }
+        ]
+      },
+      {
+        "subtopic_id": "XI_ID",
+        "subtopic_title": "D. Registration as a Proceeding in Rem (Sec. 2, P.D. No. 1529)",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/D. Registration as a Proceeding in Rem.txt",
+        "cases": [
           {
             "id": "XI_ID_01",
             "title": "Marilyn L. Go Ramos-Yeo vs. Multi Realty Development, G.R. No. 236075, Nov. 5, 2018",
@@ -1589,9 +1669,9 @@
         ]
       },
       {
-        "subtopic_id": "XI_I_EI",
-        "subtopic_title": "I E-I. Regalian Doctrine, A&D Lands (R.A. 11573), LRA & Register of Deeds",
-        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/I E-I. Regalian Doctrine and LRA.txt",
+        "subtopic_id": "XI_IE",
+        "subtopic_title": "E. The Regalian Doctrine",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/E. The Regalian Doctrine.txt",
         "cases": [
           {
             "id": "XI_IE_01",
@@ -1622,12 +1702,26 @@
             "id": "XI_IE_06",
             "title": "Bureau of Forestry vs. CA, L-37995, Aug. 31, 1987",
             "file": "digests/XI. LAND TITLES AND DEEDS/Bureau of Forestry v. CA, 31 August 1987.txt"
-          },
+          }
+        ]
+      },
+      {
+        "subtopic_id": "XI_IF",
+        "subtopic_title": "F. Classification of Public Lands",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/F. Classification of Public Lands.txt",
+        "cases": [
           {
             "id": "XI_IF_01",
             "title": "Secretary of DENR vs. Mayor Jose S. Yap, G.R. No. 167707 & 173775, Oct. 8, 2008",
             "file": "digests/XI. LAND TITLES AND DEEDS/Secretary of DENR v. Mayor Jose Yap, 8 October 2008.txt"
-          },
+          }
+        ]
+      },
+      {
+        "subtopic_id": "XI_IG",
+        "subtopic_title": "G. Alienable and Disposable Lands of the Public Domain (R.A. 11573)",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/G. Alienable and Disposable Lands of the Public Domain.txt",
+        "cases": [
           {
             "id": "XI_IG_01",
             "title": "Philippine Navy Golf Club vs. Abaya, G.R. No. 235619, July 13, 2020",
@@ -1652,12 +1746,26 @@
             "id": "XI_IG_05",
             "title": "Chavez vs. Public Estate Authority, G.R. No. 133250, July 9, 2002",
             "file": "digests/XI. LAND TITLES AND DEEDS/Chavez v. PEA, 9 July 2002.txt"
-          },
+          }
+        ]
+      },
+      {
+        "subtopic_id": "XI_IH",
+        "subtopic_title": "H. Jurisdiction over Land Registration Proceedings",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/H. Jurisdiction over Land Registration Proceedings.txt",
+        "cases": [
           {
             "id": "XI_IH_01",
             "title": "Republic vs. Bantigue Point Dev't. Corp., G.R. No. 162322, March 14, 2012",
             "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Bantigue Point, 14 March 2012.txt"
-          },
+          }
+        ]
+      },
+      {
+        "subtopic_id": "XI_II",
+        "subtopic_title": "I. The Land Registration Authority (LRA) & Register of Deeds",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/I. The Land Registration Authority (LRA).txt",
+        "cases": [
           {
             "id": "XI_II_01",
             "title": "Laburada vs. LRA, G.R. No. 101387, March 11, 1998",
@@ -1696,9 +1804,9 @@
         ]
       },
       {
-        "subtopic_id": "XI_II_AB",
-        "subtopic_title": "II A-B. Original Land Registration, Who May Apply & Alien Ownership",
-        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/II A-B. Original Land Registration.txt",
+        "subtopic_id": "XI_II_A",
+        "subtopic_title": "II. ORIGINAL LAND REGISTRATION PROCEEDINGS - A. Who may apply?",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/II. Original Land Registration Proceedings - A. Who may apply.txt",
         "cases": [
           {
             "id": "XI_IIA_01",
@@ -1816,6 +1924,12 @@
             "file": "digests/XI. LAND TITLES AND DEEDS/Willem Beumer v. Avelina Amores, 3 December 2012.txt"
           }
         ]
+      },
+      {
+        "subtopic_id": "XI_II_B",
+        "subtopic_title": "B. Venue of Proceedings",
+        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/B. Venue of Proceedings.txt",
+        "cases": []
       }
     ]
   }
