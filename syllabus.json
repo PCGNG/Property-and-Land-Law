@@ -1,3 +1,6 @@
+Got it—I will provide the complete `syllabus.json` every time going forward. Here is the full updated file with both **III. RIGHT OF ACCESSION** (`A`, `B`, `C`) and **VII. USUFRUCT** (`A` through `J`) separated into individual subtopics:
+
+```json
 [
   {
     "topic_title": "I. PROPERTY: GENERAL PROVISIONS",
@@ -303,6 +306,24 @@
   {
     "topic_title": "III. RIGHT OF ACCESSION",
     "subtopics": [
+      {
+        "subtopic_id": "III_A",
+        "subtopic_title": "A. Concept - Art. 440",
+        "overview_file": "Overviews/III. RIGHT OF ACCESSION/A. Concept - Art. 440.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "III_B",
+        "subtopic_title": "B. General Principles of Accession",
+        "overview_file": "Overviews/III. RIGHT OF ACCESSION/B. General Principles of Accession.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "III_C",
+        "subtopic_title": "C. Kinds of Accession",
+        "overview_file": "Overviews/III. RIGHT OF ACCESSION/C. Kinds of Accession.txt",
+        "cases": []
+      },
       {
         "subtopic_id": "III_C1",
         "subtopic_title": "C 1. Accession Discreta (Fruits) - Art. 441",
@@ -1035,21 +1056,76 @@
     "topic_title": "VII. USUFRUCT",
     "subtopics": [
       {
-        "subtopic_id": "VII_FJ",
-        "subtopic_title": "A-J. Concept, Rights, Obligations & Extinguishment (Arts. 562-606)",
-        "overview_file": "Overviews/VII. USUFRUCT/A-J. Usufruct Overview.txt",
+        "subtopic_id": "VII_A",
+        "subtopic_title": "A. Concept - (Art. 562)",
+        "overview_file": "Overviews/VII. USUFRUCT/A. Concept - (Art. 562).txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VII_B",
+        "subtopic_title": "B. Historical considerations",
+        "overview_file": "Overviews/VII. USUFRUCT/B. Historical considerations.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VII_C",
+        "subtopic_title": "C. Characteristics of Usufruct",
+        "overview_file": "Overviews/VII. USUFRUCT/C. Characteristics of Usufruct.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VII_D",
+        "subtopic_title": "D. Usufruct distinguished from",
+        "overview_file": "Overviews/VII. USUFRUCT/D. Usufruct distinguished from.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VII_E",
+        "subtopic_title": "E. Classes of Usufruct",
+        "overview_file": "Overviews/VII. USUFRUCT/E. Classes of Usufruct.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VII_F",
+        "subtopic_title": "F. Rights of Usufructuary",
+        "overview_file": "Overviews/VII. USUFRUCT/F. Rights of Usufructuary.txt",
         "cases": [
           {
             "id": "VII_F_01",
             "title": "Moralidad v. Sps. Pernes, 3 August 2006",
             "file": "digests/VII. USUFRUCT/Moralidad v. Sps. Pernes, 3 August 2006.txt"
-          },
+          }
+        ]
+      },
+      {
+        "subtopic_id": "VII_G",
+        "subtopic_title": "G. Rights of the naked owner",
+        "overview_file": "Overviews/VII. USUFRUCT/G. Rights of the naked owner.txt",
+        "cases": [
           {
             "id": "VII_G_01",
             "title": "Hemedes v. CA, 8 October 1999",
             "file": "digests/VII. USUFRUCT/Hemedes v. CA, 8 October 1999.txt"
           }
         ]
+      },
+      {
+        "subtopic_id": "VII_H",
+        "subtopic_title": "H. Obligations of Usufructuary",
+        "overview_file": "Overviews/VII. USUFRUCT/H. Obligations of Usufructuary.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VII_I",
+        "subtopic_title": "I. Special Cases of usufruct",
+        "overview_file": "Overviews/VII. USUFRUCT/I. Special Cases of usufruct.txt",
+        "cases": []
+      },
+      {
+        "subtopic_id": "VII_J",
+        "subtopic_title": "J. Extinguishment of usufruct (Art. 603)",
+        "overview_file": "Overviews/VII. USUFRUCT/J. Extinguishment of usufruct (Art. 603).txt",
+        "cases": []
       }
     ]
   },
@@ -1747,3 +1823,5 @@
     ]
   }
 ]
+
+```
