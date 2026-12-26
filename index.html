@@ -147,10 +147,13 @@
       font-style: normal;
       font-size: 0.95rem;
       color: var(--text-main);
+      text-align: justify;
+      text-justify: inter-word;
     }
 
     .pane-middle .pane-body {
       text-align: justify;
+      text-justify: inter-word;
       font-size: 0.95rem;
       font-style: normal;
       color: var(--text-main);
@@ -158,9 +161,24 @@
 
     .pane-right .pane-body {
       text-align: justify;
+      text-justify: inter-word;
       font-size: calc(0.95rem * var(--font-scale));
       font-style: normal;
     }
+
+    .doc-heading {
+      margin: 14px 0 8px;
+      color: var(--primary);
+      font-weight: 800;
+      font-style: normal;
+      text-align: justify;
+      text-justify: inter-word;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    h2.doc-heading { font-size: 1.25rem; }
+    h3.doc-heading { font-size: 1.15rem; }
+    h4.doc-heading { font-size: 1.05rem; border-bottom: none; padding-bottom: 0; }
 
     .topic-divider {
       border: 0;
@@ -246,7 +264,8 @@
       justify-content: space-between;
       gap: 6px;
       cursor: pointer;
-      text-align: left;
+      text-align: justify;
+      text-justify: inter-word;
     }
 
     .case-item:hover { background: #eef4fb; }
@@ -463,6 +482,14 @@
         continue;
       }
 
+      const headingMatch = trimmed.match(/^(#{1,4})\s+(.+)$/);
+      if (headingMatch) {
+        const level = Math.min(4, Math.max(2, headingMatch[1].length + 1));
+        out.push(`<h${level} class="doc-heading">${headingMatch[2]}</h${level}>`);
+        paragraphStart = true;
+        continue;
+      }
+
       let formattedLine = rawLine;
       if (onlyAtParagraphStart) {
         if (paragraphStart) {
@@ -482,7 +509,7 @@
       paragraphStart = false;
     }
 
-    return out.join("<br>").replace(/<\/hr><br>/g, "</hr>").replace(/<br><hr/g, "<hr");
+    return out.join("<br>").replace(/<\/h[2-4]><br>/g, (m) => m.replace("<br>", "")).replace(/<\/hr><br>/g, "<hr class=\"topic-divider\" />").replace(/<br><hr/g, "<hr");
   }
 
   function updateProgress() {
