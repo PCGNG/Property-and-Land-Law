@@ -7,36 +7,12 @@
         "subtopic_title": "A 1. Immovable or Real Property - Art. 415",
         "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/A 1. Immovable or Real Property - Art. 415.txt",
         "cases": [
-          {
-            "id": "I_A1_01",
-            "title": "MERALCO v. The City Assessor and City Treasurer of Lucena City, 5 August 2015",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/MERALCO v. The City Assessor and City Treasurer of Lucena City, 5 August 2015.txt"
-          },
-          {
-            "id": "I_A1_02",
-            "title": "Capitol Wireless v. Province of Batangas, 30 May 2016",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Capitol Wireless v. Province of Batangas, 30 May 2016.txt"
-          },
-          {
-            "id": "I_A1_03",
-            "title": "Fels Energy v. Province of Batangas, 16 February 2007",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Fels Energy v. Province of Batangas, 16 February 2007.txt"
-          },
-          {
-            "id": "I_A1_04",
-            "title": "Laurel v. Abrogar, 27 February 2006 as reconsidered 13 January 2009",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Laurel v. Abrogar, 27 February 2006.txt"
-          },
-          {
-            "id": "I_A1_05",
-            "title": "PLDT v. Alvarez, 5 March 2014",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/PLDT v. Alvarez, 5 March 2014.txt"
-          },
-          {
-            "id": "I_A1_06",
-            "title": "Chiang v. PLDT, 13 December 2017",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Chiang v. PLDT, 13 December 2017.txt"
-          }
+          { "id": "I_A1_01", "title": "MERALCO v. The City Assessor and City Treasurer of Lucena City, 5 August 2015", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/MERALCO v. The City Assessor and City Treasurer of Lucena City, 5 August 2015.txt" },
+          { "id": "I_A1_02", "title": "Capitol Wireless v. Province of Batangas, 30 May 2016", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Capitol Wireless v. Province of Batangas, 30 May 2016.txt" },
+          { "id": "I_A1_03", "title": "Fels Energy v. Province of Batangas, 16 February 2007", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Fels Energy v. Province of Batangas, 16 February 2007.txt" },
+          { "id": "I_A1_04", "title": "Laurel v. Abrogar, 27 February 2006 as reconsidered 13 January 2009", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Laurel v. Abrogar, 27 February 2006.txt" },
+          { "id": "I_A1_05", "title": "PLDT v. Alvarez, 5 March 2014", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/PLDT v. Alvarez, 5 March 2014.txt" },
+          { "id": "I_A1_06", "title": "Chiang v. PLDT, 13 December 2017", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Chiang v. PLDT, 13 December 2017.txt" }
         ]
       },
       {
@@ -44,64 +20,23 @@
         "subtopic_title": "A 2. Movable or Personal Property - Arts. 416-417",
         "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/A 2. Movable or Personal Property - Arts. 416-417.txt",
         "cases": [
-          {
-            "id": "I_A2_01",
-            "title": "Strochecker v. Ramirez, 44 P 933",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Strochecker v. Ramirez, 44 P 933.txt"
-          },
-          {
-            "id": "I_A2_02",
-            "title": "Tsai v. CA, 2 October 2001",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Tsai v. CA, 2 October 2001.txt"
-          },
-          {
-            "id": "I_A2_03",
-            "title": "Serg's v. PCU Leasing, 338 S 499",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Sergs v. PCU Leasing, 338 S 499.txt"
-          },
-          {
-            "id": "I_A2_04",
-            "title": "Tumalad v. Vicencio, 41 S 143",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Tumalad v. Vicencio, 41 S 143.txt"
-          },
-          {
-            "id": "I_A2_05",
-            "title": "Makati Leasing v. Wearever Textile, 122 S 296",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Makati Leasing v. Wearever Textile, 122 S 296.txt"
-          },
-          {
-            "id": "I_A2_06",
-            "title": "Burgos v. Chief of Staff, 133 S 800",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Burgos v. Chief of Staff, 133 S 800.txt"
-          },
-          {
-            "id": "I_A2_07",
-            "title": "Berkenkotter v. CuUnjieng, 61 P 363",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Berkenkotter v. CuUnjieng, 61 P 363.txt"
-          },
-          {
-            "id": "I_A2_08",
-            "title": "Davao Sawmill v. Castillo, 61 P 709",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Davao Sawmill v. Castillo, 61 P 709.txt"
-          }
+          { "id": "I_A2_01", "title": "Strochecker v. Ramirez, 44 P 933", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Strochecker v. Ramirez, 44 P 933.txt" },
+          { "id": "I_A2_02", "title": "Tsai v. CA, 2 October 2001", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Tsai v. CA, 2 October 2001.txt" },
+          { "id": "I_A2_03", "title": "Serg's v. PCU Leasing, 338 S 499", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Sergs v. PCU Leasing, 338 S 499.txt" },
+          { "id": "I_A2_04", "title": "Tumalad v. Vicencio, 41 S 143", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Tumalad v. Vicencio, 41 S 143.txt" },
+          { "id": "I_A2_05", "title": "Makati Leasing v. Wearever Textile, 122 S 296", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Makati Leasing v. Wearever Textile, 122 S 296.txt" },
+          { "id": "I_A2_06", "title": "Burgos v. Chief of Staff, 133 S 800", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Burgos v. Chief of Staff, 133 S 800.txt" },
+          { "id": "I_A2_07", "title": "Berkenkotter v. CuUnjieng, 61 P 363", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Berkenkotter v. CuUnjieng, 61 P 363.txt" },
+          { "id": "I_A2_08", "title": "Davao Sawmill v. Castillo, 61 P 709", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Davao Sawmill v. Castillo, 61 P 709.txt" }
         ]
       },
-      {
-        "subtopic_id": "I_A3",
-        "subtopic_title": "A 3. Importance and Significance of Classification",
-        "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/A 3. Importance and Significance of Classification.txt",
-        "cases": []
-      },
+      { "subtopic_id": "I_A3", "subtopic_title": "A 3. Importance and Significance of Classification", "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/A 3. Importance and Significance of Classification.txt", "cases": [] },
       {
         "subtopic_id": "I_B1",
         "subtopic_title": "B 1. Res Nullius",
         "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/B 1. Res Nullius.txt",
         "cases": [
-          {
-            "id": "I_B1_01",
-            "title": "RP v. Guzman, 18 February 2000",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/RP v. Guzman, 18 February 2000.txt"
-          }
+          { "id": "I_B1_01", "title": "RP v. Guzman, 18 February 2000", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/RP v. Guzman, 18 February 2000.txt" }
         ]
       },
       {
@@ -109,41 +44,13 @@
         "subtopic_title": "B 2. Public Domain (cf. Patrimonial) - Arts. 419, 420-422, 424",
         "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/B 2. Public Domain.txt",
         "cases": [
-          {
-            "id": "I_B2_01",
-            "title": "PNOC AFC v. NGCP, 4 September 2019",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/PNOC AFC v. NGCP, 4 September 2019.txt"
-          },
-          {
-            "id": "I_B2_02",
-            "title": "Camarines Sur v. Robredo, 18 September 2009",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Camarines Sur v. Robredo, 18 September 2009.txt"
-          },
-          {
-            "id": "I_B2_03",
-            "title": "Central Mindanao University v. Executive Secretary, 21 September 2010",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Central Mindanao University v. Executive Secretary, 21 September 2010.txt"
-          },
-          {
-            "id": "I_B2_04",
-            "title": "Chavez v. PEA, 415 S 403",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Chavez v. PEA, 415 S 403.txt"
-          },
-          {
-            "id": "I_B2_05",
-            "title": "Cruz v. Secretary, 347 S 128",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Cruz v. Secretary, 347 S 128.txt"
-          },
-          {
-            "id": "I_B2_06",
-            "title": "La Bugal-B'laan v. Secretary, 27 January 2004; 1 December 2004",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/La Bugal-Blaan v. Secretary, 27 January 2004.txt"
-          },
-          {
-            "id": "I_B2_07",
-            "title": "Usero v. CA, 26 January 2005",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Usero v. CA, 26 January 2005.txt"
-          }
+          { "id": "I_B2_01", "title": "PNOC AFC v. NGCP, 4 September 2019", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/PNOC AFC v. NGCP, 4 September 2019.txt" },
+          { "id": "I_B2_02", "title": "Camarines Sur v. Robredo, 18 September 2009", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Camarines Sur v. Robredo, 18 September 2009.txt" },
+          { "id": "I_B2_03", "title": "Central Mindanao University v. Executive Secretary, 21 September 2010", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Central Mindanao University v. Executive Secretary, 21 September 2010.txt" },
+          { "id": "I_B2_04", "title": "Chavez v. PEA, 415 S 403", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Chavez v. PEA, 415 S 403.txt" },
+          { "id": "I_B2_05", "title": "Cruz v. Secretary, 347 S 128", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Cruz v. Secretary, 347 S 128.txt" },
+          { "id": "I_B2_06", "title": "La Bugal-B'laan v. Secretary, 27 January 2004; 1 December 2004", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/La Bugal-Blaan v. Secretary, 27 January 2004.txt" },
+          { "id": "I_B2_07", "title": "Usero v. CA, 26 January 2005", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Usero v. CA, 26 January 2005.txt" }
         ]
       },
       {
@@ -151,35 +58,13 @@
         "subtopic_title": "B 3. Private Property",
         "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/B 3. Private Property.txt",
         "cases": [
-          {
-            "id": "I_B3_01",
-            "title": "Republic v. Pasig Rizal Co., Inc., 15 February 2022",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Republic v. Pasig Rizal Co., Inc., 15 February 2022.txt"
-          },
-          {
-            "id": "I_B3_02",
-            "title": "Philippine Banking Corporation v. Lui She, 128 P 53",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Philippine Banking Corporation v. Lui She, 128 P 53.txt"
-          },
-          {
-            "id": "I_B3_03",
-            "title": "Beumer v. Amores, 686 SCRA 546",
-            "file": "digests/I. PROPERTY GENERAL PROVISIONS/Beumer v. Amores, 686 SCRA 546.txt"
-          }
+          { "id": "I_B3_01", "title": "Republic v. Pasig Rizal Co., Inc., 15 February 2022", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Republic v. Pasig Rizal Co., Inc., 15 February 2022.txt" },
+          { "id": "I_B3_02", "title": "Philippine Banking Corporation v. Lui She, 128 P 53", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Philippine Banking Corporation v. Lui She, 128 P 53.txt" },
+          { "id": "I_B3_03", "title": "Beumer v. Amores, 686 SCRA 546", "file": "Digests/I. PROPERTY GENERAL PROVISIONS/Beumer v. Amores, 686 SCRA 546.txt" }
         ]
       },
-      {
-        "subtopic_id": "I_B4",
-        "subtopic_title": "B 4. Effect and Significance of Classification as Public Dominion",
-        "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/B 4. Effect and Significance of Classification as Public Dominion.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "I_C",
-        "subtopic_title": "C. Other Classifications",
-        "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/C. Other Classifications.txt",
-        "cases": []
-      }
+      { "subtopic_id": "I_B4", "subtopic_title": "B 4. Effect and Significance of Classification as Public Dominion", "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/B 4. Effect and Significance of Classification as Public Dominion.txt", "cases": [] },
+      { "subtopic_id": "I_C", "subtopic_title": "C. Other Classifications", "overview_file": "Overviews/I. PROPERTY GENERAL PROVISIONS/C. Other Classifications.txt", "cases": [] }
     ]
   },
   {
@@ -190,21 +75,9 @@
         "subtopic_title": "1-2. Definition & Bundle of Rights (Art. 429)",
         "overview_file": "Overviews/II. OWNERSHIP IN GENERAL/1-2. Definition and Bundle of Rights.txt",
         "cases": [
-          {
-            "id": "II_2_01",
-            "title": "The Heirs of Cullado v. Gutierrez, 30 July 2019",
-            "file": "digests/II. OWNERSHIP IN GENERAL/The Heirs of Cullado v. Gutierrez, 30 July 2019.txt"
-          },
-          {
-            "id": "II_2_02",
-            "title": "Sabio v. International, 4 September 2001",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Sabio v. International, 4 September 2001.txt"
-          },
-          {
-            "id": "II_2_03",
-            "title": "Tayag v. Lacson, 25 March 2004",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Tayag v. Lacson, 25 March 2004.txt"
-          }
+          { "id": "II_2_01", "title": "The Heirs of Cullado v. Gutierrez, 30 July 2019", "file": "Digests/II. OWNERSHIP IN GENERAL/The Heirs of Cullado v. Gutierrez, 30 July 2019.txt" },
+          { "id": "II_2_02", "title": "Sabio v. International, 4 September 2001", "file": "Digests/II. OWNERSHIP IN GENERAL/Sabio v. International, 4 September 2001.txt" },
+          { "id": "II_2_03", "title": "Tayag v. Lacson, 25 March 2004", "file": "Digests/II. OWNERSHIP IN GENERAL/Tayag v. Lacson, 25 March 2004.txt" }
         ]
       },
       {
@@ -212,46 +85,14 @@
         "subtopic_title": "3. Specific Rights & Actions to Recover Possession/Ownership",
         "overview_file": "Overviews/II. OWNERSHIP IN GENERAL/3. Specific Rights and Actions to Recover.txt",
         "cases": [
-          {
-            "id": "II_3_01",
-            "title": "Diana Barber, et al. vs. Rolando Chua, G.R. No. 205630, January 12, 2021",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Diana Barber v. Rolando Chua, 12 January 2021.txt"
-          },
-          {
-            "id": "II_3_02",
-            "title": "Reyes v. Manalo, 22 September 2020",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Reyes v. Manalo, 22 September 2020.txt"
-          },
-          {
-            "id": "II_3_03",
-            "title": "Heirs of Cullado v. Gutierrez, 30 July 2019",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Heirs of Cullado v. Gutierrez, 30 July 2019.txt"
-          },
-          {
-            "id": "II_3_04",
-            "title": "Encarnacion v. Amigo, 502 S 151",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Encarnacion v. Amigo, 502 S 151.txt"
-          },
-          {
-            "id": "II_3_05",
-            "title": "Heirs of Laurora v. Sterling, 9 April 2003",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Heirs of Laurora v. Sterling, 9 April 2003.txt"
-          },
-          {
-            "id": "II_3_06",
-            "title": "PNB v. CA, 17 January 2002",
-            "file": "digests/II. OWNERSHIP IN GENERAL/PNB v. CA, 17 January 2002.txt"
-          },
-          {
-            "id": "II_3_07",
-            "title": "Fabella v. CA, 9 August 2001",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Fabella v. CA, 9 August 2001.txt"
-          },
-          {
-            "id": "II_3_08",
-            "title": "Del Rosario v. Sps. Manuel, 16 January 2004",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Del Rosario v. Sps. Manuel, 16 January 2004.txt"
-          }
+          { "id": "II_3_01", "title": "Diana Barber, et al. vs. Rolando Chua, G.R. No. 205630, January 12, 2021", "file": "Digests/II. OWNERSHIP IN GENERAL/Diana Barber v. Rolando Chua, 12 January 2021.txt" },
+          { "id": "II_3_02", "title": "Reyes v. Manalo, 22 September 2020", "file": "Digests/II. OWNERSHIP IN GENERAL/Reyes v. Manalo, 22 September 2020.txt" },
+          { "id": "II_3_03", "title": "Heirs of Cullado v. Gutierrez, 30 July 2019", "file": "Digests/II. OWNERSHIP IN GENERAL/Heirs of Cullado v. Gutierrez, 30 July 2019.txt" },
+          { "id": "II_3_04", "title": "Encarnacion v. Amigo, 502 S 151", "file": "Digests/II. OWNERSHIP IN GENERAL/Encarnacion v. Amigo, 502 S 151.txt" },
+          { "id": "II_3_05", "title": "Heirs of Laurora v. Sterling, 9 April 2003", "file": "Digests/II. OWNERSHIP IN GENERAL/Heirs of Laurora v. Sterling, 9 April 2003.txt" },
+          { "id": "II_3_06", "title": "PNB v. CA, 17 January 2002", "file": "Digests/II. OWNERSHIP IN GENERAL/PNB v. CA, 17 January 2002.txt" },
+          { "id": "II_3_07", "title": "Fabella v. CA, 9 August 2001", "file": "Digests/II. OWNERSHIP IN GENERAL/Fabella v. CA, 9 August 2001.txt" },
+          { "id": "II_3_08", "title": "Del Rosario v. Sps. Manuel, 16 January 2004", "file": "Digests/II. OWNERSHIP IN GENERAL/Del Rosario v. Sps. Manuel, 16 January 2004.txt" }
         ]
       },
       {
@@ -259,21 +100,9 @@
         "subtopic_title": "4a. General Limitations of Ownership",
         "overview_file": "Overviews/II. OWNERSHIP IN GENERAL/4a. General Limitations.txt",
         "cases": [
-          {
-            "id": "II_4a_01",
-            "title": "RP v. CA, 31 March 2005",
-            "file": "digests/II. OWNERSHIP IN GENERAL/RP v. CA, 31 March 2005.txt"
-          },
-          {
-            "id": "II_4a_02",
-            "title": "ATO and MCIAA v. Gapuco, 30 June 2005",
-            "file": "digests/II. OWNERSHIP IN GENERAL/ATO and MCIAA v. Gapuco, 30 June 2005.txt"
-          },
-          {
-            "id": "II_4a_03",
-            "title": "RP v. Lim, 29 June 2005",
-            "file": "digests/II. OWNERSHIP IN GENERAL/RP v. Lim, 29 June 2005.txt"
-          }
+          { "id": "II_4a_01", "title": "RP v. CA, 31 March 2005", "file": "Digests/II. OWNERSHIP IN GENERAL/RP v. CA, 31 March 2005.txt" },
+          { "id": "II_4a_02", "title": "ATO and MCIAA v. Gapuco, 30 June 2005", "file": "Digests/II. OWNERSHIP IN GENERAL/ATO and MCIAA v. Gapuco, 30 June 2005.txt" },
+          { "id": "II_4a_03", "title": "RP v. Lim, 29 June 2005", "file": "Digests/II. OWNERSHIP IN GENERAL/RP v. Lim, 29 June 2005.txt" }
         ]
       },
       {
@@ -281,21 +110,9 @@
         "subtopic_title": "4b. Specific Limitations of Ownership",
         "overview_file": "Overviews/II. OWNERSHIP IN GENERAL/4b. Specific Limitations.txt",
         "cases": [
-          {
-            "id": "II_4b_01",
-            "title": "TLC v. AAVA / Aquino v. AAVA / AAVA v. Municipality of Muntinlupa, July 7, 2010",
-            "file": "digests/II. OWNERSHIP IN GENERAL/TLC v. AAVA, 7 July 2010.txt"
-          },
-          {
-            "id": "II_4b_02",
-            "title": "Fajardo v. Freedom to Build, 1 August 2000",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Fajardo v. Freedom to Build, 1 August 2000.txt"
-          },
-          {
-            "id": "II_4b_03",
-            "title": "Ayala Corp. v. Ray Burton, 294 S 48",
-            "file": "digests/II. OWNERSHIP IN GENERAL/Ayala Corp. v. Ray Burton, 294 S 48.txt"
-          }
+          { "id": "II_4b_01", "title": "TLC v. AAVA / Aquino v. AAVA / AAVA v. Municipality of Muntinlupa, July 7, 2010", "file": "Digests/II. OWNERSHIP IN GENERAL/TLC v. AAVA, 7 July 2010.txt" },
+          { "id": "II_4b_02", "title": "Fajardo v. Freedom to Build, 1 August 2000", "file": "Digests/II. OWNERSHIP IN GENERAL/Fajardo v. Freedom to Build, 1 August 2000.txt" },
+          { "id": "II_4b_03", "title": "Ayala Corp. v. Ray Burton, 294 S 48", "file": "Digests/II. OWNERSHIP IN GENERAL/Ayala Corp. v. Ray Burton, 294 S 48.txt" }
         ]
       }
     ]
@@ -303,34 +120,15 @@
   {
     "topic_title": "III. RIGHT OF ACCESSION",
     "subtopics": [
-      {
-        "subtopic_id": "III_A",
-        "subtopic_title": "A. Concept - Art. 440",
-        "overview_file": "Overviews/III. RIGHT OF ACCESSION/A. Concept - Art. 440.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "III_B",
-        "subtopic_title": "B. General Principles of Accession",
-        "overview_file": "Overviews/III. RIGHT OF ACCESSION/B. General Principles of Accession.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "III_C",
-        "subtopic_title": "C. Kinds of Accession",
-        "overview_file": "Overviews/III. RIGHT OF ACCESSION/C. Kinds of Accession.txt",
-        "cases": []
-      },
+      { "subtopic_id": "III_A", "subtopic_title": "A. Concept - Art. 440", "overview_file": "Overviews/III. RIGHT OF ACCESSION/A. Concept - Art. 440.txt", "cases": [] },
+      { "subtopic_id": "III_B", "subtopic_title": "B. General Principles of Accession", "overview_file": "Overviews/III. RIGHT OF ACCESSION/B. General Principles of Accession.txt", "cases": [] },
+      { "subtopic_id": "III_C", "subtopic_title": "C. Kinds of Accession", "overview_file": "Overviews/III. RIGHT OF ACCESSION/C. Kinds of Accession.txt", "cases": [] },
       {
         "subtopic_id": "III_C1",
         "subtopic_title": "C 1. Accession Discreta (Fruits) - Art. 441",
         "overview_file": "Overviews/III. RIGHT OF ACCESSION/C 1. Accession Discreta.txt",
         "cases": [
-          {
-            "id": "III_C1_01",
-            "title": "Siari Valley v. Lucasan, 97 P 987",
-            "file": "digests/III. RIGHT OF ACCESSION/Siari Valley v. Lucasan, 97 P 987.txt"
-          }
+          { "id": "III_C1_01", "title": "Siari Valley v. Lucasan, 97 P 987", "file": "Digests/III. RIGHT OF ACCESSION/Siari Valley v. Lucasan, 97 P 987.txt" }
         ]
       },
       {
@@ -338,46 +136,14 @@
         "subtopic_title": "C 2a. Accession Artificial or Industrial (BPS)",
         "overview_file": "Overviews/III. RIGHT OF ACCESSION/C 2a. Accession Artificial or Industrial.txt",
         "cases": [
-          {
-            "id": "III_C2a_01",
-            "title": "Princess Rachel Development Corp. v. Hill View Marketing Corp., 2 June 2020",
-            "file": "digests/III. RIGHT OF ACCESSION/Princess Rachel Development Corp. v. Hill View Marketing Corp., 2 June 2020.txt"
-          },
-          {
-            "id": "III_C2a_02",
-            "title": "Onesimo Agapito v. Marilyn F. Agapito, 4 July 2022",
-            "file": "digests/III. RIGHT OF ACCESSION/Onesimo Agapito v. Marilyn F. Agapito, 4 July 2022.txt"
-          },
-          {
-            "id": "III_C2a_03",
-            "title": "Sps. Belvis v. Sps. Erola, 24 July 2019",
-            "file": "digests/III. RIGHT OF ACCESSION/Sps. Belvis v. Sps. Erola, 24 July 2019.txt"
-          },
-          {
-            "id": "III_C2a_04",
-            "title": "Pada-Kilario v. CA, 19 January 2000",
-            "file": "digests/III. RIGHT OF ACCESSION/Pada-Kilario v. CA, 19 January 2000.txt"
-          },
-          {
-            "id": "III_C2a_05",
-            "title": "Josefa v. San Buenaventura, 2 March 2006",
-            "file": "digests/III. RIGHT OF ACCESSION/Josefa v. San Buenaventura, 2 March 2006.txt"
-          },
-          {
-            "id": "III_C2a_06",
-            "title": "Santos v. IAC, 186 S 694",
-            "file": "digests/III. RIGHT OF ACCESSION/Santos v. IAC, 186 S 694.txt"
-          },
-          {
-            "id": "III_C2a_07",
-            "title": "Torbela v. Rosario, 661 S",
-            "file": "digests/III. RIGHT OF ACCESSION/Torbela v. Rosario, 661 S.txt"
-          },
-          {
-            "id": "III_C2a_08",
-            "title": "Pershing Tan v. CA, 148 S 54",
-            "file": "digests/III. RIGHT OF ACCESSION/Pershing Tan v. CA, 148 S 54.txt"
-          }
+          { "id": "III_C2a_01", "title": "Princess Rachel Development Corp. v. Hill View Marketing Corp., 2 June 2020", "file": "Digests/III. RIGHT OF ACCESSION/Princess Rachel Development Corp. v. Hill View Marketing Corp., 2 June 2020.txt" },
+          { "id": "III_C2a_02", "title": "Onesimo Agapito v. Marilyn F. Agapito, 4 July 2022", "file": "Digests/III. RIGHT OF ACCESSION/Onesimo Agapito v. Marilyn F. Agapito, 4 July 2022.txt" },
+          { "id": "III_C2a_03", "title": "Sps. Belvis v. Sps. Erola, 24 July 2019", "file": "Digests/III. RIGHT OF ACCESSION/Sps. Belvis v. Sps. Erola, 24 July 2019.txt" },
+          { "id": "III_C2a_04", "title": "Pada-Kilario v. CA, 19 January 2000", "file": "Digests/III. RIGHT OF ACCESSION/Pada-Kilario v. CA, 19 January 2000.txt" },
+          { "id": "III_C2a_05", "title": "Josefa v. San Buenaventura, 2 March 2006", "file": "Digests/III. RIGHT OF ACCESSION/Josefa v. San Buenaventura, 2 March 2006.txt" },
+          { "id": "III_C2a_06", "title": "Santos v. IAC, 186 S 694", "file": "Digests/III. RIGHT OF ACCESSION/Santos v. IAC, 186 S 694.txt" },
+          { "id": "III_C2a_07", "title": "Torbela v. Rosario, 661 S", "file": "Digests/III. RIGHT OF ACCESSION/Torbela v. Rosario, 661 S.txt" },
+          { "id": "III_C2a_08", "title": "Pershing Tan v. CA, 148 S 54", "file": "Digests/III. RIGHT OF ACCESSION/Pershing Tan v. CA, 148 S 54.txt" }
         ]
       },
       {
@@ -385,91 +151,23 @@
         "subtopic_title": "C 2b. Accession Natural (Alluvion, Avulsion, Change of Course, Islands)",
         "overview_file": "Overviews/III. RIGHT OF ACCESSION/C 2b. Accession Natural.txt",
         "cases": [
-          {
-            "id": "III_C2b_01",
-            "title": "Republic v. Tongson, 28 July 2020",
-            "file": "digests/III. RIGHT OF ACCESSION/Republic v. Tongson, 28 July 2020.txt"
-          },
-          {
-            "id": "III_C2b_02",
-            "title": "New Regent Sources, Inc. v. Tanjuatco, 9 May 2009",
-            "file": "digests/III. RIGHT OF ACCESSION/New Regent Sources, Inc. v. Tanjuatco, 9 May 2009.txt"
-          },
-          {
-            "id": "III_C2b_03",
-            "title": "Khemani v. Heirs, 540 S 83",
-            "file": "digests/III. RIGHT OF ACCESSION/Khemani v. Heirs, 540 S 83.txt"
-          },
-          {
-            "id": "III_C2b_04",
-            "title": "Bagaipo v. Lozano, 8 December 2000",
-            "file": "digests/III. RIGHT OF ACCESSION/Bagaipo v. Lozano, 8 December 2000.txt"
-          },
-          {
-            "id": "III_C2b_05",
-            "title": "Reynante v. CA, 8 April 1992",
-            "file": "digests/III. RIGHT OF ACCESSION/Reynante v. CA, 8 April 1992.txt"
-          },
-          {
-            "id": "III_C2b_06",
-            "title": "Desamparado Vda. de Nazareno v. CA, 26 June 1996",
-            "file": "digests/III. RIGHT OF ACCESSION/Desamparado Vda. de Nazareno v. CA, 26 June 1996.txt"
-          },
-          {
-            "id": "III_C2b_07",
-            "title": "Meneses v. CA, 246 S 374",
-            "file": "digests/III. RIGHT OF ACCESSION/Meneses v. CA, 246 S 374.txt"
-          },
-          {
-            "id": "III_C2b_08",
-            "title": "RP v. CA, 132 S 514",
-            "file": "digests/III. RIGHT OF ACCESSION/RP v. CA, 132 S 514.txt"
-          },
-          {
-            "id": "III_C2b_09",
-            "title": "Grande v. CA, 114 P 521",
-            "file": "digests/III. RIGHT OF ACCESSION/Grande v. CA, 114 P 521.txt"
-          },
-          {
-            "id": "III_C2b_10",
-            "title": "Agustin v. IAC, 187 S 218",
-            "file": "digests/III. RIGHT OF ACCESSION/Agustin v. IAC, 187 S 218.txt"
-          },
-          {
-            "id": "III_C2b_11",
-            "title": "Ronquillo v. CA, 195 S 433",
-            "file": "digests/III. RIGHT OF ACCESSION/Ronquillo v. CA, 195 S 433.txt"
-          },
-          {
-            "id": "III_C2b_12",
-            "title": "Cureg v. IAC, 177 S 313",
-            "file": "digests/III. RIGHT OF ACCESSION/Cureg v. IAC, 177 S 313.txt"
-          },
-          {
-            "id": "III_C2b_13",
-            "title": "Martinez v. Mun. of San Mateo, 6 P 3",
-            "file": "digests/III. RIGHT OF ACCESSION/Martinez v. Mun. of San Mateo, 6 P 3.txt"
-          },
-          {
-            "id": "III_C2b_14",
-            "title": "Ramos v. IAC, 5 July 1989",
-            "file": "digests/III. RIGHT OF ACCESSION/Ramos v. IAC, 5 July 1989.txt"
-          },
-          {
-            "id": "III_C2b_15",
-            "title": "Hilario v. City of Manila, 19 S 931",
-            "file": "digests/III. RIGHT OF ACCESSION/Hilario v. City of Manila, 19 S 931.txt"
-          },
-          {
-            "id": "III_C2b_16",
-            "title": "Degayo v. Magbanua-Dinglasan, 755 S 1",
-            "file": "digests/III. RIGHT OF ACCESSION/Degayo v. Magbanua-Dinglasan, 755 S 1.txt"
-          },
-          {
-            "id": "III_C2b_17",
-            "title": "Joqualing v. CA, 194 S 607",
-            "file": "digests/III. RIGHT OF ACCESSION/Joqualing v. CA, 194 S 607.txt"
-          }
+          { "id": "III_C2b_01", "title": "Republic v. Tongson, 28 July 2020", "file": "Digests/III. RIGHT OF ACCESSION/Republic v. Tongson, 28 July 2020.txt" },
+          { "id": "III_C2b_02", "title": "New Regent Sources, Inc. v. Tanjuatco, 9 May 2009", "file": "Digests/III. RIGHT OF ACCESSION/New Regent Sources, Inc. v. Tanjuatco, 9 May 2009.txt" },
+          { "id": "III_C2b_03", "title": "Khemani v. Heirs, 540 S 83", "file": "Digests/III. RIGHT OF ACCESSION/Khemani v. Heirs, 540 S 83.txt" },
+          { "id": "III_C2b_04", "title": "Bagaipo v. Lozano, 8 December 2000", "file": "Digests/III. RIGHT OF ACCESSION/Bagaipo v. Lozano, 8 December 2000.txt" },
+          { "id": "III_C2b_05", "title": "Reynante v. CA, 8 April 1992", "file": "Digests/III. RIGHT OF ACCESSION/Reynante v. CA, 8 April 1992.txt" },
+          { "id": "III_C2b_06", "title": "Desamparado Vda. de Nazareno v. CA, 26 June 1996", "file": "Digests/III. RIGHT OF ACCESSION/Desamparado Vda. de Nazareno v. CA, 26 June 1996.txt" },
+          { "id": "III_C2b_07", "title": "Meneses v. CA, 246 S 374", "file": "Digests/III. RIGHT OF ACCESSION/Meneses v. CA, 246 S 374.txt" },
+          { "id": "III_C2b_08", "title": "RP v. CA, 132 S 514", "file": "Digests/III. RIGHT OF ACCESSION/RP v. CA, 132 S 514.txt" },
+          { "id": "III_C2b_09", "title": "Grande v. CA, 114 P 521", "file": "Digests/III. RIGHT OF ACCESSION/Grande v. CA, 114 P 521.txt" },
+          { "id": "III_C2b_10", "title": "Agustin v. IAC, 187 S 218", "file": "Digests/III. RIGHT OF ACCESSION/Agustin v. IAC, 187 S 218.txt" },
+          { "id": "III_C2b_11", "title": "Ronquillo v. CA, 195 S 433", "file": "Digests/III. RIGHT OF ACCESSION/Ronquillo v. CA, 195 S 433.txt" },
+          { "id": "III_C2b_12", "title": "Cureg v. IAC, 177 S 313", "file": "Digests/III. RIGHT OF ACCESSION/Cureg v. IAC, 177 S 313.txt" },
+          { "id": "III_C2b_13", "title": "Martinez v. Mun. of San Mateo, 6 P 3", "file": "Digests/III. RIGHT OF ACCESSION/Martinez v. Mun. of San Mateo, 6 P 3.txt" },
+          { "id": "III_C2b_14", "title": "Ramos v. IAC, 5 July 1989", "file": "Digests/III. RIGHT OF ACCESSION/Ramos v. IAC, 5 July 1989.txt" },
+          { "id": "III_C2b_15", "title": "Hilario v. City of Manila, 19 S 931", "file": "Digests/III. RIGHT OF ACCESSION/Hilario v. City of Manila, 19 S 931.txt" },
+          { "id": "III_C2b_16", "title": "Degayo v. Magbanua-Dinglasan, 755 S 1", "file": "Digests/III. RIGHT OF ACCESSION/Degayo v. Magbanua-Dinglasan, 755 S 1.txt" },
+          { "id": "III_C2b_17", "title": "Joqualing v. CA, 194 S 607", "file": "Digests/III. RIGHT OF ACCESSION/Joqualing v. CA, 194 S 607.txt" }
         ]
       }
     ]
@@ -482,26 +180,10 @@
         "subtopic_title": "A. Differences Between Actions to Quiet, Remove, or Prevent a Cloud - Art. 476",
         "overview_file": "Overviews/IV. QUIETING OF TITLE/A. Action to Quiet Title.txt",
         "cases": [
-          {
-            "id": "IV_A_01",
-            "title": "Heirs of Dionisio Deloy et al. v. Verna R. Basa-Joaqui, 28 November 2022",
-            "file": "digests/IV. QUIETING OF TITLE/Heirs of Dionisio Deloy v. Verna R. Basa-Joaqui, 28 November 2022.txt"
-          },
-          {
-            "id": "IV_A_02",
-            "title": "Rodolfo Serapion, Sr. v. Napoleon D. Ambagan, 7 December 2022",
-            "file": "digests/IV. QUIETING OF TITLE/Rodolfo Serapion v. Napoleon D. Ambagan, 7 December 2022.txt"
-          },
-          {
-            "id": "IV_A_03",
-            "title": "Spouses Adolfo B. Velarde v. Heirs of Concepcion Candari, 17 October 2022",
-            "file": "digests/IV. QUIETING OF TITLE/Sps. Velarde v. Heirs of Concepcion Candari, 17 October 2022.txt"
-          },
-          {
-            "id": "IV_A_04",
-            "title": "Almazan v. Bacolod, 16 June 2021",
-            "file": "digests/IV. QUIETING OF TITLE/Almazan v. Bacolod, 16 June 2021.txt"
-          }
+          { "id": "IV_A_01", "title": "Heirs of Dionisio Deloy et al. v. Verna R. Basa-Joaqui, 28 November 2022", "file": "Digests/IV. QUIETING OF TITLE/Heirs of Dionisio Deloy v. Verna R. Basa-Joaqui, 28 November 2022.txt" },
+          { "id": "IV_A_02", "title": "Rodolfo Serapion, Sr. v. Napoleon D. Ambagan, 7 December 2022", "file": "Digests/IV. QUIETING OF TITLE/Rodolfo Serapion v. Napoleon D. Ambagan, 7 December 2022.txt" },
+          { "id": "IV_A_03", "title": "Spouses Adolfo B. Velarde v. Heirs of Concepcion Candari, 17 October 2022", "file": "Digests/IV. QUIETING OF TITLE/Sps. Velarde v. Heirs of Concepcion Candari, 17 October 2022.txt" },
+          { "id": "IV_A_04", "title": "Almazan v. Bacolod, 16 June 2021", "file": "Digests/IV. QUIETING OF TITLE/Almazan v. Bacolod, 16 June 2021.txt" }
         ]
       },
       {
@@ -509,41 +191,13 @@
         "subtopic_title": "B-D. Prescription, Parties Entitled, and Requisites - Arts. 476-479",
         "overview_file": "Overviews/IV. QUIETING OF TITLE/B-D. Requisites.txt",
         "cases": [
-          {
-            "id": "IV_D_01",
-            "title": "Sps. Portic v. Cristobal, 22 April 2005",
-            "file": "digests/IV. QUIETING OF TITLE/Sps. Portic v. Cristobal, 22 April 2005.txt"
-          },
-          {
-            "id": "IV_D_02",
-            "title": "Secuya v. Vda. De Selma, 22 February 2000",
-            "file": "digests/IV. QUIETING OF TITLE/Secuya v. Vda. De Selma, 22 February 2000.txt"
-          },
-          {
-            "id": "IV_D_03",
-            "title": "Maestrado v. CA, 9 March 2000",
-            "file": "digests/IV. QUIETING OF TITLE/Maestrado v. CA, 9 March 2000.txt"
-          },
-          {
-            "id": "IV_D_04",
-            "title": "Robles v. CA, 14 March 2000",
-            "file": "digests/IV. QUIETING OF TITLE/Robles v. CA, 14 March 2000.txt"
-          },
-          {
-            "id": "IV_D_05",
-            "title": "Caragay-Layno v. CA, 133 S 718",
-            "file": "digests/IV. QUIETING OF TITLE/Caragay-Layno v. CA, 133 S 718.txt"
-          },
-          {
-            "id": "IV_D_06",
-            "title": "Puguid v. Reyes, 20 S 972",
-            "file": "digests/IV. QUIETING OF TITLE/Puguid v. Reyes, 20 S 972.txt"
-          },
-          {
-            "id": "IV_D_07",
-            "title": "Vda. De Aviles v. CA, 264 S 473",
-            "file": "digests/IV. QUIETING OF TITLE/Vda. De Aviles v. CA, 264 S 473.txt"
-          }
+          { "id": "IV_D_01", "title": "Sps. Portic v. Cristobal, 22 April 2005", "file": "Digests/IV. QUIETING OF TITLE/Sps. Portic v. Cristobal, 22 April 2005.txt" },
+          { "id": "IV_D_02", "title": "Secuya v. Vda. De Selma, 22 February 2000", "file": "Digests/IV. QUIETING OF TITLE/Secuya v. Vda. De Selma, 22 February 2000.txt" },
+          { "id": "IV_D_03", "title": "Maestrado v. CA, 9 March 2000", "file": "Digests/IV. QUIETING OF TITLE/Maestrado v. CA, 9 March 2000.txt" },
+          { "id": "IV_D_04", "title": "Robles v. CA, 14 March 2000", "file": "Digests/IV. QUIETING OF TITLE/Robles v. CA, 14 March 2000.txt" },
+          { "id": "IV_D_05", "title": "Caragay-Layno v. CA, 133 S 718", "file": "Digests/IV. QUIETING OF TITLE/Caragay-Layno v. CA, 133 S 718.txt" },
+          { "id": "IV_D_06", "title": "Puguid v. Reyes, 20 S 972", "file": "Digests/IV. QUIETING OF TITLE/Puguid v. Reyes, 20 S 972.txt" },
+          { "id": "IV_D_07", "title": "Vda. De Aviles v. CA, 264 S 473", "file": "Digests/IV. QUIETING OF TITLE/Vda. De Aviles v. CA, 264 S 473.txt" }
         ]
       }
     ]
@@ -556,51 +210,15 @@
         "subtopic_title": "A-B. Definition and Characteristics",
         "overview_file": "Overviews/V. CO-OWNERSHIP/A-B. Definition and Characteristics.txt",
         "cases": [
-          {
-            "id": "V_B_01",
-            "title": "Avila v. Sps. Barabat, 17 March 2006",
-            "file": "digests/V. CO-OWNERSHIP/Avila v. Sps. Barabat, 17 March 2006.txt"
-          },
-          {
-            "id": "V_B_02",
-            "title": "Noceda v. CA, 2 September 1999",
-            "file": "digests/V. CO-OWNERSHIP/Noceda v. CA, 2 September 1999.txt"
-          },
-          {
-            "id": "V_B_03",
-            "title": "Spouses Salvador and Leonida M. Bangug et al. v. George Dela Cruz, 9 July 2022",
-            "file": "digests/V. CO-OWNERSHIP/Sps. Bangug v. George Dela Cruz, 9 July 2022.txt"
-          },
-          {
-            "id": "V_B_04",
-            "title": "Anzures v. Ventanilla, 9 July 2018",
-            "file": "digests/V. CO-OWNERSHIP/Anzures v. Ventanilla, 9 July 2018.txt"
-          },
-          {
-            "id": "V_B_05",
-            "title": "Sps. Si v. CA, 342 S 653",
-            "file": "digests/V. CO-OWNERSHIP/Sps. Si v. CA, 342 S 653.txt"
-          },
-          {
-            "id": "V_B_06",
-            "title": "Mallilin v. Castillo, 16 June 2000",
-            "file": "digests/V. CO-OWNERSHIP/Mallilin v. Castillo, 16 June 2000.txt"
-          },
-          {
-            "id": "V_B_07",
-            "title": "Carvajal v. CA, 112 S 237",
-            "file": "digests/V. CO-OWNERSHIP/Carvajal v. CA, 112 S 237.txt"
-          },
-          {
-            "id": "V_B_08",
-            "title": "Pardell v. Bartolome, 23 P 450",
-            "file": "digests/V. CO-OWNERSHIP/Pardell v. Bartolome, 23 P 450.txt"
-          },
-          {
-            "id": "V_B_09",
-            "title": "Smith v. Lopez, 5 P 78",
-            "file": "digests/V. CO-OWNERSHIP/Smith v. Lopez, 5 P 78.txt"
-          }
+          { "id": "V_B_01", "title": "Avila v. Sps. Barabat, 17 March 2006", "file": "Digests/V. CO-OWNERSHIP/Avila v. Sps. Barabat, 17 March 2006.txt" },
+          { "id": "V_B_02", "title": "Noceda v. CA, 2 September 1999", "file": "Digests/V. CO-OWNERSHIP/Noceda v. CA, 2 September 1999.txt" },
+          { "id": "V_B_03", "title": "Spouses Salvador and Leonida M. Bangug et al. v. George Dela Cruz, 9 July 2022", "file": "Digests/V. CO-OWNERSHIP/Sps. Bangug v. George Dela Cruz, 9 July 2022.txt" },
+          { "id": "V_B_04", "title": "Anzures v. Ventanilla, 9 July 2018", "file": "Digests/V. CO-OWNERSHIP/Anzures v. Ventanilla, 9 July 2018.txt" },
+          { "id": "V_B_05", "title": "Sps. Si v. CA, 342 S 653", "file": "Digests/V. CO-OWNERSHIP/Sps. Si v. CA, 342 S 653.txt" },
+          { "id": "V_B_06", "title": "Mallilin v. Castillo, 16 June 2000", "file": "Digests/V. CO-OWNERSHIP/Mallilin v. Castillo, 16 June 2000.txt" },
+          { "id": "V_B_07", "title": "Carvajal v. CA, 112 S 237", "file": "Digests/V. CO-OWNERSHIP/Carvajal v. CA, 112 S 237.txt" },
+          { "id": "V_B_08", "title": "Pardell v. Bartolome, 23 P 450", "file": "Digests/V. CO-OWNERSHIP/Pardell v. Bartolome, 23 P 450.txt" },
+          { "id": "V_B_09", "title": "Smith v. Lopez, 5 P 78", "file": "Digests/V. CO-OWNERSHIP/Smith v. Lopez, 5 P 78.txt" }
         ]
       },
       {
@@ -608,26 +226,10 @@
         "subtopic_title": "C-D. Distinctions and Sources",
         "overview_file": "Overviews/V. CO-OWNERSHIP/C-D. Distinctions and Sources.txt",
         "cases": [
-          {
-            "id": "V_C_01",
-            "title": "Tagarao v. Garcia, 61 P 6",
-            "file": "digests/V. CO-OWNERSHIP/Tagarao v. Garcia, 61 P 6.txt"
-          },
-          {
-            "id": "V_C_02",
-            "title": "Vitug v. CA, 183 S 755",
-            "file": "digests/V. CO-OWNERSHIP/Vitug v. CA, 183 S 755.txt"
-          },
-          {
-            "id": "V_C_03",
-            "title": "Alberto C. Hidalgo vs. Conrado Bascuguin and Evelyn Flaminiano Hidalgo, G.R. No. 233217, October 6, 2021",
-            "file": "digests/V. CO-OWNERSHIP/Hidalgo v. Bascuguin, 6 October 2021.txt"
-          },
-          {
-            "id": "V_C_04",
-            "title": "In re Estate of Guzman v. Rodriguez, 31 January 2018",
-            "file": "digests/V. CO-OWNERSHIP/In re Estate of Guzman v. Rodriguez, 31 January 2018.txt"
-          }
+          { "id": "V_C_01", "title": "Tagarao v. Garcia, 61 P 6", "file": "Digests/V. CO-OWNERSHIP/Tagarao v. Garcia, 61 P 6.txt" },
+          { "id": "V_C_02", "title": "Vitug v. CA, 183 S 755", "file": "Digests/V. CO-OWNERSHIP/Vitug v. CA, 183 S 755.txt" },
+          { "id": "V_C_03", "title": "Alberto C. Hidalgo vs. Conrado Bascuguin and Evelyn Flaminiano Hidalgo, G.R. No. 233217, October 6, 2021", "file": "Digests/V. CO-OWNERSHIP/Hidalgo v. Bascuguin, 6 October 2021.txt" },
+          { "id": "V_C_04", "title": "In re Estate of Guzman v. Rodriguez, 31 January 2018", "file": "Digests/V. CO-OWNERSHIP/In re Estate of Guzman v. Rodriguez, 31 January 2018.txt" }
         ]
       },
       {
@@ -635,91 +237,23 @@
         "subtopic_title": "E. Rights of Each Co-Owner (Arts. 485-494, 1620, 1623)",
         "overview_file": "Overviews/V. CO-OWNERSHIP/E. Rights of Each Co-Owner.txt",
         "cases": [
-          {
-            "id": "V_E_01",
-            "title": "Perlita Mabalo v. Heirs of Roman Babuyo, 6 July 2022",
-            "file": "digests/V. CO-OWNERSHIP/Perlita Mabalo v. Heirs of Roman Babuyo, 6 July 2022.txt"
-          },
-          {
-            "id": "V_E_02",
-            "title": "Borbajo v. Hidden View Homeowners, 31 January 2005",
-            "file": "digests/V. CO-OWNERSHIP/Borbajo v. Hidden View Homeowners, 31 January 2005.txt"
-          },
-          {
-            "id": "V_E_03",
-            "title": "Clemente v. Republic, 20 February 2019",
-            "file": "digests/V. CO-OWNERSHIP/Clemente v. Republic, 20 February 2019.txt"
-          },
-          {
-            "id": "V_E_04",
-            "title": "Iglesia ni Kristo v. Ponferrada, 505 S 828",
-            "file": "digests/V. CO-OWNERSHIP/Iglesia ni Kristo v. Ponferrada, 505 S 828.txt"
-          },
-          {
-            "id": "V_E_05",
-            "title": "Resuena v. CA, 28 March 2005",
-            "file": "digests/V. CO-OWNERSHIP/Resuena v. CA, 28 March 2005.txt"
-          },
-          {
-            "id": "V_E_06",
-            "title": "Palarca v. Baguisi, 38 P 177",
-            "file": "digests/V. CO-OWNERSHIP/Palarca v. Baguisi, 38 P 177.txt"
-          },
-          {
-            "id": "V_E_07",
-            "title": "Baloloy v. Huar, 438 S 80",
-            "file": "digests/V. CO-OWNERSHIP/Baloloy v. Huar, 438 S 80.txt"
-          },
-          {
-            "id": "V_E_08",
-            "title": "Adlawan v. Adlawan, 479 S 275",
-            "file": "digests/V. CO-OWNERSHIP/Adlawan v. Adlawan, 479 S 275.txt"
-          },
-          {
-            "id": "V_E_09",
-            "title": "Adille v. CA, 157 S 455",
-            "file": "digests/V. CO-OWNERSHIP/Adille v. CA, 157 S 455.txt"
-          },
-          {
-            "id": "V_E_10",
-            "title": "Arambulo v. Nolasco, 26 March 2014",
-            "file": "digests/V. CO-OWNERSHIP/Arambulo v. Nolasco, 26 March 2014.txt"
-          },
-          {
-            "id": "V_E_11",
-            "title": "Bailon-Casilao v. CA, 160 S 738",
-            "file": "digests/V. CO-OWNERSHIP/Bailon-Casilao v. CA, 160 S 738.txt"
-          },
-          {
-            "id": "V_E_12",
-            "title": "Crucillo v. IAC, 26 October 1999",
-            "file": "digests/V. CO-OWNERSHIP/Crucillo v. IAC, 26 October 1999.txt"
-          },
-          {
-            "id": "V_E_13",
-            "title": "Tomas Claudio v. CA, 12 October 1999",
-            "file": "digests/V. CO-OWNERSHIP/Tomas Claudio v. CA, 12 October 1999.txt"
-          },
-          {
-            "id": "V_E_14",
-            "title": "Barroso v. Hon. Amping, 17 March 2000",
-            "file": "digests/V. CO-OWNERSHIP/Barroso v. Hon. Amping, 17 March 2000.txt"
-          },
-          {
-            "id": "V_E_15",
-            "title": "Diversified Credit v. Rosado, 26 S 470",
-            "file": "digests/V. CO-OWNERSHIP/Diversified Credit v. Rosado, 26 S 470.txt"
-          },
-          {
-            "id": "V_E_16",
-            "title": "Vda. De Ape v. CA, 15 April 2005",
-            "file": "digests/V. CO-OWNERSHIP/Vda. De Ape v. CA, 15 April 2005.txt"
-          },
-          {
-            "id": "V_E_17",
-            "title": "Francisco v. Boiser, 31 May 2000",
-            "file": "digests/V. CO-OWNERSHIP/Francisco v. Boiser, 31 May 2000.txt"
-          }
+          { "id": "V_E_01", "title": "Perlita Mabalo v. Heirs of Roman Babuyo, 6 July 2022", "file": "Digests/V. CO-OWNERSHIP/Perlita Mabalo v. Heirs of Roman Babuyo, 6 July 2022.txt" },
+          { "id": "V_E_02", "title": "Borbajo v. Hidden View Homeowners, 31 January 2005", "file": "Digests/V. CO-OWNERSHIP/Borbajo v. Hidden View Homeowners, 31 January 2005.txt" },
+          { "id": "V_E_03", "title": "Clemente v. Republic, 20 February 2019", "file": "Digests/V. CO-OWNERSHIP/Clemente v. Republic, 20 February 2019.txt" },
+          { "id": "V_E_04", "title": "Iglesia ni Kristo v. Ponferrada, 505 S 828", "file": "Digests/V. CO-OWNERSHIP/Iglesia ni Kristo v. Ponferrada, 505 S 828.txt" },
+          { "id": "V_E_05", "title": "Resuena v. CA, 28 March 2005", "file": "Digests/V. CO-OWNERSHIP/Resuena v. CA, 28 March 2005.txt" },
+          { "id": "V_E_06", "title": "Palarca v. Baguisi, 38 P 177", "file": "Digests/V. CO-OWNERSHIP/Palarca v. Baguisi, 38 P 177.txt" },
+          { "id": "V_E_07", "title": "Baloloy v. Huar, 438 S 80", "file": "Digests/V. CO-OWNERSHIP/Baloloy v. Huar, 438 S 80.txt" },
+          { "id": "V_E_08", "title": "Adlawan v. Adlawan, 479 S 275", "file": "Digests/V. CO-OWNERSHIP/Adlawan v. Adlawan, 479 S 275.txt" },
+          { "id": "V_E_09", "title": "Adille v. CA, 157 S 455", "file": "Digests/V. CO-OWNERSHIP/Adille v. CA, 157 S 455.txt" },
+          { "id": "V_E_10", "title": "Arambulo v. Nolasco, 26 March 2014", "file": "Digests/V. CO-OWNERSHIP/Arambulo v. Nolasco, 26 March 2014.txt" },
+          { "id": "V_E_11", "title": "Bailon-Casilao v. CA, 160 S 738", "file": "Digests/V. CO-OWNERSHIP/Bailon-Casilao v. CA, 160 S 738.txt" },
+          { "id": "V_E_12", "title": "Crucillo v. IAC, 26 October 1999", "file": "Digests/V. CO-OWNERSHIP/Crucillo v. IAC, 26 October 1999.txt" },
+          { "id": "V_E_13", "title": "Tomas Claudio v. CA, 12 October 1999", "file": "Digests/V. CO-OWNERSHIP/Tomas Claudio v. CA, 12 October 1999.txt" },
+          { "id": "V_E_14", "title": "Barroso v. Hon. Amping, 17 March 2000", "file": "Digests/V. CO-OWNERSHIP/Barroso v. Hon. Amping, 17 March 2000.txt" },
+          { "id": "V_E_15", "title": "Diversified Credit v. Rosado, 26 S 470", "file": "Digests/V. CO-OWNERSHIP/Diversified Credit v. Rosado, 26 S 470.txt" },
+          { "id": "V_E_16", "title": "Vda. De Ape v. CA, 15 April 2005", "file": "Digests/V. CO-OWNERSHIP/Vda. De Ape v. CA, 15 April 2005.txt" },
+          { "id": "V_E_17", "title": "Francisco v. Boiser, 31 May 2000", "file": "Digests/V. CO-OWNERSHIP/Francisco v. Boiser, 31 May 2000.txt" }
         ]
       },
       {
@@ -727,41 +261,13 @@
         "subtopic_title": "F-G. Ideal Share & Condominium Act (Act 4726 / Art. 490)",
         "overview_file": "Overviews/V. CO-OWNERSHIP/F-G. Ideal Share and Condominium Act.txt",
         "cases": [
-          {
-            "id": "V_F_01",
-            "title": "Del Campo v. CA, 1 February 2001",
-            "file": "digests/V. CO-OWNERSHIP/Del Campo v. CA, 1 February 2001.txt"
-          },
-          {
-            "id": "V_F_02",
-            "title": "Acabal v. Acabal, 31 March 2005",
-            "file": "digests/V. CO-OWNERSHIP/Acabal v. Acabal, 31 March 2005.txt"
-          },
-          {
-            "id": "V_F_03",
-            "title": "Sanchez v. CA, 404 S 540",
-            "file": "digests/V. CO-OWNERSHIP/Sanchez v. CA, 404 S 540.txt"
-          },
-          {
-            "id": "V_F_04",
-            "title": "Lopez v. Cuyacong, 74 P 601",
-            "file": "digests/V. CO-OWNERSHIP/Lopez v. Cuyacong, 74 P 601.txt"
-          },
-          {
-            "id": "V_F_05",
-            "title": "Vigilidad v. Vigilidad, 507 S 94",
-            "file": "digests/V. CO-OWNERSHIP/Vigilidad v. Vigilidad, 507 S 94.txt"
-          },
-          {
-            "id": "V_G_01",
-            "title": "Leviste Management v. Legaspi Towers, 4 April 2018",
-            "file": "digests/V. CO-OWNERSHIP/Leviste Management v. Legaspi Towers, 4 April 2018.txt"
-          },
-          {
-            "id": "V_G_02",
-            "title": "Welbit Construction Corp. v. Heirs of De Castro, 23 July 2018",
-            "file": "digests/V. CO-OWNERSHIP/Welbit Construction Corp. v. Heirs of De Castro, 23 July 2018.txt"
-          }
+          { "id": "V_F_01", "title": "Del Campo v. CA, 1 February 2001", "file": "Digests/V. CO-OWNERSHIP/Del Campo v. CA, 1 February 2001.txt" },
+          { "id": "V_F_02", "title": "Acabal v. Acabal, 31 March 2005", "file": "Digests/V. CO-OWNERSHIP/Acabal v. Acabal, 31 March 2005.txt" },
+          { "id": "V_F_03", "title": "Sanchez v. CA, 404 S 540", "file": "Digests/V. CO-OWNERSHIP/Sanchez v. CA, 404 S 540.txt" },
+          { "id": "V_F_04", "title": "Lopez v. Cuyacong, 74 P 601", "file": "Digests/V. CO-OWNERSHIP/Lopez v. Cuyacong, 74 P 601.txt" },
+          { "id": "V_F_05", "title": "Vigilidad v. Vigilidad, 507 S 94", "file": "Digests/V. CO-OWNERSHIP/Vigilidad v. Vigilidad, 507 S 94.txt" },
+          { "id": "V_G_01", "title": "Leviste Management v. Legaspi Towers, 4 April 2018", "file": "Digests/V. CO-OWNERSHIP/Leviste Management v. Legaspi Towers, 4 April 2018.txt" },
+          { "id": "V_G_02", "title": "Welbit Construction Corp. v. Heirs of De Castro, 23 July 2018", "file": "Digests/V. CO-OWNERSHIP/Welbit Construction Corp. v. Heirs of De Castro, 23 July 2018.txt" }
         ]
       },
       {
@@ -769,76 +275,20 @@
         "subtopic_title": "H. Extinguishment of Co-Ownership & Partition",
         "overview_file": "Overviews/V. CO-OWNERSHIP/H. Extinguishment of Co-Ownership.txt",
         "cases": [
-          {
-            "id": "V_H_01",
-            "title": "Herrera-Fangonil v. Fangonil, 28 August 2007",
-            "file": "digests/V. CO-OWNERSHIP/Herrera-Fangonil v. Fangonil, 28 August 2007.txt"
-          },
-          {
-            "id": "V_H_02",
-            "title": "Galvez v. CA, 24 March 2006",
-            "file": "digests/V. CO-OWNERSHIP/Galvez v. CA, 24 March 2006.txt"
-          },
-          {
-            "id": "V_H_03",
-            "title": "Heirs of Restar v. Heirs of Cichon, 22 November 2005",
-            "file": "digests/V. CO-OWNERSHIP/Heirs of Restar v. Heirs of Cichon, 22 November 2005.txt"
-          },
-          {
-            "id": "V_H_04",
-            "title": "Aguirre v. CA, 29 January 2004",
-            "file": "digests/V. CO-OWNERSHIP/Aguirre v. CA, 29 January 2004.txt"
-          },
-          {
-            "id": "V_H_05",
-            "title": "Salvador v. CA, 243 S 239",
-            "file": "digests/V. CO-OWNERSHIP/Salvador v. CA, 243 S 239.txt"
-          },
-          {
-            "id": "V_H_06",
-            "title": "Cruz v. CA, 15 April 2005",
-            "file": "digests/V. CO-OWNERSHIP/Cruz v. CA, 15 April 2005.txt"
-          },
-          {
-            "id": "V_H_07",
-            "title": "Maglucot-Aw v. Maglucot, 28 March 2000",
-            "file": "digests/V. CO-OWNERSHIP/Maglucot-Aw v. Maglucot, 28 March 2000.txt"
-          },
-          {
-            "id": "V_H_08",
-            "title": "Bulalacao-Soriano v. Papina, 24 August 2016",
-            "file": "digests/V. CO-OWNERSHIP/Bulalacao-Soriano v. Papina, 24 August 2016.txt"
-          },
-          {
-            "id": "V_H_09",
-            "title": "Figuracion v. Vda de Figuracion, 499 S 484",
-            "file": "digests/V. CO-OWNERSHIP/Figuracion v. Vda de Figuracion, 499 S 484.txt"
-          },
-          {
-            "id": "V_H_10",
-            "title": "Santos v. Santos, 12 October 2000",
-            "file": "digests/V. CO-OWNERSHIP/Santos v. Santos, 12 October 2000.txt"
-          },
-          {
-            "id": "V_H_11",
-            "title": "Spouses Si v. CA, 342 S 653",
-            "file": "digests/V. CO-OWNERSHIP/Spouses Si v. CA, 342 S 653.txt"
-          },
-          {
-            "id": "V_H_12",
-            "title": "Spouses Manuel v. CA, 1 February 2001",
-            "file": "digests/V. CO-OWNERSHIP/Spouses Manuel v. CA, 1 February 2001.txt"
-          },
-          {
-            "id": "V_H_13",
-            "title": "Engreso v. Dela Cruz, 9 April 2003",
-            "file": "digests/V. CO-OWNERSHIP/Engreso v. Dela Cruz, 9 April 2003.txt"
-          },
-          {
-            "id": "V_H_14",
-            "title": "Vda. De Reyes v. CA, 26 July 1991",
-            "file": "digests/V. CO-OWNERSHIP/Vda. De Reyes v. CA, 26 July 1991.txt"
-          }
+          { "id": "V_H_01", "title": "Herrera-Fangonil v. Fangonil, 28 August 2007", "file": "Digests/V. CO-OWNERSHIP/Herrera-Fangonil v. Fangonil, 28 August 2007.txt" },
+          { "id": "V_H_02", "title": "Galvez v. CA, 24 March 2006", "file": "Digests/V. CO-OWNERSHIP/Galvez v. CA, 24 March 2006.txt" },
+          { "id": "V_H_03", "title": "Heirs of Restar v. Heirs of Cichon, 22 November 2005", "file": "Digests/V. CO-OWNERSHIP/Heirs of Restar v. Heirs of Cichon, 22 November 2005.txt" },
+          { "id": "V_H_04", "title": "Aguirre v. CA, 29 January 2004", "file": "Digests/V. CO-OWNERSHIP/Aguirre v. CA, 29 January 2004.txt" },
+          { "id": "V_H_05", "title": "Salvador v. CA, 243 S 239", "file": "Digests/V. CO-OWNERSHIP/Salvador v. CA, 243 S 239.txt" },
+          { "id": "V_H_06", "title": "Cruz v. CA, 15 April 2005", "file": "Digests/V. CO-OWNERSHIP/Cruz v. CA, 15 April 2005.txt" },
+          { "id": "V_H_07", "title": "Maglucot-Aw v. Maglucot, 28 March 2000", "file": "Digests/V. CO-OWNERSHIP/Maglucot-Aw v. Maglucot, 28 March 2000.txt" },
+          { "id": "V_H_08", "title": "Bulalacao-Soriano v. Papina, 24 August 2016", "file": "Digests/V. CO-OWNERSHIP/Bulalacao-Soriano v. Papina, 24 August 2016.txt" },
+          { "id": "V_H_09", "title": "Figuracion v. Vda de Figuracion, 499 S 484", "file": "Digests/V. CO-OWNERSHIP/Figuracion v. Vda de Figuracion, 499 S 484.txt" },
+          { "id": "V_H_10", "title": "Santos v. Santos, 12 October 2000", "file": "Digests/V. CO-OWNERSHIP/Santos v. Santos, 12 October 2000.txt" },
+          { "id": "V_H_11", "title": "Spouses Si v. CA, 342 S 653", "file": "Digests/V. CO-OWNERSHIP/Spouses Si v. CA, 342 S 653.txt" },
+          { "id": "V_H_12", "title": "Spouses Manuel v. CA, 1 February 2001", "file": "Digests/V. CO-OWNERSHIP/Spouses Manuel v. CA, 1 February 2001.txt" },
+          { "id": "V_H_13", "title": "Engreso v. Dela Cruz, 9 April 2003", "file": "Digests/V. CO-OWNERSHIP/Engreso v. Dela Cruz, 9 April 2003.txt" },
+          { "id": "V_H_14", "title": "Vda. De Reyes v. CA, 26 July 1991", "file": "Digests/V. CO-OWNERSHIP/Vda. De Reyes v. CA, 26 July 1991.txt" }
         ]
       }
     ]
@@ -851,71 +301,19 @@
         "subtopic_title": "A-D. Concept, Requisites, and Degrees of Possession (Art. 523)",
         "overview_file": "Overviews/VI. POSSESSION/A-D. Concept and Degrees of Possession.txt",
         "cases": [
-          {
-            "id": "VI_C_01",
-            "title": "Rolando Galindez et al. v. Felomina Torres et al., 13 January 2023",
-            "file": "digests/VI. POSSESSION/Rolando Galindez v. Felomina Torres, 13 January 2023.txt"
-          },
-          {
-            "id": "VI_C_02",
-            "title": "Marlene De Mesa v. Rudy Pulutan et al., 2 September 2022",
-            "file": "digests/VI. POSSESSION/Marlene De Mesa v. Rudy Pulutan, 2 September 2022.txt"
-          },
-          {
-            "id": "VI_C_03",
-            "title": "Heirs of Sps. Anselmo Binay v. Bienvenido Banaag et al., 7 September 2022",
-            "file": "digests/VI. POSSESSION/Heirs of Sps. Binay v. Bienvenido Banaag, 7 September 2022.txt"
-          },
-          {
-            "id": "VI_C_04",
-            "title": "Del Rosario v. Sps. Manuel, 16 January 2004",
-            "file": "digests/VI. POSSESSION/Del Rosario v. Sps. Manuel, 16 January 2004.txt"
-          },
-          {
-            "id": "VI_D_01",
-            "title": "Tabuso v. CA, 21 June 2001",
-            "file": "digests/VI. POSSESSION/Tabuso v. CA, 21 June 2001.txt"
-          },
-          {
-            "id": "VI_D_02",
-            "title": "Turquesa v. Valera, 20 January 2000",
-            "file": "digests/VI. POSSESSION/Turquesa v. Valera, 20 January 2000.txt"
-          },
-          {
-            "id": "VI_D_03",
-            "title": "Santos v. Santos, 12 October 2000",
-            "file": "digests/VI. POSSESSION/Santos v. Santos, 12 October 2000.txt"
-          },
-          {
-            "id": "VI_D_04",
-            "title": "Communities Cagayan, Inc. v. Sps. Nanol, 14 November 2012",
-            "file": "digests/VI. POSSESSION/Communities Cagayan v. Sps. Nanol, 14 November 2012.txt"
-          },
-          {
-            "id": "VI_D_05",
-            "title": "Resuena v. CA, 28 March 2005",
-            "file": "digests/VI. POSSESSION/Resuena v. CA, 28 March 2005.txt"
-          },
-          {
-            "id": "VI_D_06",
-            "title": "Millena v. CA, 31 January 2000",
-            "file": "digests/VI. POSSESSION/Millena v. CA, 31 January 2000.txt"
-          },
-          {
-            "id": "VI_D_07",
-            "title": "Sps. Virgilio v. Patricia, 18 September 2000",
-            "file": "digests/VI. POSSESSION/Sps. Virgilio v. Patricia, 18 September 2000.txt"
-          },
-          {
-            "id": "VI_D_08",
-            "title": "Isaguirre v. De Lara, 31 May 2000",
-            "file": "digests/VI. POSSESSION/Isaguirre v. De Lara, 31 May 2000.txt"
-          },
-          {
-            "id": "VI_D_09",
-            "title": "Evadel Realty v. Sps. Soriano, 20 April 2001",
-            "file": "digests/VI. POSSESSION/Evadel Realty v. Sps. Soriano, 20 April 2001.txt"
-          }
+          { "id": "VI_C_01", "title": "Rolando Galindez et al. v. Felomina Torres et al., 13 January 2023", "file": "Digests/VI. POSSESSION/Rolando Galindez v. Felomina Torres, 13 January 2023.txt" },
+          { "id": "VI_C_02", "title": "Marlene De Mesa v. Rudy Pulutan et al., 2 September 2022", "file": "Digests/VI. POSSESSION/Marlene De Mesa v. Rudy Pulutan, 2 September 2022.txt" },
+          { "id": "VI_C_03", "title": "Heirs of Sps. Anselmo Binay v. Bienvenido Banaag et al., 7 September 2022", "file": "Digests/VI. POSSESSION/Heirs of Sps. Binay v. Bienvenido Banaag, 7 September 2022.txt" },
+          { "id": "VI_C_04", "title": "Del Rosario v. Sps. Manuel, 16 January 2004", "file": "Digests/VI. POSSESSION/Del Rosario v. Sps. Manuel, 16 January 2004.txt" },
+          { "id": "VI_D_01", "title": "Tabuso v. CA, 21 June 2001", "file": "Digests/VI. POSSESSION/Tabuso v. CA, 21 June 2001.txt" },
+          { "id": "VI_D_02", "title": "Turquesa v. Valera, 20 January 2000", "file": "Digests/VI. POSSESSION/Turquesa v. Valera, 20 January 2000.txt" },
+          { "id": "VI_D_03", "title": "Santos v. Santos, 12 October 2000", "file": "Digests/VI. POSSESSION/Santos v. Santos, 12 October 2000.txt" },
+          { "id": "VI_D_04", "title": "Communities Cagayan, Inc. v. Sps. Nanol, 14 November 2012", "file": "Digests/VI. POSSESSION/Communities Cagayan v. Sps. Nanol, 14 November 2012.txt" },
+          { "id": "VI_D_05", "title": "Resuena v. CA, 28 March 2005", "file": "Digests/VI. POSSESSION/Resuena v. CA, 28 March 2005.txt" },
+          { "id": "VI_D_06", "title": "Millena v. CA, 31 January 2000", "file": "Digests/VI. POSSESSION/Millena v. CA, 31 January 2000.txt" },
+          { "id": "VI_D_07", "title": "Sps. Virgilio v. Patricia, 18 September 2000", "file": "Digests/VI. POSSESSION/Sps. Virgilio v. Patricia, 18 September 2000.txt" },
+          { "id": "VI_D_08", "title": "Isaguirre v. De Lara, 31 May 2000", "file": "Digests/VI. POSSESSION/Isaguirre v. De Lara, 31 May 2000.txt" },
+          { "id": "VI_D_09", "title": "Evadel Realty v. Sps. Soriano, 20 April 2001", "file": "Digests/VI. POSSESSION/Evadel Realty v. Sps. Soriano, 20 April 2001.txt" }
         ]
       },
       {
@@ -923,51 +321,15 @@
         "subtopic_title": "E-G. Concept of Owner, Prescription & Presumptions",
         "overview_file": "Overviews/VI. POSSESSION/E-G. Prescription and Presumptions.txt",
         "cases": [
-          {
-            "id": "VI_E_01",
-            "title": "Basilio v. Callo, 23 November 2020",
-            "file": "digests/VI. POSSESSION/Basilio v. Callo, 23 November 2020.txt"
-          },
-          {
-            "id": "VI_E_02",
-            "title": "Heirs of Yusingco v. Busillak, 24 January 2018",
-            "file": "digests/VI. POSSESSION/Heirs of Yusingco v. Busillak, 24 January 2018.txt"
-          },
-          {
-            "id": "VI_F_01",
-            "title": "Aguirre v. Villanueva, 27 October 2006",
-            "file": "digests/VI. POSSESSION/Aguirre v. Villanueva, 27 October 2006.txt"
-          },
-          {
-            "id": "VI_F_02",
-            "title": "Bautista v. Poblete, 13 September 2005",
-            "file": "digests/VI. POSSESSION/Bautista v. Poblete, 13 September 2005.txt"
-          },
-          {
-            "id": "VI_F_03",
-            "title": "Heirs of Maningding v. CA, 31 July 1997",
-            "file": "digests/VI. POSSESSION/Heirs of Maningding v. CA, 31 July 1997.txt"
-          },
-          {
-            "id": "VI_G_01",
-            "title": "Calicdan v. Cendana, 5 February 2004",
-            "file": "digests/VI. POSSESSION/Calicdan v. Cendana, 5 February 2004.txt"
-          },
-          {
-            "id": "VI_G_02",
-            "title": "NHA v. Grace Baptist Church, 1 March 2004",
-            "file": "digests/VI. POSSESSION/NHA v. Grace Baptist Church, 1 March 2004.txt"
-          },
-          {
-            "id": "VI_G_03",
-            "title": "Liu v. Loy, 3 July 2003",
-            "file": "digests/VI. POSSESSION/Liu v. Loy, 3 July 2003.txt"
-          },
-          {
-            "id": "VI_G_04",
-            "title": "Pada-Kilario v. CA, 19 January 2000",
-            "file": "digests/VI. POSSESSION/Pada-Kilario v. CA, 19 January 2000.txt"
-          }
+          { "id": "VI_E_01", "title": "Basilio v. Callo, 23 November 2020", "file": "Digests/VI. POSSESSION/Basilio v. Callo, 23 November 2020.txt" },
+          { "id": "VI_E_02", "title": "Heirs of Yusingco v. Busillak, 24 January 2018", "file": "Digests/VI. POSSESSION/Heirs of Yusingco v. Busillak, 24 January 2018.txt" },
+          { "id": "VI_F_01", "title": "Aguirre v. Villanueva, 27 October 2006", "file": "Digests/VI. POSSESSION/Aguirre v. Villanueva, 27 October 2006.txt" },
+          { "id": "VI_F_02", "title": "Bautista v. Poblete, 13 September 2005", "file": "Digests/VI. POSSESSION/Bautista v. Poblete, 13 September 2005.txt" },
+          { "id": "VI_F_03", "title": "Heirs of Maningding v. CA, 31 July 1997", "file": "Digests/VI. POSSESSION/Heirs of Maningding v. CA, 31 July 1997.txt" },
+          { "id": "VI_G_01", "title": "Calicdan v. Cendana, 5 February 2004", "file": "Digests/VI. POSSESSION/Calicdan v. Cendana, 5 February 2004.txt" },
+          { "id": "VI_G_02", "title": "NHA v. Grace Baptist Church, 1 March 2004", "file": "Digests/VI. POSSESSION/NHA v. Grace Baptist Church, 1 March 2004.txt" },
+          { "id": "VI_G_03", "title": "Liu v. Loy, 3 July 2003", "file": "Digests/VI. POSSESSION/Liu v. Loy, 3 July 2003.txt" },
+          { "id": "VI_G_04", "title": "Pada-Kilario v. CA, 19 January 2000", "file": "Digests/VI. POSSESSION/Pada-Kilario v. CA, 19 January 2000.txt" }
         ]
       },
       {
@@ -975,76 +337,20 @@
         "subtopic_title": "H-J. Acquisition & Effects of Possession (Interdictal, Publiciana, Reivindicatoria)",
         "overview_file": "Overviews/VI. POSSESSION/H-J. Effects of Possession.txt",
         "cases": [
-          {
-            "id": "VI_J_01",
-            "title": "Estate of Valeriano C. Bueno v. Justice Eduardo B. Peralta, Jr., 1 August 2022",
-            "file": "digests/VI. POSSESSION/Estate of Bueno v. Justice Peralta, 1 August 2022.txt"
-          },
-          {
-            "id": "VI_J_02",
-            "title": "Rodrigo Galande v. Flordeliza Espiritus Arenas et al., 1 March 2023",
-            "file": "digests/VI. POSSESSION/Rodrigo Galande v. Flordeliza Arenas, 1 March 2023.txt"
-          },
-          {
-            "id": "VI_J_03",
-            "title": "Ganila v. CA, 28 June 2005",
-            "file": "digests/VI. POSSESSION/Ganila v. CA, 28 June 2005.txt"
-          },
-          {
-            "id": "VI_J_04",
-            "title": "Peralta-Labrador v. Bugarin, 25 August 2005",
-            "file": "digests/VI. POSSESSION/Peralta-Labrador v. Bugarin, 25 August 2005.txt"
-          },
-          {
-            "id": "VI_J_05",
-            "title": "Sampayan v. CA, 14 January 2005",
-            "file": "digests/VI. POSSESSION/Sampayan v. CA, 14 January 2005.txt"
-          },
-          {
-            "id": "VI_J_06",
-            "title": "Santos v. Ayon, 6 May 2005",
-            "file": "digests/VI. POSSESSION/Santos v. Ayon, 6 May 2005.txt"
-          },
-          {
-            "id": "VI_J_07",
-            "title": "Lao v. Lao, 16 May 2000",
-            "file": "digests/VI. POSSESSION/Lao v. Lao, 16 May 2000.txt"
-          },
-          {
-            "id": "VI_J_08",
-            "title": "Ross Rica Sales v. Sps. Ong, 16 August 2005",
-            "file": "digests/VI. POSSESSION/Ross Rica Sales v. Sps. Ong, 16 August 2005.txt"
-          },
-          {
-            "id": "VI_J_09",
-            "title": "Republic (DepEd-Region II) v. Heirs of Eriberto Ontiveros, 7 December 2022",
-            "file": "digests/VI. POSSESSION/Republic v. Heirs of Eriberto Ontiveros, 7 December 2022.txt"
-          },
-          {
-            "id": "VI_J_10",
-            "title": "Semirara Coal v. HGL Development, 6 December 2006",
-            "file": "digests/VI. POSSESSION/Semirara Coal v. HGL Development, 6 December 2006.txt"
-          },
-          {
-            "id": "VI_J_11",
-            "title": "Marissa B. Bacani v. Rosita D. Madio, 1 February 2023",
-            "file": "digests/VI. POSSESSION/Marissa B. Bacani v. Rosita D. Madio, 1 February 2023.txt"
-          },
-          {
-            "id": "VI_J_12",
-            "title": "Rosa A. Castañeto v. Sps. Ernesto Adame, 12 April 2023",
-            "file": "digests/VI. POSSESSION/Rosa A. Castaneto v. Sps. Ernesto Adame, 12 April 2023.txt"
-          },
-          {
-            "id": "VI_J_13",
-            "title": "Hilario v. Salvador, 29 April 2005",
-            "file": "digests/VI. POSSESSION/Hilario v. Salvador, 29 April 2005.txt"
-          },
-          {
-            "id": "VI_J_14",
-            "title": "Cutanda v. Heirs of Cutanda, 11 July 2000",
-            "file": "digests/VI. POSSESSION/Cutanda v. Heirs of Cutanda, 11 July 2000.txt"
-          }
+          { "id": "VI_J_01", "title": "Estate of Valeriano C. Bueno v. Justice Eduardo B. Peralta, Jr., 1 August 2022", "file": "Digests/VI. POSSESSION/Estate of Bueno v. Justice Peralta, 1 August 2022.txt" },
+          { "id": "VI_J_02", "title": "Rodrigo Galande v. Flordeliza Espiritus Arenas et al., 1 March 2023", "file": "Digests/VI. POSSESSION/Rodrigo Galande v. Flordeliza Arenas, 1 March 2023.txt" },
+          { "id": "VI_J_03", "title": "Ganila v. CA, 28 June 2005", "file": "Digests/VI. POSSESSION/Ganila v. CA, 28 June 2005.txt" },
+          { "id": "VI_J_04", "title": "Peralta-Labrador v. Bugarin, 25 August 2005", "file": "Digests/VI. POSSESSION/Peralta-Labrador v. Bugarin, 25 August 2005.txt" },
+          { "id": "VI_J_05", "title": "Sampayan v. CA, 14 January 2005", "file": "Digests/VI. POSSESSION/Sampayan v. CA, 14 January 2005.txt" },
+          { "id": "VI_J_06", "title": "Santos v. Ayon, 6 May 2005", "file": "Digests/VI. POSSESSION/Santos v. Ayon, 6 May 2005.txt" },
+          { "id": "VI_J_07", "title": "Lao v. Lao, 16 May 2000", "file": "Digests/VI. POSSESSION/Lao v. Lao, 16 May 2000.txt" },
+          { "id": "VI_J_08", "title": "Ross Rica Sales v. Sps. Ong, 16 August 2005", "file": "Digests/VI. POSSESSION/Ross Rica Sales v. Sps. Ong, 16 August 2005.txt" },
+          { "id": "VI_J_09", "title": "Republic (DepEd-Region II) v. Heirs of Eriberto Ontiveros, 7 December 2022", "file": "Digests/VI. POSSESSION/Republic v. Heirs of Eriberto Ontiveros, 7 December 2022.txt" },
+          { "id": "VI_J_10", "title": "Semirara Coal v. HGL Development, 6 December 2006", "file": "Digests/VI. POSSESSION/Semirara Coal v. HGL Development, 6 December 2006.txt" },
+          { "id": "VI_J_11", "title": "Marissa B. Bacani v. Rosita D. Madio, 1 February 2023", "file": "Digests/VI. POSSESSION/Marissa B. Bacani v. Rosita D. Madio, 1 February 2023.txt" },
+          { "id": "VI_J_12", "title": "Rosa A. Castañeto v. Sps. Ernesto Adame, 12 April 2023", "file": "Digests/VI. POSSESSION/Rosa A. Castaneto v. Sps. Ernesto Adame, 12 April 2023.txt" },
+          { "id": "VI_J_13", "title": "Hilario v. Salvador, 29 April 2005", "file": "Digests/VI. POSSESSION/Hilario v. Salvador, 29 April 2005.txt" },
+          { "id": "VI_J_14", "title": "Cutanda v. Heirs of Cutanda, 11 July 2000", "file": "Digests/VI. POSSESSION/Cutanda v. Heirs of Cutanda, 11 July 2000.txt" }
         ]
       }
     ]
@@ -1052,46 +358,17 @@
   {
     "topic_title": "VII. USUFRUCT",
     "subtopics": [
-      {
-        "subtopic_id": "VII_A",
-        "subtopic_title": "A. Concept - (Art. 562)",
-        "overview_file": "Overviews/VII. USUFRUCT/A. Concept - (Art. 562).txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VII_B",
-        "subtopic_title": "B. Historical considerations",
-        "overview_file": "Overviews/VII. USUFRUCT/B. Historical considerations.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VII_C",
-        "subtopic_title": "C. Characteristics of Usufruct",
-        "overview_file": "Overviews/VII. USUFRUCT/C. Characteristics of Usufruct.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VII_D",
-        "subtopic_title": "D. Usufruct distinguished from",
-        "overview_file": "Overviews/VII. USUFRUCT/D. Usufruct distinguished from.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VII_E",
-        "subtopic_title": "E. Classes of Usufruct",
-        "overview_file": "Overviews/VII. USUFRUCT/E. Classes of Usufruct.txt",
-        "cases": []
-      },
+      { "subtopic_id": "VII_A", "subtopic_title": "A. Concept - (Art. 562)", "overview_file": "Overviews/VII. USUFRUCT/A. Concept - (Art. 562).txt", "cases": [] },
+      { "subtopic_id": "VII_B", "subtopic_title": "B. Historical considerations", "overview_file": "Overviews/VII. USUFRUCT/B. Historical considerations.txt", "cases": [] },
+      { "subtopic_id": "VII_C", "subtopic_title": "C. Characteristics of Usufruct", "overview_file": "Overviews/VII. USUFRUCT/C. Characteristics of Usufruct.txt", "cases": [] },
+      { "subtopic_id": "VII_D", "subtopic_title": "D. Usufruct distinguished from", "overview_file": "Overviews/VII. USUFRUCT/D. Usufruct distinguished from.txt", "cases": [] },
+      { "subtopic_id": "VII_E", "subtopic_title": "E. Classes of Usufruct", "overview_file": "Overviews/VII. USUFRUCT/E. Classes of Usufruct.txt", "cases": [] },
       {
         "subtopic_id": "VII_F",
         "subtopic_title": "F. Rights of Usufructuary",
         "overview_file": "Overviews/VII. USUFRUCT/F. Rights of Usufructuary.txt",
         "cases": [
-          {
-            "id": "VII_F_01",
-            "title": "Moralidad v. Sps. Pernes, 3 August 2006",
-            "file": "digests/VII. USUFRUCT/Moralidad v. Sps. Pernes, 3 August 2006.txt"
-          }
+          { "id": "VII_F_01", "title": "Moralidad v. Sps. Pernes, 3 August 2006", "file": "Digests/VII. USUFRUCT/Moralidad v. Sps. Pernes, 3 August 2006.txt" }
         ]
       },
       {
@@ -1099,139 +376,46 @@
         "subtopic_title": "G. Rights of the naked owner",
         "overview_file": "Overviews/VII. USUFRUCT/G. Rights of the naked owner.txt",
         "cases": [
-          {
-            "id": "VII_G_01",
-            "title": "Hemedes v. CA, 8 October 1999",
-            "file": "digests/VII. USUFRUCT/Hemedes v. CA, 8 October 1999.txt"
-          }
+          { "id": "VII_G_01", "title": "Hemedes v. CA, 8 October 1999", "file": "Digests/VII. USUFRUCT/Hemedes v. CA, 8 October 1999.txt" }
         ]
       },
-      {
-        "subtopic_id": "VII_H",
-        "subtopic_title": "H. Obligations of Usufructuary",
-        "overview_file": "Overviews/VII. USUFRUCT/H. Obligations of Usufructuary.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VII_I",
-        "subtopic_title": "I. Special Cases of usufruct",
-        "overview_file": "Overviews/VII. USUFRUCT/I. Special Cases of usufruct.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VII_J",
-        "subtopic_title": "J. Extinguishment of usufruct (Art. 603)",
-        "overview_file": "Overviews/VII. USUFRUCT/J. Extinguishment of usufruct (Art. 603).txt",
-        "cases": []
-      }
+      { "subtopic_id": "VII_H", "subtopic_title": "H. Obligations of Usufructuary", "overview_file": "Overviews/VII. USUFRUCT/H. Obligations of Usufructuary.txt", "cases": [] },
+      { "subtopic_id": "VII_I", "subtopic_title": "I. Special Cases of usufruct", "overview_file": "Overviews/VII. USUFRUCT/I. Special Cases of usufruct.txt", "cases": [] },
+      { "subtopic_id": "VII_J", "subtopic_title": "J. Extinguishment of usufruct (Art. 603)", "overview_file": "Overviews/VII. USUFRUCT/J. Extinguishment of usufruct (Art. 603).txt", "cases": [] }
     ]
   },
   {
     "topic_title": "VIII. EASEMENT OR SERVITUDES",
     "subtopics": [
-      {
-        "subtopic_id": "VIII_A",
-        "subtopic_title": "A. Definition",
-        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/A. Definition.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VIII_B",
-        "subtopic_title": "B. Essential features of easements or real servitudes",
-        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/B. Essential features of easements or real servitudes.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VIII_C",
-        "subtopic_title": "C. Classification of Servitudes",
-        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/C. Classification of Servitudes.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VIII_D",
-        "subtopic_title": "D. General rules relating to servitudes",
-        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/D. General rules relating to servitudes.txt",
-        "cases": []
-      },
+      { "subtopic_id": "VIII_A", "subtopic_title": "A. Definition", "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/A. Definition.txt", "cases": [] },
+      { "subtopic_id": "VIII_B", "subtopic_title": "B. Essential features of easements or real servitudes", "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/B. Essential features of easements or real servitudes.txt", "cases": [] },
+      { "subtopic_id": "VIII_C", "subtopic_title": "C. Classification of Servitudes", "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/C. Classification of Servitudes.txt", "cases": [] },
+      { "subtopic_id": "VIII_D", "subtopic_title": "D. General rules relating to servitudes", "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/D. General rules relating to servitudes.txt", "cases": [] },
       {
         "subtopic_id": "VIII_E",
         "subtopic_title": "E. Modes of Acquiring Easements",
         "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/E. Modes of Acquiring Easements.txt",
         "cases": [
-          {
-            "id": "VIII_E_01",
-            "title": "Sps. Fernandez v. Sps. Delfin, 17 March 2021",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Sps. Fernandez v. Sps. Delfin, 17 March 2021.txt"
-          },
-          {
-            "id": "VIII_E_02",
-            "title": "Liwag v. Happy Glen Loop Homeowners Association, Inc., 4 July 2012",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Liwag v. Happy Glen Loop Homeowners Association, Inc., 4 July 2012.txt"
-          }
+          { "id": "VIII_E_01", "title": "Sps. Fernandez v. Sps. Delfin, 17 March 2021", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Sps. Fernandez v. Sps. Delfin, 17 March 2021.txt" },
+          { "id": "VIII_E_02", "title": "Liwag v. Happy Glen Loop Homeowners Association, Inc., 4 July 2012", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Liwag v. Happy Glen Loop Homeowners Association, Inc., 4 July 2012.txt" }
         ]
       },
-      {
-        "subtopic_id": "VIII_F",
-        "subtopic_title": "F. Rights and Obligations of Owners of Dominant and Servient Estate",
-        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/F. Rights and Obligations of Owners of Dominant and Servient Estate.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "VIII_G",
-        "subtopic_title": "G. Modes of Extinguishment",
-        "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/G. Modes of Extinguishment.txt",
-        "cases": []
-      },
+      { "subtopic_id": "VIII_F", "subtopic_title": "F. Rights and Obligations of Owners of Dominant and Servient Estate", "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/F. Rights and Obligations of Owners of Dominant and Servient Estate.txt", "cases": [] },
+      { "subtopic_id": "VIII_G", "subtopic_title": "G. Modes of Extinguishment", "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/G. Modes of Extinguishment.txt", "cases": [] },
       {
         "subtopic_id": "VIII_H",
         "subtopic_title": "H. Legal Easements",
         "overview_file": "Overviews/VIII. EASEMENT OR SERVITUDES/H. Legal Easements.txt",
         "cases": [
-          {
-            "id": "VIII_H_01",
-            "title": "Sabio v. International Bank Corp., 4 September 2001",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Sabio v. International Bank Corp., 4 September 2001.txt"
-          },
-          {
-            "id": "VIII_H_02",
-            "title": "Spouses Marcial Vargas v. Sta. Lucia Realty and Development, Inc., 27 July 2022",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Sps. Vargas v. Sta. Lucia Realty, 27 July 2022.txt"
-          },
-          {
-            "id": "VIII_H_03",
-            "title": "Sps. Williams v. Zerda, 15 March 2017",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Sps. Williams v. Zerda, 15 March 2017.txt"
-          },
-          {
-            "id": "VIII_H_04",
-            "title": "Reyes v. Sps. Ramos, 11 February 2015",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Reyes v. Sps. Ramos, 11 February 2015.txt"
-          },
-          {
-            "id": "VIII_H_05",
-            "title": "NAPOCOR v. Tuazon, 22 June 2011",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/NAPOCOR v. Tuazon, 22 June 2011.txt"
-          },
-          {
-            "id": "VIII_H_06",
-            "title": "Sps. Castro v. Sps. Esperanza, 11 March 2020",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Sps. Castro v. Sps. Esperanza, 11 March 2020.txt"
-          },
-          {
-            "id": "VIII_H_07",
-            "title": "Bogo-Medellin Milling v. CA, 407 S 518",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Bogo-Medellin Milling v. CA, 407 S 518.txt"
-          },
-          {
-            "id": "VIII_H_08",
-            "title": "Cristobal v. CA, 22 June 1998",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Cristobal v. CA, 22 June 1998.txt"
-          },
-          {
-            "id": "VIII_H_09",
-            "title": "Chan v. CA, 26 February 1997",
-            "file": "digests/VIII. EASEMENT OR SERVITUDES/Chan v. CA, 26 February 1997.txt"
-          }
+          { "id": "VIII_H_01", "title": "Sabio v. International Bank Corp., 4 September 2001", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Sabio v. International Bank Corp., 4 September 2001.txt" },
+          { "id": "VIII_H_02", "title": "Spouses Marcial Vargas v. Sta. Lucia Realty and Development, Inc., 27 July 2022", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Sps. Vargas v. Sta. Lucia Realty, 27 July 2022.txt" },
+          { "id": "VIII_H_03", "title": "Sps. Williams v. Zerda, 15 March 2017", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Sps. Williams v. Zerda, 15 March 2017.txt" },
+          { "id": "VIII_H_04", "title": "Reyes v. Sps. Ramos, 11 February 2015", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Reyes v. Sps. Ramos, 11 February 2015.txt" },
+          { "id": "VIII_H_05", "title": "NAPOCOR v. Tuazon, 22 June 2011", "file": "Digests/VIII. EASEMENT OR SERVITUDES/NAPOCOR v. Tuazon, 22 June 2011.txt" },
+          { "id": "VIII_H_06", "title": "Sps. Castro v. Sps. Esperanza, 11 March 2020", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Sps. Castro v. Sps. Esperanza, 11 March 2020.txt" },
+          { "id": "VIII_H_07", "title": "Bogo-Medellin Milling v. CA, 407 S 518", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Bogo-Medellin Milling v. CA, 407 S 518.txt" },
+          { "id": "VIII_H_08", "title": "Cristobal v. CA, 22 June 1998", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Cristobal v. CA, 22 June 1998.txt" },
+          { "id": "VIII_H_09", "title": "Chan v. CA, 26 February 1997", "file": "Digests/VIII. EASEMENT OR SERVITUDES/Chan v. CA, 26 February 1997.txt" }
         ]
       }
     ]
@@ -1244,36 +428,12 @@
         "subtopic_title": "A-B. Definition & Kinds (Nuisance Per Se vs. Per Accidens)",
         "overview_file": "Overviews/IX. NUISANCES/A-B. Definition and Kinds.txt",
         "cases": [
-          {
-            "id": "IX_B_01",
-            "title": "Municipality of Biñan, Laguna v. Holiday Hills Stock & Breeding Farm, 10 October 2022",
-            "file": "digests/IX. NUISANCES/Municipality of Binan v. Holiday Hills, 10 October 2022.txt"
-          },
-          {
-            "id": "IX_B_02",
-            "title": "Office of the Ombudsman v. Mayor Rodrigo R. Duterte, 15 March 2023",
-            "file": "digests/IX. NUISANCES/Ombudsman v. Duterte, 15 March 2023.txt"
-          },
-          {
-            "id": "IX_B_03",
-            "title": "Knights of Rizal v. DMCI, 28 April 2017",
-            "file": "digests/IX. NUISANCES/Knights of Rizal v. DMCI, 28 April 2017.txt"
-          },
-          {
-            "id": "IX_B_04",
-            "title": "Aquino v. Municipality of Aklan, 29 September 2014",
-            "file": "digests/IX. NUISANCES/Aquino v. Municipality of Aklan, 29 September 2014.txt"
-          },
-          {
-            "id": "IX_B_05",
-            "title": "Monteverde v. Generoso, 52 P 123",
-            "file": "digests/IX. NUISANCES/Monteverde v. Generoso, 52 P 123.txt"
-          },
-          {
-            "id": "IX_B_06",
-            "title": "Velasco v. Manila Electric, 40 S 342",
-            "file": "digests/IX. NUISANCES/Velasco v. Manila Electric, 40 S 342.txt"
-          }
+          { "id": "IX_B_01", "title": "Municipality of Biñan, Laguna v. Holiday Hills Stock & Breeding Farm, 10 October 2022", "file": "Digests/IX. NUISANCES/Municipality of Binan v. Holiday Hills, 10 October 2022.txt" },
+          { "id": "IX_B_02", "title": "Office of the Ombudsman v. Mayor Rodrigo R. Duterte, 15 March 2023", "file": "Digests/IX. NUISANCES/Ombudsman v. Duterte, 15 March 2023.txt" },
+          { "id": "IX_B_03", "title": "Knights of Rizal v. DMCI, 28 April 2017", "file": "Digests/IX. NUISANCES/Knights of Rizal v. DMCI, 28 April 2017.txt" },
+          { "id": "IX_B_04", "title": "Aquino v. Municipality of Aklan, 29 September 2014", "file": "Digests/IX. NUISANCES/Aquino v. Municipality of Aklan, 29 September 2014.txt" },
+          { "id": "IX_B_05", "title": "Monteverde v. Generoso, 52 P 123", "file": "Digests/IX. NUISANCES/Monteverde v. Generoso, 52 P 123.txt" },
+          { "id": "IX_B_06", "title": "Velasco v. Manila Electric, 40 S 342", "file": "Digests/IX. NUISANCES/Velasco v. Manila Electric, 40 S 342.txt" }
         ]
       },
       {
@@ -1281,36 +441,12 @@
         "subtopic_title": "C-D. Attractive Nuisance & Remedies",
         "overview_file": "Overviews/IX. NUISANCES/C-D. Attractive Nuisance and Remedies.txt",
         "cases": [
-          {
-            "id": "IX_D_01",
-            "title": "Karlos Noel R. Aleta v. Sofitel Philippine Plaza Manila, G.R. No. 228150, 11 January 2023",
-            "file": "digests/IX. NUISANCES/Aleta v. Sofitel, 11 January 2023.txt"
-          },
-          {
-            "id": "IX_D_02",
-            "title": "Enterprises v. Balandan, 91 P 488",
-            "file": "digests/IX. NUISANCES/Enterprises v. Balandan, 91 P 488.txt"
-          },
-          {
-            "id": "IX_D_03",
-            "title": "Rana v. Wong, 30 June 2014",
-            "file": "digests/IX. NUISANCES/Rana v. Wong, 30 June 2014.txt"
-          },
-          {
-            "id": "IX_D_04",
-            "title": "Perez v. Madrona, 21 March 2012",
-            "file": "digests/IX. NUISANCES/Perez v. Madrona, 21 March 2012.txt"
-          },
-          {
-            "id": "IX_D_05",
-            "title": "Timoner v. Timoner, 125 S 830",
-            "file": "digests/IX. NUISANCES/Timoner v. Timoner, 125 S 830.txt"
-          },
-          {
-            "id": "IX_D_06",
-            "title": "Clama v. CA, 176 S 555",
-            "file": "digests/IX. NUISANCES/Clama v. CA, 176 S 555.txt"
-          }
+          { "id": "IX_D_01", "title": "Karlos Noel R. Aleta v. Sofitel Philippine Plaza Manila, G.R. No. 228150, 11 January 2023", "file": "Digests/IX. NUISANCES/Aleta v. Sofitel, 11 January 2023.txt" },
+          { "id": "IX_D_02", "title": "Enterprises v. Balandan, 91 P 488", "file": "Digests/IX. NUISANCES/Enterprises v. Balandan, 91 P 488.txt" },
+          { "id": "IX_D_03", "title": "Rana v. Wong, 30 June 2014", "file": "Digests/IX. NUISANCES/Rana v. Wong, 30 June 2014.txt" },
+          { "id": "IX_D_04", "title": "Perez v. Madrona, 21 March 2012", "file": "Digests/IX. NUISANCES/Perez v. Madrona, 21 March 2012.txt" },
+          { "id": "IX_D_05", "title": "Timoner v. Timoner, 125 S 830", "file": "Digests/IX. NUISANCES/Timoner v. Timoner, 125 S 830.txt" },
+          { "id": "IX_D_06", "title": "Clama v. CA, 176 S 555", "file": "Digests/IX. NUISANCES/Clama v. CA, 176 S 555.txt" }
         ]
       }
     ]
@@ -1318,124 +454,33 @@
   {
     "topic_title": "X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY",
     "subtopics": [
-      {
-        "subtopic_id": "X_A",
-        "subtopic_title": "A. Mode of Acquiring v. Title",
-        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/A. Mode of Acquiring v. Title.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "X_B",
-        "subtopic_title": "B. Ownership by Public Grant v. Private Grant; Voluntary v. Involuntary Transfer",
-        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/B. Ownership by Public Grant v. Private Grant.txt",
-        "cases": []
-      },
-      {
-        "subtopic_id": "X_C",
-        "subtopic_title": "C. Modes of Acquiring Ownership",
-        "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/C. Modes of Acquiring Ownership.txt",
-        "cases": []
-      },
+      { "subtopic_id": "X_A", "subtopic_title": "A. Mode of Acquiring v. Title", "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/A. Mode of Acquiring v. Title.txt", "cases": [] },
+      { "subtopic_id": "X_B", "subtopic_title": "B. Ownership by Public Grant v. Private Grant; Voluntary v. Involuntary Transfer", "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/B. Ownership by Public Grant v. Private Grant.txt", "cases": [] },
+      { "subtopic_id": "X_C", "subtopic_title": "C. Modes of Acquiring Ownership", "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/C. Modes of Acquiring Ownership.txt", "cases": [] },
       {
         "subtopic_id": "X_DON_1_6a",
         "subtopic_title": "DONATIONS 1-6a. Definition, Distinctions, Elements, Formalities, Kinds & Donor",
         "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/DONATIONS 1-6a. Overview.txt",
         "cases": [
-          {
-            "id": "X_1_01",
-            "title": "Rowena Patenia-Kinatac-An et al. v. Enriqueta Patenia-Decena et al., 15 June 2020",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Patenia-Kinatac-An v. Patenia-Decena, 15 June 2020.txt"
-          },
-          {
-            "id": "X_1_02",
-            "title": "Bacala et al. v. Heirs of Sps. Poliño, 10 February 2021",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Bacala v. Heirs of Sps. Polino, 10 February 2021.txt"
-          },
-          {
-            "id": "X_1_03",
-            "title": "Republic v. Llamas, 25 January 2017",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Republic v. Llamas, 25 January 2017.txt"
-          },
-          {
-            "id": "X_6a_01",
-            "title": "Bonsato v. CA, 95 P 481",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Bonsato v. CA, 95 P 481.txt"
-          },
-          {
-            "id": "X_6a_02",
-            "title": "Reyes v. Mosqueda, 187 S 661",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Reyes v. Mosqueda, 187 S 661.txt"
-          },
-          {
-            "id": "X_6a_03",
-            "title": "JLT Agro, Inc. v. Balandag, 453 SCRA 211",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/JLT Agro, Inc. v. Balandag, 453 SCRA 211.txt"
-          },
-          {
-            "id": "X_6a_04",
-            "title": "Aldaba v. CA, 27 S 263",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Aldaba v. CA, 27 S 263.txt"
-          },
-          {
-            "id": "X_6a_05",
-            "title": "RP v. Silim, 2 April 2001",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/RP v. Silim, 2 April 2001.txt"
-          },
-          {
-            "id": "X_6a_06",
-            "title": "Liguez v. Lopez, 102 P 577",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Liguez v. Lopez, 102 P 577.txt"
-          },
-          {
-            "id": "X_6a_07",
-            "title": "Bautista v. Poblete, 13 September 2005",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Bautista v. Poblete, 13 September 2005.txt"
-          },
-          {
-            "id": "X_6a_08",
-            "title": "Quilala v. Alcantara, 3 December 2001",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Quilala v. Alcantara, 3 December 2001.txt"
-          },
-          {
-            "id": "X_6a_09",
-            "title": "Tan Queto v. Pombuena, 2 February 1987",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Tan Queto v. Pombuena, 2 February 1987.txt"
-          },
-          {
-            "id": "X_6a_10",
-            "title": "Del Rosario v. Ferrer, 20 September 2010",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Del Rosario v. Ferrer, 20 September 2010.txt"
-          },
-          {
-            "id": "X_6a_11",
-            "title": "Gutierrez v. Mendoza-Plaza, 4 December 2009",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Gutierrez v. Mendoza-Plaza, 4 December 2009.txt"
-          },
-          {
-            "id": "X_6a_12",
-            "title": "Maglasang v. The Heirs of Cabatingan, 5 June 2002",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Maglasang v. The Heirs of Cabatingan, 5 June 2002.txt"
-          },
-          {
-            "id": "X_6a_13",
-            "title": "Heirs of Estella v. Estella, 9 December 2020",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Heirs of Estella v. Estella, 9 December 2020.txt"
-          },
-          {
-            "id": "X_6a_14",
-            "title": "Secretary of Education v. Heirs of Dulay, 480 S 452",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Secretary of Education v. Heirs of Dulay, 480 S 452.txt"
-          },
-          {
-            "id": "X_6a_15",
-            "title": "Roman Catholic Archbishop v. CA, 19 June 1991",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Roman Catholic Archbishop v. CA, 19 June 1991.txt"
-          },
-          {
-            "id": "X_6a_16",
-            "title": "De Luna v. Abrigo, 18 January 1990",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/De Luna v. Abrigo, 18 January 1990.txt"
-          }
+          { "id": "X_1_01", "title": "Rowena Patenia-Kinatac-An et al. v. Enriqueta Patenia-Decena et al., 15 June 2020", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Patenia-Kinatac-An v. Patenia-Decena, 15 June 2020.txt" },
+          { "id": "X_1_02", "title": "Bacala et al. v. Heirs of Sps. Poliño, 10 February 2021", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Bacala v. Heirs of Sps. Polino, 10 February 2021.txt" },
+          { "id": "X_1_03", "title": "Republic v. Llamas, 25 January 2017", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Republic v. Llamas, 25 January 2017.txt" },
+          { "id": "X_6a_01", "title": "Bonsato v. CA, 95 P 481", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Bonsato v. CA, 95 P 481.txt" },
+          { "id": "X_6a_02", "title": "Reyes v. Mosqueda, 187 S 661", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Reyes v. Mosqueda, 187 S 661.txt" },
+          { "id": "X_6a_03", "title": "JLT Agro, Inc. v. Balandag, 453 SCRA 211", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/JLT Agro, Inc. v. Balandag, 453 SCRA 211.txt" },
+          { "id": "X_6a_04", "title": "Aldaba v. CA, 27 S 263", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Aldaba v. CA, 27 S 263.txt" },
+          { "id": "X_6a_05", "title": "RP v. Silim, 2 April 2001", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/RP v. Silim, 2 April 2001.txt" },
+          { "id": "X_6a_06", "title": "Liguez v. Lopez, 102 P 577", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Liguez v. Lopez, 102 P 577.txt" },
+          { "id": "X_6a_07", "title": "Bautista v. Poblete, 13 September 2005", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Bautista v. Poblete, 13 September 2005.txt" },
+          { "id": "X_6a_08", "title": "Quilala v. Alcantara, 3 December 2001", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Quilala v. Alcantara, 3 December 2001.txt" },
+          { "id": "X_6a_09", "title": "Tan Queto v. Pombuena, 2 February 1987", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Tan Queto v. Pombuena, 2 February 1987.txt" },
+          { "id": "X_6a_10", "title": "Del Rosario v. Ferrer, 20 September 2010", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Del Rosario v. Ferrer, 20 September 2010.txt" },
+          { "id": "X_6a_11", "title": "Gutierrez v. Mendoza-Plaza, 4 December 2009", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Gutierrez v. Mendoza-Plaza, 4 December 2009.txt" },
+          { "id": "X_6a_12", "title": "Maglasang v. The Heirs of Cabatingan, 5 June 2002", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Maglasang v. The Heirs of Cabatingan, 5 June 2002.txt" },
+          { "id": "X_6a_13", "title": "Heirs of Estella v. Estella, 9 December 2020", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Heirs of Estella v. Estella, 9 December 2020.txt" },
+          { "id": "X_6a_14", "title": "Secretary of Education v. Heirs of Dulay, 480 S 452", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Secretary of Education v. Heirs of Dulay, 480 S 452.txt" },
+          { "id": "X_6a_15", "title": "Roman Catholic Archbishop v. CA, 19 June 1991", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Roman Catholic Archbishop v. CA, 19 June 1991.txt" },
+          { "id": "X_6a_16", "title": "De Luna v. Abrigo, 18 January 1990", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/De Luna v. Abrigo, 18 January 1990.txt" }
         ]
       },
       {
@@ -1443,71 +488,19 @@
         "subtopic_title": "DONATIONS 6b-8. Donee, Effects, Revocation & Reduction of Donations",
         "overview_file": "Overviews/X. MODES OF ACQUIRING OWNERSHIP OVER PROPERTY/6b-8. Donee and Revocation.txt",
         "cases": [
-          {
-            "id": "X_6b_01",
-            "title": "Lavarez v. Guevarra, 29 March 2017",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Lavarez v. Guevarra, 29 March 2017.txt"
-          },
-          {
-            "id": "X_6b_02",
-            "title": "Beaterio v. CA, 137 S 459",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Beaterio v. CA, 137 S 459.txt"
-          },
-          {
-            "id": "X_6b_03",
-            "title": "SSS v. Davao, 17 S 863",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/SSS v. Davao, 17 S 863.txt"
-          },
-          {
-            "id": "X_6b_04",
-            "title": "Nepomuceno v. CA, 139 S 206",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Nepomuceno v. CA, 139 S 206.txt"
-          },
-          {
-            "id": "X_6b_05",
-            "title": "Matabuena v. Cervantes, 38 S 284",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Matabuena v. Cervantes, 38 S 284.txt"
-          },
-          {
-            "id": "X_6b_06",
-            "title": "Acaba v. Comille, 22 November 2001",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Acaba v. Comille, 22 November 2001.txt"
-          },
-          {
-            "id": "X_8_01",
-            "title": "Santos v. Alana, 16 August 2005",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Santos v. Alana, 16 August 2005.txt"
-          },
-          {
-            "id": "X_8_02",
-            "title": "CJ Yulo v. Roman Catholic Bishop, 31 March 2005",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/CJ Yulo v. Roman Catholic Bishop, 31 March 2005.txt"
-          },
-          {
-            "id": "X_8_03",
-            "title": "Arcaba v. Batocael, 22 November 2001",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Arcaba v. Batocael, 22 November 2001.txt"
-          },
-          {
-            "id": "X_8_04",
-            "title": "Sps. Eduarte v. CA, 9 February 1996",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Sps. Eduarte v. CA, 9 February 1996.txt"
-          },
-          {
-            "id": "X_8_05",
-            "title": "Nazareno v. CA, 18 October 2000",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Nazareno v. CA, 18 October 2000.txt"
-          },
-          {
-            "id": "X_8_06",
-            "title": "Imperial v. CA, 8 October 1999",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Imperial v. CA, 8 October 1999.txt"
-          },
-          {
-            "id": "X_8_07",
-            "title": "Zaragoza v. CA, 341 S 309",
-            "file": "digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Zaragoza v. CA, 341 S 309.txt"
-          }
+          { "id": "X_6b_01", "title": "Lavarez v. Guevarra, 29 March 2017", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Lavarez v. Guevarra, 29 March 2017.txt" },
+          { "id": "X_6b_02", "title": "Beaterio v. CA, 137 S 459", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Beaterio v. CA, 137 S 459.txt" },
+          { "id": "X_6b_03", "title": "SSS v. Davao, 17 S 863", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/SSS v. Davao, 17 S 863.txt" },
+          { "id": "X_6b_04", "title": "Nepomuceno v. CA, 139 S 206", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Nepomuceno v. CA, 139 S 206.txt" },
+          { "id": "X_6b_05", "title": "Matabuena v. Cervantes, 38 S 284", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Matabuena v. Cervantes, 38 S 284.txt" },
+          { "id": "X_6b_06", "title": "Acaba v. Comille, 22 November 2001", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Acaba v. Comille, 22 November 2001.txt" },
+          { "id": "X_8_01", "title": "Santos v. Alana, 16 August 2005", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Santos v. Alana, 16 August 2005.txt" },
+          { "id": "X_8_02", "title": "CJ Yulo v. Roman Catholic Bishop, 31 March 2005", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/CJ Yulo v. Roman Catholic Bishop, 31 March 2005.txt" },
+          { "id": "X_8_03", "title": "Arcaba v. Batocael, 22 November 2001", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Arcaba v. Batocael, 22 November 2001.txt" },
+          { "id": "X_8_04", "title": "Sps. Eduarte v. CA, 9 February 1996", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Sps. Eduarte v. CA, 9 February 1996.txt" },
+          { "id": "X_8_05", "title": "Nazareno v. CA, 18 October 2000", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Nazareno v. CA, 18 October 2000.txt" },
+          { "id": "X_8_06", "title": "Imperial v. CA, 8 October 1999", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Imperial v. CA, 8 October 1999.txt" },
+          { "id": "X_8_07", "title": "Zaragoza v. CA, 341 S 309", "file": "Digests/X. MODES OF ACQUIRING OWNERSHIP AND DONATIONS/Zaragoza v. CA, 341 S 309.txt" }
         ]
       }
     ]
@@ -1515,130 +508,40 @@
   {
     "topic_title": "XI. LAND TITLES AND DEEDS",
     "subtopics": [
-      {
-        "subtopic_id": "XI_PART_I",
-        "subtopic_title": "PART I - I. GENERAL CONCEPTS AND PRINCIPLES",
-        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/PART I - I. General Concepts and Principles.txt",
-        "cases": []
-      },
+      { "subtopic_id": "XI_PART_I", "subtopic_title": "PART I - I. GENERAL CONCEPTS AND PRINCIPLES", "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/PART I - I. General Concepts and Principles.txt", "cases": [] },
       {
         "subtopic_id": "XI_IA",
         "subtopic_title": "A. The Concept of Title and Modes of Acquisition of Title",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/A. The Concept of Title and Modes of Acquisition of Title.txt",
         "cases": [
-          {
-            "id": "XI_IA_01",
-            "title": "Spouses Alfredo Ching vs. Family Savings Bank, G.R. No. 167835/188480, Nov. 15, 2010",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Sps. Ching v. Family Savings Bank, 15 November 2010.txt"
-          },
-          {
-            "id": "XI_IA_02",
-            "title": "Dinah C. Castillo vs. Antonio M. Escutin, G.R. No. 171056, March 13, 2009",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Castillo v. Escutin, 13 March 2009.txt"
-          },
-          {
-            "id": "XI_IA_03",
-            "title": "Republic v. CA, G.R. No. 130174, July 14, 2000",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. CA, GR 130174, 14 July 2000.txt"
-          },
-          {
-            "id": "XI_IA_04",
-            "title": "Carino v. Insular Govt, G.R. No. L-2746, Dec. 6, 1906",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Carino v. Insular Govt, 6 December 1906.txt"
-          },
-          {
-            "id": "XI_IA_05",
-            "title": "Carino v. Insular Govt, G.R. No. 2869, March 25, 1907",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Carino v. Insular Govt, 25 March 1907.txt"
-          },
-          {
-            "id": "XI_IA_06",
-            "title": "Isagani Cruz vs. Sec. of DENR, G.R. No. 135385, Dec. 6, 2000",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Isagani Cruz v. Sec. of DENR, 6 December 2000.txt"
-          },
-          {
-            "id": "XI_IA_07",
-            "title": "Federation of Coron Farmers Assoc. vs. Sec. of DENR, G.R. No. 247866, Sept. 14, 2020",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Federation of Coron v. Sec. of DENR, 14 September 2020.txt"
-          },
-          {
-            "id": "XI_IA_08",
-            "title": "Garcia vs. CA, G.R. No. L-48971, Jan. 21, 1980 (95 SCRA 380)",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Garcia v. CA, 21 January 1980.txt"
-          }
+          { "id": "XI_IA_01", "title": "Spouses Alfredo Ching vs. Family Savings Bank, G.R. No. 167835/188480, Nov. 15, 2010", "file": "Digests/XI. LAND TITLES AND DEEDS/Sps. Ching v. Family Savings Bank, 15 November 2010.txt" },
+          { "id": "XI_IA_02", "title": "Dinah C. Castillo vs. Antonio M. Escutin, G.R. No. 171056, March 13, 2009", "file": "Digests/XI. LAND TITLES AND DEEDS/Castillo v. Escutin, 13 March 2009.txt" },
+          { "id": "XI_IA_03", "title": "Republic v. CA, G.R. No. 130174, July 14, 2000", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. CA, GR 130174, 14 July 2000.txt" },
+          { "id": "XI_IA_04", "title": "Carino v. Insular Govt, G.R. No. L-2746, Dec. 6, 1906", "file": "Digests/XI. LAND TITLES AND DEEDS/Carino v. Insular Govt, 6 December 1906.txt" },
+          { "id": "XI_IA_05", "title": "Carino v. Insular Govt, G.R. No. 2869, March 25, 1907", "file": "Digests/XI. LAND TITLES AND DEEDS/Carino v. Insular Govt, 25 March 1907.txt" },
+          { "id": "XI_IA_06", "title": "Isagani Cruz vs. Sec. of DENR, G.R. No. 135385, Dec. 6, 2000", "file": "Digests/XI. LAND TITLES AND DEEDS/Isagani Cruz v. Sec. of DENR, 6 December 2000.txt" },
+          { "id": "XI_IA_07", "title": "Federation of Coron Farmers Assoc. vs. Sec. of DENR, G.R. No. 247866, Sept. 14, 2020", "file": "Digests/XI. LAND TITLES AND DEEDS/Federation of Coron v. Sec. of DENR, 14 September 2020.txt" },
+          { "id": "XI_IA_08", "title": "Garcia vs. CA, G.R. No. L-48971, Jan. 21, 1980 (95 SCRA 380)", "file": "Digests/XI. LAND TITLES AND DEEDS/Garcia v. CA, 21 January 1980.txt" }
         ]
       },
-      {
-        "subtopic_id": "XI_IB",
-        "subtopic_title": "B. Laws Governing Land Registration",
-        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/B. Laws Governing Land Registration.txt",
-        "cases": []
-      },
+      { "subtopic_id": "XI_IB", "subtopic_title": "B. Laws Governing Land Registration", "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/B. Laws Governing Land Registration.txt", "cases": [] },
       {
         "subtopic_id": "XI_IC",
         "subtopic_title": "C. The Torrens System",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/C. The Torrens System.txt",
         "cases": [
-          {
-            "id": "XI_IC_01",
-            "title": "Cheng vs. Genato, G.R. No. 129760, Dec. 29, 1998",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Cheng v. Genato, 29 December 1998.txt"
-          },
-          {
-            "id": "XI_IC_02",
-            "title": "Republic vs. Umali, G.R. No. 80687, April 9, 1989",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Umali, 9 April 1989.txt"
-          },
-          {
-            "id": "XI_IC_03",
-            "title": "Pryce Corporation vs. Ponce, G.R. No. 206863, March 22, 2023",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Pryce Corporation v. Ponce, 22 March 2023.txt"
-          },
-          {
-            "id": "XI_IC_04",
-            "title": "Sps. Borbe vs. Calalo, G.R. No. 152572, Oct. 5, 2007",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Sps. Borbe v. Calalo, 5 October 2007.txt"
-          },
-          {
-            "id": "XI_IC_05",
-            "title": "Casimiro Development Corp. vs. Mateo, G.R. No. 175485, July 27, 2011",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Casimiro Development Corp. v. Mateo, 27 July 2011.txt"
-          },
-          {
-            "id": "XI_IC_06",
-            "title": "Republic vs. Guerrero, G.R. No. 133168, March 28, 2006",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Guerrero, 28 March 2006.txt"
-          },
-          {
-            "id": "XI_IC_07",
-            "title": "Gov't vs. Aballe, 60 Phil. 986",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Govt v. Aballe, 60 Phil 986.txt"
-          },
-          {
-            "id": "XI_IC_08",
-            "title": "Director of Lands vs. Abad, 61 Phil. 479",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Director of Lands v. Abad, 61 Phil 479.txt"
-          },
-          {
-            "id": "XI_IC_09",
-            "title": "Egao vs. CA, G.R. No. 79787, June 29, 1989 (174 SCRA 484)",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Egao v. CA, 29 June 1989.txt"
-          },
-          {
-            "id": "XI_IC_10",
-            "title": "National Grains Authority vs. IAC, G.R. No. L-68741, Jan. 28, 1988",
-            "file": "digests/XI. LAND TITLES AND DEEDS/NGA v. IAC, 28 January 1988.txt"
-          },
-          {
-            "id": "XI_IC_11",
-            "title": "Director of Forestry vs. Hon. Munoz, G.R. No. L-24796, June 28, 1968",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Director of Forestry v. Munoz, 28 June 1968.txt"
-          },
-          {
-            "id": "XI_IC_12",
-            "title": "Pinagcamaligan Indo-Agro Dev. Corp. vs. Peralta, G.R. No. L-25459, June 28, 1968",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Pinagcamaligan v. Peralta, 28 June 1968.txt"
-          }
+          { "id": "XI_IC_01", "title": "Cheng vs. Genato, G.R. No. 129760, Dec. 29, 1998", "file": "Digests/XI. LAND TITLES AND DEEDS/Cheng v. Genato, 29 December 1998.txt" },
+          { "id": "XI_IC_02", "title": "Republic vs. Umali, G.R. No. 80687, April 9, 1989", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Umali, 9 April 1989.txt" },
+          { "id": "XI_IC_03", "title": "Pryce Corporation vs. Ponce, G.R. No. 206863, March 22, 2023", "file": "Digests/XI. LAND TITLES AND DEEDS/Pryce Corporation v. Ponce, 22 March 2023.txt" },
+          { "id": "XI_IC_04", "title": "Sps. Borbe vs. Calalo, G.R. No. 152572, Oct. 5, 2007", "file": "Digests/XI. LAND TITLES AND DEEDS/Sps. Borbe v. Calalo, 5 October 2007.txt" },
+          { "id": "XI_IC_05", "title": "Casimiro Development Corp. vs. Mateo, G.R. No. 175485, July 27, 2011", "file": "Digests/XI. LAND TITLES AND DEEDS/Casimiro Development Corp. v. Mateo, 27 July 2011.txt" },
+          { "id": "XI_IC_06", "title": "Republic vs. Guerrero, G.R. No. 133168, March 28, 2006", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Guerrero, 28 March 2006.txt" },
+          { "id": "XI_IC_07", "title": "Gov't vs. Aballe, 60 Phil. 986", "file": "Digests/XI. LAND TITLES AND DEEDS/Govt v. Aballe, 60 Phil 986.txt" },
+          { "id": "XI_IC_08", "title": "Director of Lands vs. Abad, 61 Phil. 479", "file": "Digests/XI. LAND TITLES AND DEEDS/Director of Lands v. Abad, 61 Phil 479.txt" },
+          { "id": "XI_IC_09", "title": "Egao vs. CA, G.R. No. 79787, June 29, 1989 (174 SCRA 484)", "file": "Digests/XI. LAND TITLES AND DEEDS/Egao v. CA, 29 June 1989.txt" },
+          { "id": "XI_IC_10", "title": "National Grains Authority vs. IAC, G.R. No. L-68741, Jan. 28, 1988", "file": "Digests/XI. LAND TITLES AND DEEDS/NGA v. IAC, 28 January 1988.txt" },
+          { "id": "XI_IC_11", "title": "Director of Forestry vs. Hon. Munoz, G.R. No. L-24796, June 28, 1968", "file": "Digests/XI. LAND TITLES AND DEEDS/Director of Forestry v. Munoz, 28 June 1968.txt" },
+          { "id": "XI_IC_12", "title": "Pinagcamaligan Indo-Agro Dev. Corp. vs. Peralta, G.R. No. L-25459, June 28, 1968", "file": "Digests/XI. LAND TITLES AND DEEDS/Pinagcamaligan v. Peralta, 28 June 1968.txt" }
         ]
       },
       {
@@ -1646,26 +549,10 @@
         "subtopic_title": "D. Registration as a Proceeding in Rem (Sec. 2, P.D. No. 1529)",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/D. Registration as a Proceeding in Rem.txt",
         "cases": [
-          {
-            "id": "XI_ID_01",
-            "title": "Marilyn L. Go Ramos-Yeo vs. Multi Realty Development, G.R. No. 236075, Nov. 5, 2018",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Ramos-Yeo v. Multi Realty Development, 5 November 2018.txt"
-          },
-          {
-            "id": "XI_ID_02",
-            "title": "People vs. Pacificador, G.R. No. 139405, March 13, 2001",
-            "file": "digests/XI. LAND TITLES AND DEEDS/People v. Pacificador, 13 March 2001.txt"
-          },
-          {
-            "id": "XI_ID_03",
-            "title": "Director of Lands vs. CA, G.R. No. 102858, July 27, 1997",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Director of Lands v. CA, 27 July 1997.txt"
-          },
-          {
-            "id": "XI_ID_04",
-            "title": "Felix Sepagan vs. Paulino Dacillo, G.R. No. 43206, Sept. 9, 1936",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Sepagan v. Dacillo, 9 September 1936.txt"
-          }
+          { "id": "XI_ID_01", "title": "Marilyn L. Go Ramos-Yeo vs. Multi Realty Development, G.R. No. 236075, Nov. 5, 2018", "file": "Digests/XI. LAND TITLES AND DEEDS/Ramos-Yeo v. Multi Realty Development, 5 November 2018.txt" },
+          { "id": "XI_ID_02", "title": "People vs. Pacificador, G.R. No. 139405, March 13, 2001", "file": "Digests/XI. LAND TITLES AND DEEDS/People v. Pacificador, 13 March 2001.txt" },
+          { "id": "XI_ID_03", "title": "Director of Lands vs. CA, G.R. No. 102858, July 27, 1997", "file": "Digests/XI. LAND TITLES AND DEEDS/Director of Lands v. CA, 27 July 1997.txt" },
+          { "id": "XI_ID_04", "title": "Felix Sepagan vs. Paulino Dacillo, G.R. No. 43206, Sept. 9, 1936", "file": "Digests/XI. LAND TITLES AND DEEDS/Sepagan v. Dacillo, 9 September 1936.txt" }
         ]
       },
       {
@@ -1673,36 +560,12 @@
         "subtopic_title": "E. The Regalian Doctrine",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/E. The Regalian Doctrine.txt",
         "cases": [
-          {
-            "id": "XI_IE_01",
-            "title": "Central Bay Reclamation and Devt Corp. vs. COA, G.R. No. 252940, April 4, 2022",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Central Bay Reclamation v. COA, 4 April 2022.txt"
-          },
-          {
-            "id": "XI_IE_02",
-            "title": "Republic vs. Pasig Rizal, G.R. No. 213207, Feb. 15, 2022",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Pasig Rizal, 15 February 2022.txt"
-          },
-          {
-            "id": "XI_IE_03",
-            "title": "Republic vs. Spouses Yu, G.R. No. 188587, Nov. 22, 2021",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Spouses Yu, 22 November 2021.txt"
-          },
-          {
-            "id": "XI_IE_04",
-            "title": "Shuley Mine vs. DENR, G.R. No. 214923, Aug. 28, 2019",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Shuley Mine v. DENR, 28 August 2019.txt"
-          },
-          {
-            "id": "XI_IE_05",
-            "title": "Republic vs. Vera, G.R. No. L-35778, Jan. 27, 1983",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Vera, 27 January 1983.txt"
-          },
-          {
-            "id": "XI_IE_06",
-            "title": "Bureau of Forestry vs. CA, L-37995, Aug. 31, 1987",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Bureau of Forestry v. CA, 31 August 1987.txt"
-          }
+          { "id": "XI_IE_01", "title": "Central Bay Reclamation and Devt Corp. vs. COA, G.R. No. 252940, April 4, 2022", "file": "Digests/XI. LAND TITLES AND DEEDS/Central Bay Reclamation v. COA, 4 April 2022.txt" },
+          { "id": "XI_IE_02", "title": "Republic vs. Pasig Rizal, G.R. No. 213207, Feb. 15, 2022", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Pasig Rizal, 15 February 2022.txt" },
+          { "id": "XI_IE_03", "title": "Republic vs. Spouses Yu, G.R. No. 188587, Nov. 22, 2021", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Spouses Yu, 22 November 2021.txt" },
+          { "id": "XI_IE_04", "title": "Shuley Mine vs. DENR, G.R. No. 214923, Aug. 28, 2019", "file": "Digests/XI. LAND TITLES AND DEEDS/Shuley Mine v. DENR, 28 August 2019.txt" },
+          { "id": "XI_IE_05", "title": "Republic vs. Vera, G.R. No. L-35778, Jan. 27, 1983", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Vera, 27 January 1983.txt" },
+          { "id": "XI_IE_06", "title": "Bureau of Forestry vs. CA, L-37995, Aug. 31, 1987", "file": "Digests/XI. LAND TITLES AND DEEDS/Bureau of Forestry v. CA, 31 August 1987.txt" }
         ]
       },
       {
@@ -1710,11 +573,7 @@
         "subtopic_title": "F. Classification of Public Lands",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/F. Classification of Public Lands.txt",
         "cases": [
-          {
-            "id": "XI_IF_01",
-            "title": "Secretary of DENR vs. Mayor Jose S. Yap, G.R. No. 167707 & 173775, Oct. 8, 2008",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Secretary of DENR v. Mayor Jose Yap, 8 October 2008.txt"
-          }
+          { "id": "XI_IF_01", "title": "Secretary of DENR vs. Mayor Jose S. Yap, G.R. No. 167707 & 173775, Oct. 8, 2008", "file": "Digests/XI. LAND TITLES AND DEEDS/Secretary of DENR v. Mayor Jose Yap, 8 October 2008.txt" }
         ]
       },
       {
@@ -1722,31 +581,11 @@
         "subtopic_title": "G. Alienable and Disposable Lands of the Public Domain (R.A. 11573)",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/G. Alienable and Disposable Lands of the Public Domain.txt",
         "cases": [
-          {
-            "id": "XI_IG_01",
-            "title": "Philippine Navy Golf Club vs. Abaya, G.R. No. 235619, July 13, 2020",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Philippine Navy Golf Club v. Abaya, 13 July 2020.txt"
-          },
-          {
-            "id": "XI_IG_02",
-            "title": "Enriquez vs. Director of Lands, G.R. No. 168065, Sept. 5, 2017",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Enriquez v. Director of Lands, 5 September 2017.txt"
-          },
-          {
-            "id": "XI_IG_03",
-            "title": "Land Bank of the Philippines vs. Republic, G.R. No. 150824, Feb. 3, 2008",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Land Bank v. Republic, 3 February 2008.txt"
-          },
-          {
-            "id": "XI_IG_04",
-            "title": "Chavez vs. National Housing Authority, G.R. No. 164527, Aug. 14, 2007",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Chavez v. NHA, 14 August 2007.txt"
-          },
-          {
-            "id": "XI_IG_05",
-            "title": "Chavez vs. Public Estate Authority, G.R. No. 133250, July 9, 2002",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Chavez v. PEA, 9 July 2002.txt"
-          }
+          { "id": "XI_IG_01", "title": "Philippine Navy Golf Club vs. Abaya, G.R. No. 235619, July 13, 2020", "file": "Digests/XI. LAND TITLES AND DEEDS/Philippine Navy Golf Club v. Abaya, 13 July 2020.txt" },
+          { "id": "XI_IG_02", "title": "Enriquez vs. Director of Lands, G.R. No. 168065, Sept. 5, 2017", "file": "Digests/XI. LAND TITLES AND DEEDS/Enriquez v. Director of Lands, 5 September 2017.txt" },
+          { "id": "XI_IG_03", "title": "Land Bank of the Philippines vs. Republic, G.R. No. 150824, Feb. 3, 2008", "file": "Digests/XI. LAND TITLES AND DEEDS/Land Bank v. Republic, 3 February 2008.txt" },
+          { "id": "XI_IG_04", "title": "Chavez vs. National Housing Authority, G.R. No. 164527, Aug. 14, 2007", "file": "Digests/XI. LAND TITLES AND DEEDS/Chavez v. NHA, 14 August 2007.txt" },
+          { "id": "XI_IG_05", "title": "Chavez vs. Public Estate Authority, G.R. No. 133250, July 9, 2002", "file": "Digests/XI. LAND TITLES AND DEEDS/Chavez v. PEA, 9 July 2002.txt" }
         ]
       },
       {
@@ -1754,11 +593,7 @@
         "subtopic_title": "H. Jurisdiction over Land Registration Proceedings",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/H. Jurisdiction over Land Registration Proceedings.txt",
         "cases": [
-          {
-            "id": "XI_IH_01",
-            "title": "Republic vs. Bantigue Point Dev't. Corp., G.R. No. 162322, March 14, 2012",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Bantigue Point, 14 March 2012.txt"
-          }
+          { "id": "XI_IH_01", "title": "Republic vs. Bantigue Point Dev't. Corp., G.R. No. 162322, March 14, 2012", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Bantigue Point, 14 March 2012.txt" }
         ]
       },
       {
@@ -1766,41 +601,13 @@
         "subtopic_title": "I. The Land Registration Authority (LRA) & Register of Deeds",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/I. The Land Registration Authority (LRA).txt",
         "cases": [
-          {
-            "id": "XI_II_01",
-            "title": "Laburada vs. LRA, G.R. No. 101387, March 11, 1998",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Laburada v. LRA, 11 March 1998.txt"
-          },
-          {
-            "id": "XI_II_02",
-            "title": "Angeles vs. CA, G.R. No. 142549, March 9, 2010",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Angeles v. CA, 9 March 2010.txt"
-          },
-          {
-            "id": "XI_II_03",
-            "title": "Noblejas vs. Teehankee, G.R. No. L-28790, April 29, 1968",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Noblejas v. Teehankee, 29 April 1968.txt"
-          },
-          {
-            "id": "XI_II_04",
-            "title": "Baranda vs. Gustilo, G.R. No. 81163, Sept. 26, 1988",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Baranda v. Gustilo, 26 September 1988.txt"
-          },
-          {
-            "id": "XI_II_05",
-            "title": "Bon-Mar Realty vs. Spouses De Guzman, G.R. Nos. 182136-37, Aug. 29, 2008",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Bon-Mar Realty v. Sps. De Guzman, 29 August 2008.txt"
-          },
-          {
-            "id": "XI_II_06",
-            "title": "Balbin vs. Registrar of Deeds, G.R. No. 20611, May 8, 1969",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Balbin v. Registrar of Deeds, 8 May 1969.txt"
-          },
-          {
-            "id": "XI_II_07",
-            "title": "Po Sun Tum vs. Price and Prov. Gov't of Leyte, G.R. No. L-31346, Dec. 28, 1929",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Po Sun Tum v. Price, 28 December 1929.txt"
-          }
+          { "id": "XI_II_01", "title": "Laburada vs. LRA, G.R. No. 101387, March 11, 1998", "file": "Digests/XI. LAND TITLES AND DEEDS/Laburada v. LRA, 11 March 1998.txt" },
+          { "id": "XI_II_02", "title": "Angeles vs. CA, G.R. No. 142549, March 9, 2010", "file": "Digests/XI. LAND TITLES AND DEEDS/Angeles v. CA, 9 March 2010.txt" },
+          { "id": "XI_II_03", "title": "Noblejas vs. Teehankee, G.R. No. L-28790, April 29, 1968", "file": "Digests/XI. LAND TITLES AND DEEDS/Noblejas v. Teehankee, 29 April 1968.txt" },
+          { "id": "XI_II_04", "title": "Baranda vs. Gustilo, G.R. No. 81163, Sept. 26, 1988", "file": "Digests/XI. LAND TITLES AND DEEDS/Baranda v. Gustilo, 26 September 1988.txt" },
+          { "id": "XI_II_05", "title": "Bon-Mar Realty vs. Spouses De Guzman, G.R. Nos. 182136-37, Aug. 29, 2008", "file": "Digests/XI. LAND TITLES AND DEEDS/Bon-Mar Realty v. Sps. De Guzman, 29 August 2008.txt" },
+          { "id": "XI_II_06", "title": "Balbin vs. Registrar of Deeds, G.R. No. 20611, May 8, 1969", "file": "Digests/XI. LAND TITLES AND DEEDS/Balbin v. Registrar of Deeds, 8 May 1969.txt" },
+          { "id": "XI_II_07", "title": "Po Sun Tum vs. Price and Prov. Gov't of Leyte, G.R. No. L-31346, Dec. 28, 1929", "file": "Digests/XI. LAND TITLES AND DEEDS/Po Sun Tum v. Price, 28 December 1929.txt" }
         ]
       },
       {
@@ -1808,129 +615,32 @@
         "subtopic_title": "II. ORIGINAL LAND REGISTRATION PROCEEDINGS - A. Who may apply?",
         "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/II. Original Land Registration Proceedings - A. Who may apply.txt",
         "cases": [
-          {
-            "id": "XI_IIA_01",
-            "title": "Superiora Locale vs. Republic, G.R. No. 242781, July 21, 2022",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Superiora Locale v. Republic, 21 July 2022.txt"
-          },
-          {
-            "id": "XI_IIA_02",
-            "title": "Heirs of Malabanan, G.R. No. 179987, April 29, 2009 / Sept. 13, 2013",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Heirs of Malabanan, 29 April 2009.txt"
-          },
-          {
-            "id": "XI_IIA_03",
-            "title": "Republic vs. Tapay, G.R. No. 157719, March 1, 2022",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Tapay, 1 March 2022.txt"
-          },
-          {
-            "id": "XI_IIA_04",
-            "title": "Arcaina vs. Ingram, G.R. No. 196444, Feb. 14, 2017",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Arcaina v. Ingram, 14 February 2017.txt"
-          },
-          {
-            "id": "XI_IIA_05",
-            "title": "Gabutan vs. Dimailig, G.R. No. 204280, Nov. 8, 2016",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Gabutan v. Dimailig, 8 November 2016.txt"
-          },
-          {
-            "id": "XI_IIA_06",
-            "title": "Mendoza vs. Garana, G.R. No. 179751, Aug. 5, 2015",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Mendoza v. Garana, 5 August 2015.txt"
-          },
-          {
-            "id": "XI_IIA_07",
-            "title": "Saberon vs. Ventanilla, G.R. No. 192669, April 20, 2014",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Saberon v. Ventanilla, 20 April 2014.txt"
-          },
-          {
-            "id": "XI_IIA_08",
-            "title": "Durawood vs. Bona, G.R. No. 179884, Jan. 25, 2012",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Durawood v. Bona, 25 January 2012.txt"
-          },
-          {
-            "id": "XI_IIA_09",
-            "title": "Republic vs. Herbieto, G.R. No. 156117, May 25, 2005",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. Herbieto, 25 May 2005.txt"
-          },
-          {
-            "id": "XI_IIA_10",
-            "title": "Republic vs. CA, G.R. No. 108998, Aug. 23, 1994",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. CA, GR 108998, 23 August 1994.txt"
-          },
-          {
-            "id": "XI_IIA_11",
-            "title": "Director of Lands vs. IAC, G.R. No. L-73002, Dec. 29, 1986",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Director of Lands v. IAC, 29 December 1986.txt"
-          },
-          {
-            "id": "XI_IIA_12",
-            "title": "Director of Lands vs. Lilia Abairo, G.R. No. L-34602, May 31, 1979",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Director of Lands v. Lilia Abairo, 31 May 1979.txt"
-          },
-          {
-            "id": "XI_IIA_13",
-            "title": "JM Summit Holding vs. CA, G.R. No. 124293, Sept. 24, 2003",
-            "file": "digests/XI. LAND TITLES AND DEEDS/JM Summit Holding v. CA, 24 September 2003.txt"
-          },
-          {
-            "id": "XI_IIA_14",
-            "title": "Republic vs. T.A.N. Properties, G.R. No. 154953, June 26, 2008",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Republic v. TAN Properties, 26 June 2008.txt"
-          },
-          {
-            "id": "XI_IIA_15",
-            "title": "Heirs of Sadhwani vs. Sadhwani, G.R. No. 217365, Aug. 13, 2019",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Heirs of Sadhwani v. Sadhwani, 13 August 2019.txt"
-          },
-          {
-            "id": "XI_IIA_16",
-            "title": "Godinez vs. Fong Pak Luen, G.R. No. L-36731, Jan. 26, 1983",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Godinez v. Fong Pak Luen, 26 January 1983.txt"
-          },
-          {
-            "id": "XI_IIA_17",
-            "title": "Tejido vs. Zamacoma, G.R. No. L-63048, Aug. 6, 1985",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Tejido v. Zamacoma, 6 August 1985.txt"
-          },
-          {
-            "id": "XI_IIA_18",
-            "title": "Matthews vs. Taylor, G.R. No. 164584, June 21, 2009",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Matthews v. Taylor, 21 June 2009.txt"
-          },
-          {
-            "id": "XI_IIA_19",
-            "title": "Gaw vs. Chua, G.R. No. 206404, Feb. 14, 2022",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Gaw v. Chua, 14 February 2022.txt"
-          },
-          {
-            "id": "XI_IIA_20",
-            "title": "Muller vs. Muller, G.R. No. 149615, Aug. 29, 2006",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Muller v. Muller, 29 August 2006.txt"
-          },
-          {
-            "id": "XI_IIA_21",
-            "title": "Oh Cho vs. Director of Lands, G.R. No. L-48321, Aug. 31, 1946",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Oh Cho v. Director of Lands, 31 August 1946.txt"
-          },
-          {
-            "id": "XI_IIA_22",
-            "title": "Ramirez vs. Vda. de Ramirez, G.R. No. L-27952, Feb. 15, 1982",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Ramirez v. Vda de Ramirez, 15 February 1982.txt"
-          },
-          {
-            "id": "XI_IIA_23",
-            "title": "Willem Beumer vs. Avelina Amores, G.R. No. 195670, Dec. 3, 2012",
-            "file": "digests/XI. LAND TITLES AND DEEDS/Willem Beumer v. Avelina Amores, 3 December 2012.txt"
-          }
+          { "id": "XI_IIA_01", "title": "Superiora Locale vs. Republic, G.R. No. 242781, July 21, 2022", "file": "Digests/XI. LAND TITLES AND DEEDS/Superiora Locale v. Republic, 21 July 2022.txt" },
+          { "id": "XI_IIA_02", "title": "Heirs of Malabanan, G.R. No. 179987, April 29, 2009 / Sept. 13, 2013", "file": "Digests/XI. LAND TITLES AND DEEDS/Heirs of Malabanan, 29 April 2009.txt" },
+          { "id": "XI_IIA_03", "title": "Republic vs. Tapay, G.R. No. 157719, March 1, 2022", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Tapay, 1 March 2022.txt" },
+          { "id": "XI_IIA_04", "title": "Arcaina vs. Ingram, G.R. No. 196444, Feb. 14, 2017", "file": "Digests/XI. LAND TITLES AND DEEDS/Arcaina v. Ingram, 14 February 2017.txt" },
+          { "id": "XI_IIA_05", "title": "Gabutan vs. Dimailig, G.R. No. 204280, Nov. 8, 2016", "file": "Digests/XI. LAND TITLES AND DEEDS/Gabutan v. Dimailig, 8 November 2016.txt" },
+          { "id": "XI_IIA_06", "title": "Mendoza vs. Garana, G.R. No. 179751, Aug. 5, 2015", "file": "Digests/XI. LAND TITLES AND DEEDS/Mendoza v. Garana, 5 August 2015.txt" },
+          { "id": "XI_IIA_07", "title": "Saberon vs. Ventanilla, G.R. No. 192669, April 20, 2014", "file": "Digests/XI. LAND TITLES AND DEEDS/Saberon v. Ventanilla, 20 April 2014.txt" },
+          { "id": "XI_IIA_08", "title": "Durawood vs. Bona, G.R. No. 179884, Jan. 25, 2012", "file": "Digests/XI. LAND TITLES AND DEEDS/Durawood v. Bona, 25 January 2012.txt" },
+          { "id": "XI_IIA_09", "title": "Republic vs. Herbieto, G.R. No. 156117, May 25, 2005", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. Herbieto, 25 May 2005.txt" },
+          { "id": "XI_IIA_10", "title": "Republic vs. CA, G.R. No. 108998, Aug. 23, 1994", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. CA, GR 108998, 23 August 1994.txt" },
+          { "id": "XI_IIA_11", "title": "Director of Lands vs. IAC, G.R. No. L-73002, Dec. 29, 1986", "file": "Digests/XI. LAND TITLES AND DEEDS/Director of Lands v. IAC, 29 December 1986.txt" },
+          { "id": "XI_IIA_12", "title": "Director of Lands vs. Lilia Abairo, G.R. No. L-34602, May 31, 1979", "file": "Digests/XI. LAND TITLES AND DEEDS/Director of Lands v. Lilia Abairo, 31 May 1979.txt" },
+          { "id": "XI_IIA_13", "title": "JM Summit Holding vs. CA, G.R. No. 124293, Sept. 24, 2003", "file": "Digests/XI. LAND TITLES AND DEEDS/JM Summit Holding v. CA, 24 September 2003.txt" },
+          { "id": "XI_IIA_14", "title": "Republic vs. T.A.N. Properties, G.R. No. 154953, June 26, 2008", "file": "Digests/XI. LAND TITLES AND DEEDS/Republic v. TAN Properties, 26 June 2008.txt" },
+          { "id": "XI_IIA_15", "title": "Heirs of Sadhwani vs. Sadhwani, G.R. No. 217365, Aug. 13, 2019", "file": "Digests/XI. LAND TITLES AND DEEDS/Heirs of Sadhwani v. Sadhwani, 13 August 2019.txt" },
+          { "id": "XI_IIA_16", "title": "Godinez vs. Fong Pak Luen, G.R. No. L-36731, Jan. 26, 1983", "file": "Digests/XI. LAND TITLES AND DEEDS/Godinez v. Fong Pak Luen, 26 January 1983.txt" },
+          { "id": "XI_IIA_17", "title": "Tejido vs. Zamacoma, G.R. No. L-63048, Aug. 6, 1985", "file": "Digests/XI. LAND TITLES AND DEEDS/Tejido v. Zamacoma, 6 August 1985.txt" },
+          { "id": "XI_IIA_18", "title": "Matthews vs. Taylor, G.R. No. 164584, June 21, 2009", "file": "Digests/XI. LAND TITLES AND DEEDS/Matthews v. Taylor, 21 June 2009.txt" },
+          { "id": "XI_IIA_19", "title": "Gaw vs. Chua, G.R. No. 206404, Feb. 14, 2022", "file": "Digests/XI. LAND TITLES AND DEEDS/Gaw v. Chua, 14 February 2022.txt" },
+          { "id": "XI_IIA_20", "title": "Muller vs. Muller, G.R. No. 149615, Aug. 29, 2006", "file": "Digests/XI. LAND TITLES AND DEEDS/Muller v. Muller, 29 August 2006.txt" },
+          { "id": "XI_IIA_21", "title": "Oh Cho vs. Director of Lands, G.R. No. L-48321, Aug. 31, 1946", "file": "Digests/XI. LAND TITLES AND DEEDS/Oh Cho v. Director of Lands, 31 August 1946.txt" },
+          { "id": "XI_IIA_22", "title": "Ramirez vs. Vda. de Ramirez, G.R. No. L-27952, Feb. 15, 1982", "file": "Digests/XI. LAND TITLES AND DEEDS/Ramirez v. Vda de Ramirez, 15 February 1982.txt" },
+          { "id": "XI_IIA_23", "title": "Willem Beumer vs. Avelina Amores, G.R. No. 195670, Dec. 3, 2012", "file": "Digests/XI. LAND TITLES AND DEEDS/Willem Beumer v. Avelina Amores, 3 December 2012.txt" }
         ]
       },
-      {
-        "subtopic_id": "XI_II_B",
-        "subtopic_title": "B. Venue of Proceedings",
-        "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/B. Venue of Proceedings.txt",
-        "cases": []
-      }
+      { "subtopic_id": "XI_II_B", "subtopic_title": "B. Venue of Proceedings", "overview_file": "Overviews/XI. LAND TITLES AND DEEDS/B. Venue of Proceedings.txt", "cases": [] }
     ]
   }
 ]
