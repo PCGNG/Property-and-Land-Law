@@ -347,7 +347,7 @@
     <span class="progress-pill" id="progressPill">0 / 0 Read</span>
     <button id="expandAllBtn" title="Expand All">Expand All</button>
     <button id="collapseAllBtn" title="Collapse All">Collapse All</button>
-    <button id="pdfToggleBtn" title="Toggle PDFs view">PDFs</button>
+    <button id="pdfToggleBtn" title="Toggle Overview PDFs view">PDFs</button>
     <button id="fontDownBtn" title="Decrease font size">A-</button>
     <button id="fontUpBtn" title="Increase font size">A+</button>
   </div>
@@ -378,6 +378,7 @@
     <div class="pane-header">
       <span id="digestTitle">Case Digest</span>
       <div class="meta-bar">
+        <button id="casePdfToggleBtn" title="Toggle PDF view for this case">📄 Case PDF</button>
         <button id="pinNoteBtn" title="Toggle Case Digest Note">📌 Note</button>
         <button id="markReadBtn" title="Mark case as read">Mark as Read</button>
         <button id="copyRatioBtn" title="Copy Ratio Decidendi">Copy Ratio</button>
@@ -385,7 +386,7 @@
       </div>
     </div>
     <div class="pane-body" id="digestContainer">
-      <p class="empty-state">Select a case from the syllabus to view its digest from <code>digests/</code>.</p>
+      <p class="empty-state">Select a case from the syllabus to view its digest from <code>Digests/</code> or its PDF in <code>PDFs/</code>.</p>
     </div>
   </div>
 </div>
@@ -398,6 +399,7 @@
   let currentCase = null;
   let currentSubtopic = null;
   let pdfMode = false;
+  let casePdfMode = false;
   let fontScale = 1.5;
 
   const state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
@@ -445,12 +447,49 @@
     }
   }
 
+  async function findFirstExistingUrl(paths) {
+    for (const p of paths) {
+      if (!p) continue;
+      const encoded = encodeURI(p);
+      try {
+        const res = await fetch(encoded, { method: "HEAD" });
+        if (res.ok) return { url: encoded, path: p };
+      } catch {}
+    }
+    return null;
+  }
+
+  function getOverviewPdfCandidates(subtopicObj) {
+    const list = [];
+    if (subtopicObj.pdf_file) list.push(subtopicObj.pdf_file);
+    const title = subtopicObj.subtopic_title || "";
+    const clean = sanitizeFilename(title);
+    const noSemi = sanitizeFilename(title.replace(/;/g, ""));
+    list.push(`PDFs/${clean}.pdf`, `PDFs/${noSemi}.pdf`, `PDFs/${title}.pdf`);
+    if (subtopicObj.overview_file) {
+      const base = subtopicObj.overview_file.split("/").pop().replace(/\.txt$/i, "");
+      list.push(`PDFs/${base}.pdf`);
+    }
+    return [...new Set(list)];
+  }
+
+  function getCasePdfCandidates(caseObj) {
+    const list = [];
+    if (caseObj.pdf_file) list.push(caseObj.pdf_file);
+    const clean = sanitizeFilename(caseObj.title);
+    list.push(`PDFs/${clean}.pdf`);
+    if (caseObj.file) {
+      list.push(caseObj.file.replace(/\.txt$/i, ".pdf"));
+    }
+    list.push(`Digests/${clean}.pdf`);
+    return [...new Set(list)];
+  }
+
   async function loadOverview(subtopicObj) {
     currentSubtopic = subtopicObj;
     const titleEl = document.getElementById("overviewTitle");
     const container = document.getElementById("overviewContainer");
     const title = subtopicObj.subtopic_title || "Topic Overview";
-    const clean = sanitizeFilename(title);
 
     document.querySelectorAll(".subtopic-title").forEach(el => {
       el.classList.toggle("active", el.dataset.subId === subtopicObj.subtopic_id);
@@ -458,13 +497,19 @@
 
     if (pdfMode) {
       titleEl.textContent = `PDF: ${title}`;
-      const pdfPath = subtopicObj.pdf_file || `PDFs/${clean}.pdf`;
-      container.innerHTML = `<iframe class="pdf-viewer" src="${encodeURI(pdfPath)}"></iframe>`;
+      container.innerHTML = `<p class="empty-state">Checking <code>PDFs/</code>...</p>`;
+      const candidates = getOverviewPdfCandidates(subtopicObj);
+      const found = await findFirstExistingUrl(candidates);
+      if (found) {
+        container.innerHTML = `<iframe class="pdf-viewer" src="${found.url}"></iframe>`;
+      } else {
+        container.innerHTML = `<p class="empty-state">No overview PDF found in <code>PDFs/</code>. Checked:<br>${candidates.map(p => `<code>${p}</code>`).join("<br>")}</p>`;
+      }
       return;
     }
 
     titleEl.textContent = `Overview: ${title}`;
-    const targetPath = subtopicObj.overview_file || `Overviews/${clean}.txt`;
+    const targetPath = subtopicObj.overview_file || `Overviews/${sanitizeFilename(title)}.txt`;
     container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
     const text = await fetchText(targetPath);
 
@@ -480,30 +525,40 @@
     const titleEl = document.getElementById("digestTitle");
     const container = document.getElementById("digestContainer");
     const clean = sanitizeFilename(caseObj.title);
-    const targetPath = caseObj.file || `digests/${clean}.txt`;
+    const targetPath = caseObj.file || `Digests/${clean}.txt`;
 
-    titleEl.textContent = caseObj.title;
+    titleEl.textContent = casePdfMode ? `PDF: ${caseObj.title}` : caseObj.title;
     updateReadButton();
 
     document.querySelectorAll(".case-item").forEach(el => {
       el.classList.toggle("active", el.dataset.id === caseObj.id);
     });
 
-    container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
-    const text = await fetchText(targetPath);
-
-    let html = text
-      ? `<div id="digestText" style="font-style:normal;">${highlightArticles(text)}</div>`
-      : `<p class="empty-state">No digest file found at <code>${targetPath}</code>.</p>`;
-
     const noteVal = state.notes[caseObj.id] || "";
-    html += `
+    const noteHtml = `
       <div class="note-panel" id="notePanel" style="display:none;">
         <strong>📌 Case Notes — ${caseObj.title}</strong>
         <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${noteVal}</textarea>
       </div>
     `;
-    container.innerHTML = html;
+
+    if (casePdfMode) {
+      container.innerHTML = `<p class="empty-state">Checking <code>PDFs/</code>...</p>`;
+      const candidates = getCasePdfCandidates(caseObj);
+      const found = await findFirstExistingUrl(candidates);
+      if (found) {
+        container.innerHTML = `<iframe class="pdf-viewer" src="${found.url}"></iframe>${noteHtml}`;
+      } else {
+        container.innerHTML = `<p class="empty-state">No case PDF found in <code>PDFs/</code>. Checked:<br>${candidates.map(p => `<code>${p}</code>`).join("<br>")}</p>${noteHtml}`;
+      }
+    } else {
+      container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
+      const text = await fetchText(targetPath);
+      const contentHtml = text
+        ? `<div id="digestText" style="font-style:normal;">${highlightArticles(text)}</div>`
+        : `<p class="empty-state">No digest file found at <code>${targetPath}</code>.</p>`;
+      container.innerHTML = contentHtml + noteHtml;
+    }
 
     const textarea = document.getElementById("noteTextarea");
     if (textarea) {
@@ -624,6 +679,7 @@
             id: c.id || `${subId}_${cIdx}`,
             title: c.title,
             file: c.file,
+            pdf_file: c.pdf_file,
             subtopicObj: { ...sub, subtopic_id: subId }
           };
           allCases.push(caseObj);
@@ -674,6 +730,12 @@
     pdfMode = !pdfMode;
     e.target.classList.toggle("active", pdfMode);
     if (currentSubtopic) loadOverview(currentSubtopic);
+  };
+
+  document.getElementById("casePdfToggleBtn").onclick = (e) => {
+    casePdfMode = !casePdfMode;
+    e.target.classList.toggle("active", casePdfMode);
+    if (currentCase) loadCaseDigest(currentCase);
   };
 
   document.getElementById("fontUpBtn").onclick = () => {
