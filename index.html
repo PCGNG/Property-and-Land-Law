@@ -145,13 +145,27 @@
       flex: 1;
       line-height: 1.65;
       font-style: normal;
+      font-size: 0.95rem;
+      color: var(--text-main);
     }
 
-    .pane-middle .pane-body,
+    .pane-middle .pane-body {
+      text-align: justify;
+      font-size: 0.95rem;
+      font-style: normal;
+      color: var(--text-main);
+    }
+
     .pane-right .pane-body {
       text-align: justify;
       font-size: calc(0.95rem * var(--font-scale));
       font-style: normal;
+    }
+
+    .topic-divider {
+      border: 0;
+      border-top: 2px solid var(--border);
+      margin: 14px 0;
     }
 
     .search-box {
@@ -424,14 +438,51 @@
       .trim();
   }
 
-  function highlightArticles(text) {
+  function highlightArticles(text, options = {}) {
+    const { onlyAtParagraphStart = false, splitDashTopics = false } = options;
     const escaped = text
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
-    return escaped
-      .replace(/\b((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/gi, '<span class="article-highlight">$1</span>')
-      .replace(/\n/g, "<br>");
+
+    const lines = escaped.split(/\r?\n/);
+    const out = [];
+    let paragraphStart = true;
+
+    for (const rawLine of lines) {
+      const trimmed = rawLine.trim();
+      if (splitDashTopics && /^(?:-{3,}|—{3,})$/.test(trimmed)) {
+        out.push('<hr class="topic-divider" />');
+        paragraphStart = true;
+        continue;
+      }
+
+      if (trimmed === "") {
+        out.push("<br>");
+        paragraphStart = true;
+        continue;
+      }
+
+      let formattedLine = rawLine;
+      if (onlyAtParagraphStart) {
+        if (paragraphStart) {
+          formattedLine = formattedLine.replace(
+            /^(\s*)((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/i,
+            '$1<span class="article-highlight">$2</span>'
+          );
+        }
+      } else {
+        formattedLine = formattedLine.replace(
+          /\b((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/gi,
+          '<span class="article-highlight">$1</span>'
+        );
+      }
+
+      out.push(formattedLine);
+      paragraphStart = false;
+    }
+
+    return out.join("<br>").replace(/<\/hr><br>/g, "</hr>").replace(/<br><hr/g, "<hr");
   }
 
   function updateProgress() {
@@ -540,7 +591,7 @@
     const text = await fetchText(targetPath);
 
     if (text) {
-      container.innerHTML = `<div style="font-style:normal;">${highlightArticles(text)}</div>`;
+      container.innerHTML = `<div style="font-style:normal;">${highlightArticles(text, { onlyAtParagraphStart: true, splitDashTopics: true })}</div>`;
     } else {
       container.innerHTML = `<p class="empty-state">No overview file found at <code>${targetPath}</code>.</p>`;
     }
@@ -581,7 +632,7 @@
       container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
       const text = await fetchText(targetPath);
       const contentHtml = text
-        ? `<div id="digestText" style="font-style:normal;">${highlightArticles(text)}</div>`
+        ? `<div id="digestText" style="font-style:normal;">${highlightArticles(text, { onlyAtParagraphStart: false, splitDashTopics: false })}</div>`
         : `<p class="empty-state">No digest file found at <code>${targetPath}</code>.</p>`;
       container.innerHTML = contentHtml + noteHtml;
     }
