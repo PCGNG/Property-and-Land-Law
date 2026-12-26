@@ -368,6 +368,9 @@
   <div class="pane pane-middle">
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
+      <div class="meta-bar">
+        <button id="openOverviewPdfTabBtn" title="Open overview PDF in a new tab">↗ Open in New Tab</button>
+      </div>
     </div>
     <div class="pane-body" id="overviewContainer">
       <p class="empty-state">Select a subtopic on the left to load its overview from <code>Overviews/</code> or PDF from <code>PDFs/</code>.</p>
@@ -379,6 +382,7 @@
       <span id="digestTitle">Case Digest</span>
       <div class="meta-bar">
         <button id="casePdfToggleBtn" title="Toggle PDF view for this case">📄 Case PDF</button>
+        <button id="openCasePdfTabBtn" title="Open case PDF in a new tab">↗ Open in New Tab</button>
         <button id="pinNoteBtn" title="Toggle Case Digest Note">📌 Note</button>
         <button id="markReadBtn" title="Mark case as read">Mark as Read</button>
         <button id="copyRatioBtn" title="Copy Ratio Decidendi">Copy Ratio</button>
@@ -483,6 +487,28 @@
     }
     list.push(`Digests/${clean}.pdf`);
     return [...new Set(list)];
+  }
+
+  async function openOverviewPdfInNewTab() {
+    if (!currentSubtopic) return;
+    const candidates = getOverviewPdfCandidates(currentSubtopic);
+    const found = await findFirstExistingUrl(candidates);
+    if (found) {
+      window.open(found.url, "_blank", "noopener");
+    } else {
+      alert(`Overview PDF not found in PDFs/.\nChecked:\n${candidates.join("\n")}`);
+    }
+  }
+
+  async function openCasePdfInNewTab() {
+    if (!currentCase) return;
+    const candidates = getCasePdfCandidates(currentCase);
+    const found = await findFirstExistingUrl(candidates);
+    if (found) {
+      window.open(found.url, "_blank", "noopener");
+    } else {
+      alert(`Case PDF not found in PDFs/.\nChecked:\n${candidates.join("\n")}`);
+    }
   }
 
   async function loadOverview(subtopicObj) {
@@ -732,11 +758,15 @@
     if (currentSubtopic) loadOverview(currentSubtopic);
   };
 
+  document.getElementById("openOverviewPdfTabBtn").onclick = openOverviewPdfInNewTab;
+
   document.getElementById("casePdfToggleBtn").onclick = (e) => {
     casePdfMode = !casePdfMode;
     e.target.classList.toggle("active", casePdfMode);
     if (currentCase) loadCaseDigest(currentCase);
   };
+
+  document.getElementById("openCasePdfTabBtn").onclick = openCasePdfInNewTab;
 
   document.getElementById("fontUpBtn").onclick = () => {
     fontScale = Math.min(2.2, fontScale + 0.1);
