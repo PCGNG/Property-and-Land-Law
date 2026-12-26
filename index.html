@@ -26,6 +26,7 @@
     body {
       margin: 0;
       font-family: "Century Gothic", "Segoe UI", Arial, sans-serif;
+      font-style: normal;
       color: var(--text-main);
       background: var(--bg-left);
       height: 100vh;
@@ -50,6 +51,7 @@
       margin: 0;
       font-size: 1.2rem;
       letter-spacing: 0.4px;
+      font-style: normal;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -72,6 +74,7 @@
       border-radius: 5px;
       font-size: 0.85rem;
       font-family: inherit;
+      font-style: normal;
       transition: all 0.15s ease;
     }
 
@@ -129,6 +132,7 @@
       justify-content: space-between;
       gap: 6px;
       font-weight: bold;
+      font-style: normal;
       color: var(--primary);
       font-size: 0.92rem;
       flex-shrink: 0;
@@ -140,12 +144,14 @@
       overflow-y: auto;
       flex: 1;
       line-height: 1.65;
+      font-style: normal;
     }
 
     .pane-middle .pane-body,
     .pane-right .pane-body {
       text-align: justify;
       font-size: calc(0.95rem * var(--font-scale));
+      font-style: normal;
     }
 
     .search-box {
@@ -155,6 +161,7 @@
       border-radius: 5px;
       margin-bottom: 10px;
       font-family: inherit;
+      font-style: normal;
       background: #ffffff;
     }
 
@@ -171,6 +178,7 @@
       color: #ffffff;
       padding: 8px 10px;
       font-weight: bold;
+      font-style: normal;
       font-size: 0.86rem;
       cursor: pointer;
       display: flex;
@@ -191,6 +199,7 @@
       background: #f4f8fc;
       font-size: 0.84rem;
       font-weight: 600;
+      font-style: normal;
       color: #2b4c70;
       cursor: pointer;
       display: flex;
@@ -217,6 +226,7 @@
       margin: 2px 0;
       border-radius: 4px;
       font-size: 0.82rem;
+      font-style: normal;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -247,6 +257,7 @@
       background: transparent;
       padding: 2px;
       font-size: 0.9rem;
+      font-style: normal;
       cursor: pointer;
       color: #9aa5b1;
     }
@@ -261,6 +272,7 @@
     .article-highlight {
       background: var(--highlight-bg);
       font-weight: bold;
+      font-style: normal;
       padding: 0 3px;
       border-radius: 3px;
       color: #1a4b84;
@@ -273,6 +285,7 @@
       border-radius: 6px;
       padding: 10px;
       text-align: left;
+      font-style: normal;
     }
 
     .note-panel textarea {
@@ -283,6 +296,7 @@
       border-radius: 4px;
       padding: 8px;
       font-family: inherit;
+      font-style: normal;
       font-size: 0.9rem;
       background: #fffdf0;
       resize: vertical;
@@ -297,7 +311,7 @@
 
     .empty-state {
       color: var(--text-muted);
-      font-style: italic;
+      font-style: normal;
       font-size: 0.95rem;
       text-align: left;
     }
@@ -311,6 +325,7 @@
 
     .progress-pill {
       font-size: 0.8rem;
+      font-style: normal;
       background: rgba(255, 255, 255, 0.2);
       padding: 3px 8px;
       border-radius: 12px;
@@ -342,7 +357,7 @@
   <div class="pane pane-left">
     <div class="pane-header">
       <span>Syllabus</span>
-      <span style="font-size:0.75rem;color:#5c6f82;">Property-and-Land-Law</span>
+      <span style="font-size:0.75rem;color:#5c6f82;font-style:normal;">Property-and-Land-Law</span>
     </div>
     <div class="pane-body">
       <input type="text" id="searchInput" class="search-box" placeholder="Search topic or case..." />
@@ -454,7 +469,7 @@
     const text = await fetchText(targetPath);
 
     if (text) {
-      container.innerHTML = `<div>${highlightArticles(text)}</div>`;
+      container.innerHTML = `<div style="font-style:normal;">${highlightArticles(text)}</div>`;
     } else {
       container.innerHTML = `<p class="empty-state">No overview file found at <code>${targetPath}</code>.</p>`;
     }
@@ -478,7 +493,7 @@
     const text = await fetchText(targetPath);
 
     let html = text
-      ? `<div id="digestText">${highlightArticles(text)}</div>`
+      ? `<div id="digestText" style="font-style:normal;">${highlightArticles(text)}</div>`
       : `<p class="empty-state">No digest file found at <code>${targetPath}</code>.</p>`;
 
     const noteVal = state.notes[caseObj.id] || "";
@@ -519,6 +534,7 @@
     const span = document.createElement("span");
     span.textContent = caseObj.title;
     span.style.flex = "1";
+    span.style.fontStyle = "normal";
     span.onclick = () => {
       loadOverview(subtopicObj);
       loadCaseDigest(caseObj);
