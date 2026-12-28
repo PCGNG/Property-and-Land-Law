@@ -1,0 +1,47 @@
+### Facts
+Davao Saw Mill operated a sawmill on land belonging to another, on which it erected a building housing its machinery, some mounted on cement foundations. The lease provided that improvements and buildings would pass to the landowner when the lease ended or the land was abandoned, but that machineries and accessories were excluded.
+
+Davao Light obtained a judgment against Davao Saw Mill, and the sheriff levied on and sold the machinery as personal property. Davao Saw Mill, which had on several occasions mortgaged the machinery as chattels, claims that it is real property.
+
+### Issue
+Is machinery mounted on cement foundations by a lessee on leased land movable or personal property?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> [I]t must again be pointed out that the appellant should have registered its protest before or at the time of the sale of this property. It must further be pointed out that while not conclusive, the characterization of the property as chattels by the appellant is indicative of intention and impresses upon the property the character determined by the parties.
+
+> It is machinery which is involved; moreover, machinery not intended by the owner of any building or land for use in connection therewith, but intended by a lessee for use in a building erected on the land by the latter to be returned to the lessee on the expiration or abandonment of the lease.
+
+Citing *Valdes v. Central Altagracia*, on a similar Puerto Rican case:
+
+> [I]t was held that machinery which is movable in its nature only becomes immobilized when placed in a plant by the owner of the property or plant, but not when so placed by a tenant, a usufructuary, or any person having only a temporary right, unless such person acted as the agent of the owner.
+
+### Legal Basis
+- **Civil Code of 1889, Art. 334(1) and (5):** real property includes constructions adhering to the soil, and machinery intended by the owner of the building or land for an industry carried on there
+- **Jurisprudence:** *Standard Oil Co. of New York v. Jaramillo*, 44 Phil. 630, and *Valdes v. Central Altagracia*, 225 U.S. 58
+
+### Ratio Decidendi
+> [M]achinery which is movable in its nature only becomes immobilized when placed in a plant by the owner of the property or plant, but not when so placed by a tenant, a usufructuary, or any person having only a temporary right, unless such person acted as the agent of the owner.
+
+### Fallo
+> Finding no reversible error in the record, the judgment appealed from will be affirmed, the costs of this instance to be paid by the appellant.
+
+### Review Notes: Movable or Personal Property
+These are study notes, not the Court's words.
+
+**1. Why did the machinery remain movable?** A lessee installed it, not the owner of the land, and the lease reserved it to the lessee.
+
+**2. Do cement foundations make it immovable?** No. Attachment did not control over who installed it and for how long.
+
+**3. What is the exception?** A temporary holder who installs machinery as the owner's agent can immobilize it. In *Valdes*, the lease required the tenant to install machinery that would become the owner's without compensation.
+
+**4. Did the chattel mortgages settle the question?** They were not conclusive, but they showed an intention to treat the machinery as personal property. The failure to protest the sale also weighed against Davao Saw Mill.
+
+**5. What is the present provision?** Art. 415(5) of the Civil Code.
+
+**6. How does it compare with *Berkenkotter*?** In *Berkenkotter*, the owner of the sugar central installed the machinery, so it became immovable. Here, a lessee installed it, so it stayed movable.
+
+**7. Which later case applied it?** *Burgos v. Chief of Staff* relied on *Davao Saw Mill* for bolted printing machines.
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/scdecisions/jurisprudence1935/aug1935/gr_l-40411_1935.php). I corrected obvious typos in the quoted text.*
