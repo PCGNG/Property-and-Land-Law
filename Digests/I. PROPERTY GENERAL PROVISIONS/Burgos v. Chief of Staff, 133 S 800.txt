@@ -1,0 +1,47 @@
+### Facts
+Under two search warrants, military authorities searched the offices of the newspapers "Metropolitan Mail" and "We Forum" and seized printing machines, equipment, vehicles, documents and other articles. Burgos Jr., publisher-editor of "We Forum," and his co-parties contend that real properties were seized, the machines being bolted to the ground. They did not claim to own the land or building where the machines stood.
+
+### Issue
+Is machinery bolted to the ground, but not placed by the owner of the land or building, movable or personal property that may be seized under a search warrant?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> Neither is there merit in petitioners' assertion that real properties were seized under the disputed warrants. Under Article 415[5] of the Civil Code of the Philippines, "machinery, receptables, instruments or implements intended by the owner of the tenement for an industry or works which may be carried on in a building or on a piece of land and which tend directly to meet the needs of the said industry or works" are considered immovable property.
+
+> In *Davao Sawmill Co. v. Castillo* where this legal provision was invoked, this Court ruled that machinery which is movable by nature becomes immobilized when placed by the owner of the tenement, property or plant, but not so when placed by a tenant, usufructuary, or any other person having only a temporary right, unless such person acted as the agent of the owner.
+
+> In the case at bar, petitioners do not claim to be the owners of the land and/or building on which the machineries were placed. This being the case, the machineries in question, while in fact bolted to the ground remain movable property susceptible to seizure under a search warrant.
+
+### Legal Basis
+- **Civil Code, Art. 415(5):** immobilization of machinery
+- **Rules of Court, Rule 126, Sec. 2:** personal property that may be seized under a search warrant
+- **Jurisprudence:** *Davao Sawmill Co. v. Castillo*, 61 Phil. 709
+
+### Ratio Decidendi
+> [M]achinery which is movable by nature becomes immobilized when placed by the owner of the tenement, property or plant, but not so when placed by a tenant, usufructuary, or any other person having only a temporary right, unless such person acted as the agent of the owner.
+
+### Fallo
+> IN VIEW OF THE FOREGOING, Search Warrants Nos. 20-82[a] and 20-82[b] issued by respondent judge on December 7, 1982 are hereby declared null and void and are accordingly set aside. The prayer for a writ of mandatory injunction for the return of the seized articles is hereby granted and all articles seized thereunder are hereby ordered released to petitioners. No costs.
+>
+> SO ORDERED.
+
+**Note:** The warrants were voided for lack of probable cause and for being general warrants, not because the machines were immovable. The SC also stressed that the closure of the newspapers amounted to prior restraint.
+
+### Review Notes: Movable or Personal Property
+These are study notes, not the Court's words.
+
+**1. Does bolting a machine to the ground make it immovable?** Not by itself. Under this ruling, who placed it matters.
+
+**2. When does machinery become immovable?**
+- It is placed by the owner of the tenement, or by someone acting as the owner's agent.
+- It is intended for an industry or works carried on there.
+- It tends directly to meet the needs of that industry or works.
+
+**3. What if a tenant or usufructuary installed it?** It remains movable, unless that person acted as the owner's agent.
+
+**4. Bar exam caution on taxation:** As noted in *Capitol Wireless*, the owner-of-the-tenement requirement does not apply to classifying machinery for real property tax under the Local Government Code.
+
+**5. How does it differ from *Makati Leasing* and *Serg's*?** In *Burgos*, the machines stayed movable because of **who placed them**. In *Makati Leasing* and *Serg's*, they were treated as movable because of **the parties' agreement**.
+
+*Source: [Lawphil](https://www.lawphil.net/judjuris/juri1984/dec1984/gr_l-64261_1984.html).*
