@@ -1,0 +1,57 @@
+**Scope note:** *Chiang v. PLDT* does not rule on immovable property. It applies the classification of telephone services and business as **personal property**.
+
+## Chiang v. PLDT
+G.R. No. 196679, 13 December 2017 (First Division, Jardeleza, J.)
+
+### Facts
+Chiang and others were the corporate owners of Planet Internet. PLDT's test calls showed that international calls made through Planet Internet bypassed PLDT's gateway and appeared as local calls, depriving PLDT of charges. A search of Planet Internet's office yielded various equipment.
+
+PLDT charged them with theft and violation of P.D. No. 401. Chiang countered that Planet Internet was an authorized reseller of other carriers' services, that its PLDT lines were validly installed and paid for, and that PLDT's lost business revenues were not personal property. The city prosecutor and the DOJ found no probable cause.
+
+### Issue
+Are PLDT's telephone services and business personal property that may be the subject of theft, such that there is probable cause to charge Chiang and the others?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> However, Planet Internet and petitioners take issue with categorizing the earnings and business as personal properties of PLDT. In *Laurel v. Abrogar*, we have already held that the use of PLDT's communications facilities without its consent constitutes the crime of theft of its telephone services and business.
+
+The SC then quoted its ruling in *Worldwide Web Corp. v. People*:
+
+> In *Laurel*, we reviewed the existing laws and jurisprudence on the generally accepted concept of personal property in civil law as "anything susceptible of appropriation." It includes ownership of telephone services, which are protected by the penal provisions on theft.
+
+> We then concluded that the business of providing telecommunications and telephone services is personal property under Article 308 of the Revised Penal Code, and that the act of engaging in ISR is an act of "subtraction" penalized under said article.
+
+### Legal Basis
+- **Revised Penal Code, Art. 308, in relation to Art. 309:** theft. Its elements here are a taking, of PLDT's personal property, with intent to gain, without PLDT's consent, and without violence, intimidation or force upon things.
+- **P.D. No. 401:** unauthorized installation of telephone connections
+- **Jurisprudence:** *Laurel v. Abrogar* (En Banc, 2009) and *Worldwide Web Corp. v. People*, G.R. No. 161106
+
+### Ratio Decidendi
+> In *Laurel v. Abrogar*, we have already held that the use of PLDT's communications facilities without its consent constitutes the crime of theft of its telephone services and business.
+
+### Fallo
+> WHEREFORE, the petition is DENIED. The assailed Decision and Resolution of the Court of Appeals in CA-G.R. SP No. 115394 dated January 31, 2011 and April 19, 2011 are AFFIRMED.
+>
+> SO ORDERED.
+
+**Effect:** The CA's finding of probable cause stood, including for P.D. No. 401. Chiang's defenses, such as being an authorized reseller, are matters of evidence for trial. This was not a conviction.
+
+### Review Notes: Immovable or Real Property
+These are study notes, not the Court's words.
+
+**1. What is the takeaway for your topic?** Property need not be tangible to be personal property. The test applied is whether it is susceptible of appropriation, and telephone services and business qualify.
+
+**2. How do you tell if something is immovable instead?** Check whether it falls under Art. 415 of the Civil Code. *Chiang* itself does not discuss that article.
+
+**3. Are the telephone lines and equipment immovable?** The decision does not say. Do not cite *Chiang* for that point.
+
+**4. How does it fit with your other cases?**
+
+| Case | Subject | Treatment |
+|---|---|---|
+| *Capitol Wireless* | Submarine cables | Real property |
+| *FELS Energy* | Moored power barges | Real property |
+| *Laurel* (2009), *PLDT v. Alvarez*, *Chiang* | Telephone services and business | Personal property |
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/63665).*
