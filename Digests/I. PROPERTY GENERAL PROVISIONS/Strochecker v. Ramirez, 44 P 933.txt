@@ -1,0 +1,50 @@
+### Facts
+Strochecker mortgaged to Fidelity & Surety Co. his half interest in the drug business Antigua Botica Ramirez in Intramuros, which he co-owned with Del Rosario. The mortgage was executed and registered first, on 10 March 1919. He later executed in favor of Ramirez a registered mortgage dated 22 September 1919, which described itself as a second mortgage.
+
+Ramirez claims preference, arguing that the first mortgage is void because a half interest in a business cannot be mortgaged and was not sufficiently described.
+
+### Issue
+Is a half interest in a drug business movable or personal property that may be the subject of a chattel mortgage?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> With regard to the nature of the property thus mortgaged, which is one-half interest in the business above described, such interest is a personal property capable of appropriation and not included in the enumeration of real properties in article 335 of the Civil Code, and may be the subject of mortgage. All personal property may be mortgaged. (Sec. 2, Act No. 1508.)
+
+On the description of the property:
+
+> The description contained in the document is sufficient.
+
+### Legal Basis
+- **Civil Code of 1889, Art. 335:** personal property is what can be appropriated and is not listed as real property
+- **Act No. 1508 (Chattel Mortgage Law), Sec. 2:** "All personal property may be mortgaged."
+- **Act No. 1508, Sec. 7:** "The description of the mortgaged property shall be such as to enable the parties to the mortgage, or any other person, after reasonable inquiry and investigation, to identify the same."
+
+### Ratio Decidendi
+> [S]uch interest is a personal property capable of appropriation and not included in the enumeration of real properties in article 335 of the Civil Code, and may be the subject of mortgage.
+
+### Fallo
+> The judgment appealed from is affirmed with costs against the appellant. So ordered.
+
+**Effect:** The mortgage in favor of Fidelity & Surety Co. kept its preference.
+
+### Review Notes: Movable or Personal Property
+These are study notes, not the Court's words.
+
+**1. What is the two-part test from the case?** The property must be capable of appropriation and must not be among the real properties listed by law.
+
+**2. Must movable property be tangible?** No. An interest in a business has no physical form, yet it is personal property.
+
+**3. What governs today?** Art. 335 of the old Civil Code has been replaced. Under the present Civil Code, check these:
+- **Art. 414:** property capable of appropriation is either immovable or movable.
+- **Art. 415:** lists immovable property.
+- **Art. 416:** movables include appropriable things not in Art. 415, real property treated as personal by special law, forces of nature brought under control by science, and, in general, things that can be moved without impairing the real property to which they are fixed.
+- **Art. 417:** also treats as personal property obligations and actions over movables or demandable sums, and shares of stock, even if the company owns real estate.
+
+**4. Why does the classification matter here?** It determined whether the interest could be covered by a chattel mortgage.
+
+**5. How does it link to your other cases?** The 2009 En Banc ruling in *Laurel* relied on *Strochecker* to hold that business, like an interest in business, is personal property.
+
+**6. Bar exam approach:** Say that the interest is appropriable and is not listed as immovable, so it is movable and may be the subject of a chattel mortgage.
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/scdecisions/jurisprudence1922/sep1922/gr_18700_1922.php).*
