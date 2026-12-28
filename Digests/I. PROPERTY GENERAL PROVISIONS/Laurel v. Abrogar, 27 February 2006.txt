@@ -1,0 +1,70 @@
+I'll check the 2006 decision and whether it was later reconsidered, since that affects what you can safely rely on.
+
+**Warning before you study this:** the 27 February 2006 decision you asked for is no longer good law. The SC En Banc reconsidered and set it aside on 13 January 2009. Also, *Laurel* turns on **personal** property, so it helps with immovable property mainly by contrast.
+
+## Laurel v. Abrogar
+G.R. No. 155076, 27 February 2006 (First Division, Callejo, Sr., J.)
+
+### Facts
+PLDT holds a franchise to provide local and international telecommunication services. Baynet, which had no authority to provide such services, sold phone cards for calls to the Philippines. It routed the calls through a private leased line connected to PLDT telephone lines, bypassing PLDT's international gateway and evading the corresponding charges.
+
+Laurel, a Baynet director and corporate secretary, was among those charged with theft for taking international long distance calls belonging to PLDT and "stealing this business." He moved to quash the charge, arguing that no personal property had been taken.
+
+### Issue
+Are international telephone calls, telecommunication services, and the business of providing them personal property that may be the subject of theft?
+
+### Ruling (2006)
+**No.** In the SC's words:
+
+> [W]e find and so hold that the international telephone calls placed by Bay Super Orient Card holders, the telecommunication services provided by PLDT and its business of providing said services are not personal properties under Article 308 of the Revised Penal Code.
+
+> The general rule is that, only movable properties which have physical or material existence and susceptible of occupation by another are proper objects of theft.
+
+> We agree with the contention of the respondents that intangible properties such as electrical energy and gas are proper subjects of theft.
+
+> Business, like services in business, although are properties, are not proper subjects of theft under the Revised Penal Code because the same cannot be "taken" or "occupied."
+
+> The human voice and the electronic voice signals or current caused thereby are intangible and not susceptible of possession, occupation or appropriation by the respondent PLDT or even the petitioner, for that matter.
+
+### Legal Basis
+- **Revised Penal Code, Art. 308:** theft requires the taking of "personal property"
+- **Strict construction of penal laws:** "Penal statutes may not be enlarged by implication or intent beyond the fair meaning of the language used"
+- **Jurisprudence:** *U.S. v. Carlos* and *U.S. v. Tambunting*, on gas and electricity as subjects of theft
+
+### Ratio Decidendi (2006)
+> Thus, movable properties under Article 308 of the Revised Penal Code should be distinguished from the rights or interests to which they relate. A naked right existing merely in contemplation of law, although it may be very valuable to the person who is entitled to exercise it, is not the subject of theft or larceny.
+
+### Fallo (2006)
+> IN LIGHT OF ALL THE FOREGOING, the petition is GRANTED. The assailed Orders of the Regional Trial Court and the Decision of the Court of Appeals are REVERSED and SET ASIDE. The Regional Trial Court is directed to issue an order granting the motion of the petitioner to quash the Amended Information.
+>
+> SO ORDERED.
+
+## Controlling Ruling: En Banc, 13 January 2009
+(Ynares-Santiago, J.)
+
+> Consequently, any property which is not included in the enumeration of real properties under the Civil Code and capable of appropriation can be the subject of theft under the Revised Penal Code.
+
+> Therefore, the business of providing telecommunication and the telephone service are personal property under Article 308 of the Revised Penal Code, and the act of engaging in ISR is an act of "subtraction" penalized under said article.
+
+However, PLDT did not own the calls themselves. The SC affirmed the denial of the motion to quash and ordered the charge amended to state that what was taken were PLDT's services and business.
+
+## Review Notes: Immovable or Real Property
+These are study notes, not the Court's words.
+
+**1. How does *Laurel* help identify immovable property?** Under the 2009 ruling, start with Art. 415. If property capable of appropriation is not listed there, it is personal property. The Court applied this to business, citing Arts. 414 and 415, and noted that electricity is personal property under Art. 416(3).
+
+**2. Does being intangible or incapable of being carried away make something immovable?** No. Under the 2009 ruling, what matters for theft is that the property can be appropriated, not that it can be carried away.
+
+**3. How do your three cases fit together?**
+
+| Case | Property | Classification |
+|---|---|---|
+| *Capitol Wireless* | Submarine cables | Real property (Art. 415[5]; waters under 415[8] also discussed) |
+| *FELS Energy* | Moored power barges | Real property (Art. 415[9]) |
+| *Laurel* (2009) | Telephone service and business | Personal property |
+
+A useful contrast is that the physical cables may be immovable, while the telecommunication service and business are personal property.
+
+**4. Bar exam approach:** Answer using the 2009 ruling. Mention the 2006 ruling only to say that it was reversed.
+
+*Sources: SC E-Library, [2006 decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/40618) and [2009 En Banc ruling](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/48437).*
