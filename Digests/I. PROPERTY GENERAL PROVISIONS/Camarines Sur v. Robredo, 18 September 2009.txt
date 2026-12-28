@@ -1,0 +1,66 @@
+## Province of Camarines Sur v. CA and City of Naga (Robredo)
+G.R. No. 175064, 18 September 2009 (Third Division, Chico-Nazario, J.)
+
+### Facts
+Plaza Rizal is a parcel of land in front of the old capitol of Camarines Sur, at a time when Naga was a municipality and the provincial capital. R.A. No. 305 converted Naga into a city comprising the municipality's territory, and R.A. No. 1336 later moved the provincial capitol to Pili.
+
+Camarines Sur continued to control the plaza, relying mainly on a tax declaration in its name, and claims that it owns the plaza. Naga does not claim ownership. It contends that the plaza is property of the public domain within its territory, so its administration belongs to the city.
+
+### Issue
+May a province claim a public plaza as its patrimonial property and retain administrative control over it after the plaza has become part of the territory of a city?
+
+### Ruling
+**No.** The plaza is property for public use, and Naga has its administrative control. In the SC's words:
+
+> [P]roperty for public use can be used by everybody, even by strangers or aliens, in accordance with its nature; but nobody can exercise over it the rights of a private owner.
+
+> Unmistakable from the above description is that, at present, Plaza Rizal partakes of the nature of a public park or promenade. As such, Plaza Rizal is classified as a property for public use.
+
+Citing *Municipality of San Carlos v. Morfe*:
+
+> [T]he Court recognized that a public plaza is a public land belonging to, and, subject to the administration and control of, the Republic of the Philippines.
+
+On the transfer to Naga:
+
+> Said right of administration by Camarines Sur was governmental in nature, and its possession was on behalf of and in representation of the Republic of the Philippines, in the performance of its political functions.
+
+> Theretofore, the local government unit that is the proper agent of the Republic of the Philippines that should administer and possess Plaza Rizal is the City of Naga.
+
+On the province's claim of ownership:
+
+> Well-settled is the rule that a tax declaration is not conclusive evidence of ownership or of the right to possess land, when not supported by any other evidence.
+
+### Legal Basis
+- **Civil Code of 1889, Art. 344:** property for public use of provinces and towns, including squares and promenades
+- **Civil Code, Art. 424:** property for public use and patrimonial property of local government units
+- **R.A. No. 305, Art. I, Sec. 2:** territory of the City of Naga
+- **Jurisprudence:** *Municipality of San Carlos, Pangasinan v. Morfe*
+
+### Ratio Decidendi
+> Thus, being a property for public use within the territorial jurisdiction of the City of Naga, Plaza Rizal should be under the administrative control and supervision of the said city.
+
+### Fallo
+> WHEREFORE, premises considered, the Petition for Certiorari under Rule 65 of the Rules of Court is hereby DISMISSED. The administrative control and supervision of Plaza Rizal is hereby vested in the City of Naga. Costs against petitioner.
+>
+> SO ORDERED.
+
+### Review Notes: Public Domain
+These are study notes, not the Court's words.
+
+**1. What is property for public use?** It is open to everyone according to its nature, and no one may exercise private ownership over it. Plazas and promenades are examples.
+
+**2. Did Naga become the owner?** No. The decision gives it administration and control as agent of the Republic.
+
+**3. Why did the province's long possession and improvements not help?** Its administration was governmental, not proprietary. A tax declaration did not prove ownership.
+
+**4. What are the two kinds of local government property under Art. 424?**
+
+| Property for public use | Patrimonial property |
+|---|---|
+| Provincial roads, city and municipal streets, squares, fountains, public waters, promenades, public works for public service | All other property possessed by the local government unit |
+
+**5. How does it compare with *PNOC v. NGCP*?** Plaza Rizal remained property for public use. The PNOC industrial park was patrimonial because the law allowed its sale and commercial use.
+
+**6. Bar exam approach:** Classify the property first. If it is a public plaza, say that a local government cannot claim it as patrimonial without an express grant. Then determine which unit administers it, based on territorial jurisdiction.
+
+*Source: [Lawphil](https://lawphil.net/judjuris/juri2009/sep2009/gr_175064_2009.html).*
