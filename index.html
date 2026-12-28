@@ -19,6 +19,19 @@
       --read-text: #137333;
       --highlight-bg: #fff3cd;
       --font-scale: 1.5;
+
+      /* Digest Section Colors (Light Theme) */
+      --digest-bg: #f9fbfe;
+      --digest-border: #cbd8e6;
+      --digest-text: #1b2a41;
+      --digest-topic: #1a4b84;
+      --digest-title: #c96f93;
+      --sec-facts: #b45309;
+      --sec-issue: #c96f93;
+      --sec-ruling: #047857;
+      --sec-ratio: #1a4b84;
+      --sec-fallo: #6d28d9;
+      --sec-notes: #0f766e;
     }
 
     * { box-sizing: border-box; }
@@ -35,6 +48,7 @@
       overflow: hidden;
     }
 
+    /* Header */
     header {
       background: var(--primary);
       color: #ffffff;
@@ -49,7 +63,7 @@
 
     header h1 {
       margin: 0;
-      font-size: 1.2rem;
+      font-size: 1.25rem;
       letter-spacing: 0.4px;
       font-style: normal;
       white-space: nowrap;
@@ -103,6 +117,29 @@
       border-color: var(--accent);
     }
 
+    /* Open in New Tab link button */
+    .open-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--primary);
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      font-family: inherit;
+      font-style: normal;
+      transition: all 0.15s ease;
+    }
+
+    .open-tab-btn:hover {
+      background: #eef4fb;
+      border-color: var(--primary);
+    }
+
+    /* Main 3-pane layout */
     .workspace {
       display: grid;
       grid-template-columns: 30% 35% 35%;
@@ -121,7 +158,7 @@
     .pane:last-child { border-right: none; }
     .pane-left { background: var(--bg-left); }
     .pane-middle { background: var(--bg-middle); }
-    .pane-right { background: var(--bg-right); }
+    .pane-right { background: var(--bg-right); color: var(--text-main); }
 
     .pane-header {
       padding: 8px 12px;
@@ -145,8 +182,6 @@
       flex: 1;
       line-height: 1.65;
       font-style: normal;
-      font-size: 0.95rem;
-      color: var(--text-main);
       text-align: justify;
       text-justify: inter-word;
     }
@@ -156,13 +191,12 @@
       text-justify: inter-word;
       font-size: 0.95rem;
       font-style: normal;
-      color: var(--text-main);
     }
 
     .pane-right .pane-body {
       text-align: justify;
       text-justify: inter-word;
-      font-size: calc(0.95rem * var(--font-scale));
+      font-size: 0.84rem;
       font-style: normal;
     }
 
@@ -176,9 +210,9 @@
       border-bottom: 1px solid var(--border);
       padding-bottom: 4px;
     }
-    h2.doc-heading { font-size: 1.25rem; }
-    h3.doc-heading { font-size: 1.15rem; }
-    h4.doc-heading { font-size: 1.05rem; border-bottom: none; padding-bottom: 0; }
+    h2.doc-heading { font-size: 1.15rem; }
+    h3.doc-heading { font-size: 1.05rem; }
+    h4.doc-heading { font-size: 0.98rem; border-bottom: none; padding-bottom: 0; }
 
     .topic-divider {
       border: 0;
@@ -186,6 +220,16 @@
       margin: 14px 0;
     }
 
+    .article-highlight {
+      background: var(--highlight-bg);
+      font-weight: bold;
+      font-style: normal;
+      padding: 0 3px;
+      border-radius: 3px;
+      color: #1a4b84;
+    }
+
+    /* Syllabus Tree */
     .search-box {
       width: 100%;
       padding: 6px 10px;
@@ -194,11 +238,10 @@
       margin-bottom: 10px;
       font-family: inherit;
       font-style: normal;
-      background: #ffffff;
     }
 
     .topic-block {
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       border: 1px solid var(--border);
       border-radius: 6px;
       background: #ffffff;
@@ -210,13 +253,12 @@
       color: #ffffff;
       padding: 8px 10px;
       font-weight: bold;
-      font-style: normal;
-      font-size: 0.86rem;
+      font-size: 0.88rem;
       cursor: pointer;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 6px;
+      font-style: normal;
       text-align: left;
     }
 
@@ -231,13 +273,13 @@
       background: #f4f8fc;
       font-size: 0.84rem;
       font-weight: 600;
-      font-style: normal;
       color: #2b4c70;
       cursor: pointer;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 6px;
+      font-style: normal;
       text-align: left;
     }
 
@@ -250,7 +292,7 @@
     .case-list {
       list-style: none;
       margin: 0;
-      padding: 4px 6px 8px 18px;
+      padding: 4px 6px 6px 14px;
     }
 
     .case-item {
@@ -258,12 +300,12 @@
       margin: 2px 0;
       border-radius: 4px;
       font-size: 0.82rem;
-      font-style: normal;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 6px;
       cursor: pointer;
+      font-style: normal;
       text-align: justify;
       text-justify: inter-word;
     }
@@ -281,71 +323,216 @@
 
     .case-actions {
       display: flex;
-      gap: 4px;
+      gap: 3px;
       flex-shrink: 0;
+      align-items: center;
     }
 
     .icon-btn {
       border: none;
       background: transparent;
-      padding: 2px;
+      padding: 2px 3px;
+      border-radius: 4px;
       font-size: 0.9rem;
       font-style: normal;
       cursor: pointer;
       color: #9aa5b1;
+      transition: color 0.15s ease, background 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
-    .icon-btn.starred { color: #f59e0b; }
-    .icon-btn.bookmarked { color: #007bff; }
+    .icon-btn:hover {
+      background: rgba(26, 75, 132, 0.08);
+    }
+    .icon-btn.starred {
+      color: #4169e1;
+    }
+    .icon-btn.bm-btn svg,
+    .icon-btn.note-icon-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      display: block;
+    }
+    .icon-btn.bm-btn.bookmarked,
+    .icon-btn.note-icon-btn.has-note {
+      color: #4169e1;
+      background: transparent;
+    }
 
     .collapsed > .topic-content,
     .collapsed > .subtopic-content {
       display: none;
     }
 
-    .article-highlight {
-      background: var(--highlight-bg);
-      font-weight: bold;
+    /* Digest Card */
+    .digest-card {
+      text-align: left;
       font-style: normal;
-      padding: 0 3px;
-      border-radius: 3px;
-      color: #1a4b84;
     }
 
+    .digest-topic-label {
+      color: var(--digest-topic);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .digest-case-title {
+      color: var(--digest-title);
+      font-size: 1.15rem;
+      font-weight: bold;
+      line-height: 1.25;
+      margin: 0 0 6px 0;
+    }
+
+    .digest-citation {
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      margin-bottom: 12px;
+    }
+
+    .digest-section {
+      border-top: 1px solid var(--digest-border);
+      padding-top: 10px;
+      margin-top: 12px;
+    }
+
+    .digest-section-header {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sec-facts .digest-section-header { color: var(--sec-facts); }
+    .sec-issue .digest-section-header { color: var(--sec-issue); }
+    .sec-ruling .digest-section-header { color: var(--sec-ruling); }
+    .sec-ratio .digest-section-header { color: var(--sec-ratio); }
+    .sec-fallo .digest-section-header { color: var(--sec-fallo); }
+    .sec-notes .digest-section-header { color: var(--sec-notes); }
+
+    .digest-section-body {
+      color: var(--digest-text);
+      text-align: justify;
+      text-justify: inter-word;
+      line-height: 1.6;
+      font-style: normal;
+    }
+
+    .digest-section-body p {
+      margin: 0 0 10px 0;
+    }
+
+    /* Tables (Markdown, TSV, and Pasted Rich HTML) */
+    .md-table-wrap,
+    .rich-digest table {
+      overflow-x: auto;
+      margin: 10px 0;
+    }
+
+    table.md-table,
+    .rich-digest table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      text-align: left;
+      background: #ffffff;
+    }
+
+    table.md-table th,
+    table.md-table td,
+    .rich-digest th,
+    .rich-digest td {
+      border: 1px solid var(--border);
+      padding: 7px 9px;
+      vertical-align: top;
+      line-height: 1.45;
+    }
+
+    table.md-table th,
+    .rich-digest th {
+      background: #e3edf7;
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    /* Rich Paste Box */
+    .rich-paste-panel {
+      margin-bottom: 12px;
+      background: #eef4fb;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px;
+      text-align: left;
+      font-size: 0.84rem;
+      font-style: normal;
+    }
+
+    .rich-editor {
+      min-height: 120px;
+      max-height: 260px;
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 8px;
+      margin: 6px 0;
+      font-size: 0.84rem;
+      outline: none;
+    }
+
+    .rich-editor:empty:before {
+      content: attr(data-placeholder);
+      color: var(--text-muted);
+      font-style: normal;
+    }
+
+    /* Post-it Note Panel */
     .note-panel {
-      margin-top: 14px;
+      margin-bottom: 14px;
       background: #fff9db;
+      color: #1b2a41;
       border: 1px solid #f0d77b;
       border-radius: 6px;
       padding: 10px;
       text-align: left;
+      font-size: 0.84rem;
       font-style: normal;
     }
 
     .note-panel textarea {
       width: 100%;
-      min-height: 100px;
+      min-height: 90px;
       margin-top: 6px;
       border: 1px solid #e6cb66;
       border-radius: 4px;
       padding: 8px;
       font-family: inherit;
-      font-style: normal;
-      font-size: 0.9rem;
+      font-size: 0.84rem;
       background: #fffdf0;
       resize: vertical;
     }
 
     iframe.pdf-viewer {
       width: 100%;
-      height: 100%;
+      height: calc(100% - 8px);
       border: none;
       min-height: 450px;
+      background: #ffffff;
     }
 
     .empty-state {
       color: var(--text-muted);
       font-style: normal;
-      font-size: 0.95rem;
+      font-size: 0.84rem;
       text-align: left;
     }
 
@@ -380,17 +567,18 @@
     <span class="progress-pill" id="progressPill">0 / 0 Read</span>
     <button id="expandAllBtn" title="Expand All">Expand All</button>
     <button id="collapseAllBtn" title="Collapse All">Collapse All</button>
-    <button id="pdfToggleBtn" title="Toggle Overview PDFs view">PDFs</button>
+    <button id="pdfToggleBtn" title="Toggle Topic PDFs in middle pane">PDFs</button>
     <button id="fontDownBtn" title="Decrease font size">A-</button>
     <button id="fontUpBtn" title="Increase font size">A+</button>
   </div>
 </header>
 
 <div class="workspace">
+  <!-- LEFT PANE: SYLLABUS -->
   <div class="pane pane-left">
     <div class="pane-header">
       <span>Syllabus</span>
-      <span style="font-size:0.75rem;color:#5c6f82;font-style:normal;">Property-and-Land-Law</span>
+      <span id="repoLabel" style="font-size:0.75rem;color:#5c6f82;">Property-and-Land-Law</span>
     </div>
     <div class="pane-body">
       <input type="text" id="searchInput" class="search-box" placeholder="Search topic or case..." />
@@ -398,11 +586,12 @@
     </div>
   </div>
 
+  <!-- MIDDLE PANE: OVERVIEW / PDF -->
   <div class="pane pane-middle">
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
       <div class="meta-bar">
-        <button id="openOverviewPdfTabBtn" title="Open overview PDF in a new tab">↗ Open in New Tab</button>
+        <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic PDF in a new tab">↗ Open in New Tab</a>
       </div>
     </div>
     <div class="pane-body" id="overviewContainer">
@@ -410,12 +599,14 @@
     </div>
   </div>
 
+  <!-- RIGHT PANE: CASE DIGEST / CASE PDF -->
   <div class="pane pane-right">
     <div class="pane-header">
       <span id="digestTitle">Case Digest</span>
       <div class="meta-bar">
-        <button id="casePdfToggleBtn" title="Toggle PDF view for this case">📄 Case PDF</button>
-        <button id="openCasePdfTabBtn" title="Open case PDF in a new tab">↗ Open in New Tab</button>
+        <button id="pasteRichBtn" title="Paste formatted digest (keeps bold, italics & tables)">📋 Paste</button>
+        <button id="casePdfToggleBtn" title="Toggle PDF for this case">📄 PDF</button>
+        <a id="openCasePdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open case PDF in a new tab">↗ Open in New Tab</a>
         <button id="pinNoteBtn" title="Toggle Case Digest Note">📌 Note</button>
         <button id="markReadBtn" title="Mark case as read">Mark as Read</button>
         <button id="copyRatioBtn" title="Copy Ratio Decidendi">Copy Ratio</button>
@@ -423,7 +614,7 @@
       </div>
     </div>
     <div class="pane-body" id="digestContainer">
-      <p class="empty-state">Select a case from the syllabus to view its digest from <code>Digests/</code> or its PDF in <code>PDFs/</code>.</p>
+      <p class="empty-state">Select a case from the syllabus to view its digest from <code>Digests/</code> or PDF from <code>PDFs/</code>.</p>
     </div>
   </div>
 </div>
@@ -439,11 +630,12 @@
   let casePdfMode = false;
   let fontScale = 1.5;
 
-  const state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+  let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
   state.read = state.read || {};
   state.starred = state.starred || {};
   state.bookmarked = state.bookmarked || {};
   state.notes = state.notes || {};
+  state.richDigests = state.richDigests || {};
 
   function saveState() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -457,20 +649,57 @@
       .trim();
   }
 
-  function highlightArticles(text, options = {}) {
-    const { onlyAtParagraphStart = false, splitDashTopics = false } = options;
-    const escaped = text
+  function escapeHtml(text) {
+    return (text || "")
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
+  }
 
-    const lines = escaped.split(/\r?\n/);
+  function parseInlineMarkdown(text) {
+    return escapeHtml(text)
+      .replace(/\*\*\*(.+?)\*\*\*/g, "<strong><em>$1</em></strong>")
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/__(.+?)__/g, "<strong>$1</strong>")
+      .replace(/\*(.+?)\*/g, "<em>$1</em>")
+      .replace(/_(.+?)_/g, "<em>$1</em>");
+  }
+
+  function renderTableFromRows(rows) {
+    if (rows.length === 0) return "";
+    const [head, ...body] = rows;
+
+    let html = `<div class="md-table-wrap"><table class="md-table"><thead><tr>`;
+    head.forEach(cell => {
+      html += `<th>${parseInlineMarkdown(cell)}</th>`;
+    });
+    html += `</tr></thead><tbody>`;
+    body.forEach(row => {
+      html += `<tr>`;
+      head.forEach((_, idx) => {
+        html += `<td>${parseInlineMarkdown(row[idx] || "")}</td>`;
+      });
+      html += `</tr>`;
+    });
+    html += `</tbody></table></div>`;
+    return html;
+  }
+
+  function renderDelimitedTable(lines, delimiter) {
+    const rows = lines
+      .map(l => l.trim().replace(/^\|/, "").replace(/\|$/, "").split(delimiter).map(c => c.trim()))
+      .filter(r => r.length > 0 && !r.every(c => /^:?-{2,}:?$/.test(c)));
+    return renderTableFromRows(rows);
+  }
+
+  function formatOverviewText(text) {
+    const lines = text.replace(/\r\n/g, "\n").split("\n");
     const out = [];
     let paragraphStart = true;
 
     for (const rawLine of lines) {
       const trimmed = rawLine.trim();
-      if (splitDashTopics && /^(?:-{3,}|—{3,})$/.test(trimmed)) {
+      if (/^(?:-{3,}|—{3,})$/.test(trimmed)) {
         out.push('<hr class="topic-divider" />');
         paragraphStart = true;
         continue;
@@ -485,23 +714,16 @@
       const headingMatch = trimmed.match(/^(#{1,4})\s+(.+)$/);
       if (headingMatch) {
         const level = Math.min(4, Math.max(2, headingMatch[1].length + 1));
-        out.push(`<h${level} class="doc-heading">${headingMatch[2]}</h${level}>`);
+        out.push(`<h${level} class="doc-heading">${parseInlineMarkdown(headingMatch[2])}</h${level}>`);
         paragraphStart = true;
         continue;
       }
 
-      let formattedLine = rawLine;
-      if (onlyAtParagraphStart) {
-        if (paragraphStart) {
-          formattedLine = formattedLine.replace(
-            /^(\s*)((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/i,
-            '$1<span class="article-highlight">$2</span>'
-          );
-        }
-      } else {
+      let formattedLine = parseInlineMarkdown(rawLine);
+      if (paragraphStart) {
         formattedLine = formattedLine.replace(
-          /\b((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/gi,
-          '<span class="article-highlight">$1</span>'
+          /^(\s*)((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/i,
+          '$1<span class="article-highlight">$2</span>'
         );
       }
 
@@ -511,9 +733,85 @@
 
     return out
       .join("<br>")
-      .replace(/<\/h[2-4]><br>/g, (m) => m.replace("<br>", ""))
-      .replace(/<\/hr><br>/g, '<hr class="topic-divider" />')
-      .replace(/<br><hr/g, "<hr");
+      .replace(/<\/h[2-4]><br>/g, m => m.replace("<br>", ""))
+      .replace(/<br><hr/g, "<hr")
+      .replace(/<hr class="topic-divider" \/><br>/g, '<hr class="topic-divider" />');
+  }
+
+  function formatParagraphs(text) {
+    const blocks = text.trim().split(/\n\s*\n/);
+    return blocks
+      .map(block => {
+        const lines = block.trim().split("\n");
+        const isPipeTable = lines.length >= 2 && lines.every(l => l.trim().includes("|"));
+        if (isPipeTable) return renderDelimitedTable(lines, "|");
+
+        const isTabTable = lines.length >= 2 && lines.every(l => l.includes("\t"));
+        if (isTabTable) return renderDelimitedTable(lines, "\t");
+
+        return `<p>${parseInlineMarkdown(block.trim()).replace(/\n/g, "<br>")}</p>`;
+      })
+      .join("");
+  }
+
+  function getSectionMeta(rawHeading) {
+    const h = rawHeading.toLowerCase();
+    if (h.includes("fact")) return { cls: "sec-facts", icon: "■", label: "RELEVANT FACTS" };
+    if (h.includes("issue")) return { cls: "sec-issue", icon: "?", label: "ISSUE / ISSUES" };
+    if (h.includes("held") || h.includes("ruling") || h.includes("doctrine")) return { cls: "sec-ruling", icon: "✓", label: "HELD / RULING & DOCTRINE" };
+    if (h.includes("ratio")) return { cls: "sec-ratio", icon: "⚖", label: "RATIO DECIDENDI" };
+    if (h.includes("fallo") || h.includes("dispositive")) return { cls: "sec-fallo", icon: "§", label: "FALLO / DISPOSITIVE" };
+    if (h.includes("note") || h.includes("review") || h.includes("takeaway")) return { cls: "sec-notes", icon: "✎", label: "REVIEW NOTES" };
+    return { cls: "sec-facts", icon: "■", label: rawHeading.toUpperCase() };
+  }
+
+  function renderDigestHtml(rawText, caseObj) {
+    const lines = rawText.replace(/\r\n/g, "\n").split("\n");
+
+    const sectionRegex = /^(?:#+\s*)?(?:\*\*)?(?:relevant\s+facts|facts|issue(?:\s*\/\s*issues?)?|issues|held\s*\/?\s*ruling(?:\s*&\s*doctrine)?|ruling(?:\s*&\s*doctrine)?|held|doctrine|ratio(?:\s+decidendi)?|fallo(?:\s*\/?\s*dispositive)?|dispositive(?:\s+portion)?|review\s+notes?|notes?)(?:\*\*)?\s*[:\-]?\s*(.*)$/i;
+
+    const headerLines = [];
+    const sections = [];
+    let current = null;
+
+    for (const line of lines) {
+      const trimmed = line.trim();
+      const match = trimmed.match(sectionRegex);
+      if (match && trimmed.length < 70) {
+        if (current) sections.push(current);
+        const headingText = trimmed.replace(/[:\-]+$/, "").replace(/^[#*\s]+|[#*\s]+$/g, "");
+        current = { heading: headingText, body: match[1] ? [match[1]] : [] };
+      } else if (current) {
+        current.body.push(line);
+      } else if (trimmed) {
+        headerLines.push(trimmed);
+      }
+    }
+    if (current) sections.push(current);
+
+    let html = `<div class="digest-card" id="digestText">`;
+    html += `<div class="digest-topic-label">${escapeHtml(caseObj.topicTitle || "Property and Land Law")}</div>`;
+    html += `<h2 class="digest-case-title">${parseInlineMarkdown(headerLines[0] || caseObj.title)}</h2>`;
+    if (headerLines.length > 1) {
+      html += `<div class="digest-citation">${parseInlineMarkdown(headerLines.slice(1).join(" · "))}</div>`;
+    }
+
+    if (sections.length === 0) {
+      html += `<div class="digest-section sec-facts"><div class="digest-section-body">${formatParagraphs(rawText)}</div></div>`;
+    } else {
+      sections.forEach(sec => {
+        const meta = getSectionMeta(sec.heading);
+        html += `
+          <div class="digest-section ${meta.cls}">
+            <div class="digest-section-header"><span>${meta.icon}</span><span>${meta.label}</span></div>
+            <div class="digest-section-body">${formatParagraphs(sec.body.join("\n"))}</div>
+          </div>
+        `;
+      });
+    }
+
+    html += `</div>`;
+    return html;
   }
 
   function updateProgress() {
@@ -539,7 +837,7 @@
       const encoded = encodeURI(p);
       try {
         const res = await fetch(encoded, { method: "HEAD" });
-        if (res.ok) return { url: encoded, path: p };
+        if (res.ok) return encoded;
       } catch {}
     }
     return null;
@@ -550,8 +848,7 @@
     if (subtopicObj.pdf_file) list.push(subtopicObj.pdf_file);
     const title = subtopicObj.subtopic_title || "";
     const clean = sanitizeFilename(title);
-    const noSemi = sanitizeFilename(title.replace(/;/g, ""));
-    list.push(`PDFs/${clean}.pdf`, `PDFs/${noSemi}.pdf`, `PDFs/${title}.pdf`);
+    list.push(`PDFs/${clean}.pdf`, `PDFs/${title}.pdf`);
     if (subtopicObj.overview_file) {
       const base = subtopicObj.overview_file.split("/").pop().replace(/\.txt$/i, "");
       list.push(`PDFs/${base}.pdf`);
@@ -571,32 +868,11 @@
     return [...new Set(list)];
   }
 
-  async function openOverviewPdfInNewTab() {
-    if (!currentSubtopic) return;
-    const candidates = getOverviewPdfCandidates(currentSubtopic);
-    const found = await findFirstExistingUrl(candidates);
-    if (found) {
-      window.open(found.url, "_blank", "noopener");
-    } else {
-      alert(`Overview PDF not found in PDFs/.\nChecked:\n${candidates.join("\n")}`);
-    }
-  }
-
-  async function openCasePdfInNewTab() {
-    if (!currentCase) return;
-    const candidates = getCasePdfCandidates(currentCase);
-    const found = await findFirstExistingUrl(candidates);
-    if (found) {
-      window.open(found.url, "_blank", "noopener");
-    } else {
-      alert(`Case PDF not found in PDFs/.\nChecked:\n${candidates.join("\n")}`);
-    }
-  }
-
   async function loadOverview(subtopicObj) {
     currentSubtopic = subtopicObj;
     const titleEl = document.getElementById("overviewTitle");
     const container = document.getElementById("overviewContainer");
+    const openTabBtn = document.getElementById("openTopicPdfTabBtn");
     const title = subtopicObj.subtopic_title || "Topic Overview";
 
     document.querySelectorAll(".subtopic-title").forEach(el => {
@@ -605,33 +881,115 @@
 
     if (pdfMode) {
       titleEl.textContent = `PDF: ${title}`;
-      container.innerHTML = `<p class="empty-state">Checking <code>PDFs/</code>...</p>`;
       const candidates = getOverviewPdfCandidates(subtopicObj);
-      const found = await findFirstExistingUrl(candidates);
-      if (found) {
-        container.innerHTML = `<iframe class="pdf-viewer" src="${found.url}"></iframe>`;
+      const foundUrl = await findFirstExistingUrl(candidates);
+      if (foundUrl) {
+        openTabBtn.href = foundUrl;
+        openTabBtn.style.display = "inline-flex";
+        container.innerHTML = `<iframe class="pdf-viewer" src="${foundUrl}"></iframe>`;
       } else {
-        container.innerHTML = `<p class="empty-state">No overview PDF found in <code>PDFs/</code>. Checked:<br>${candidates.map(p => `<code>${p}</code>`).join("<br>")}</p>`;
+        openTabBtn.style.display = "none";
+        container.innerHTML = `<p class="empty-state">No overview PDF found in <code>PDFs/</code>.</p>`;
       }
       return;
     }
 
+    openTabBtn.style.display = "none";
     titleEl.textContent = `Overview: ${title}`;
     const targetPath = subtopicObj.overview_file || `Overviews/${sanitizeFilename(title)}.txt`;
     container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
     const text = await fetchText(targetPath);
 
     if (text) {
-      container.innerHTML = `<div style="font-style:normal;">${highlightArticles(text, { onlyAtParagraphStart: true, splitDashTopics: true })}</div>`;
+      container.innerHTML = `<div>${formatOverviewText(text)}</div>`;
     } else {
       container.innerHTML = `<p class="empty-state">No overview file found at <code>${targetPath}</code>.</p>`;
     }
   }
 
-  async function loadCaseDigest(caseObj) {
+  function appendRichPastePanel(container, caseObj) {
+    const panel = document.createElement("div");
+    panel.className = "rich-paste-panel";
+    panel.id = "richPastePanel";
+    panel.style.display = "none";
+    panel.innerHTML = `
+      <strong>Paste Formatted Digest (preserves bold, italics & tables)</strong>
+      <div id="richEditor" class="rich-editor" contenteditable="true" data-placeholder="Paste directly from Claude, Word, or Google Docs here..."></div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button id="saveRichBtn">Save Formatted Digest</button>
+        <button id="clearRichBtn">Revert to Digests/ .txt</button>
+      </div>
+    `;
+    container.prepend(panel);
+
+    document.getElementById("saveRichBtn").onclick = () => {
+      const htmlContent = document.getElementById("richEditor").innerHTML.trim();
+      if (!htmlContent) return;
+      state.richDigests[caseObj.id] = htmlContent;
+      saveState();
+      loadCaseDigest(caseObj);
+    };
+
+    document.getElementById("clearRichBtn").onclick = () => {
+      delete state.richDigests[caseObj.id];
+      saveState();
+      loadCaseDigest(caseObj);
+    };
+  }
+
+  function updateSyllabusNoteIcon(caseId) {
+    const hasNote = !!(state.notes[caseId] && state.notes[caseId].trim());
+    const btn = document.querySelector(`.case-item[data-id="${CSS.escape(caseId)}"] .note-icon-btn`);
+    if (btn) {
+      btn.classList.toggle("has-note", hasNote);
+      btn.title = hasNote ? "View/edit case note" : "Add case note";
+    }
+  }
+
+  function appendNotePanel(container, caseObj, openNotes = false) {
+    const noteVal = state.notes[caseObj.id] || "";
+    const panel = document.createElement("div");
+    panel.className = "note-panel";
+    panel.id = "notePanel";
+    panel.style.display = openNotes ? "block" : "none";
+    panel.innerHTML = `
+      <strong>📌 Case Notes — ${escapeHtml(caseObj.title)}</strong>
+      <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${escapeHtml(noteVal)}</textarea>
+    `;
+    container.prepend(panel);
+
+    const textarea = document.getElementById("noteTextarea");
+    if (textarea) {
+      textarea.addEventListener("input", () => {
+        state.notes[caseObj.id] = textarea.value;
+        saveState();
+        updateNoteButton();
+        updateSyllabusNoteIcon(caseObj.id);
+      });
+      if (openNotes) {
+        textarea.focus();
+      }
+    }
+    updateNoteButton();
+  }
+
+  function updateNoteButton() {
+    const btn = document.getElementById("pinNoteBtn");
+    const panel = document.getElementById("notePanel");
+    if (!currentCase) {
+      btn.classList.remove("active");
+      return;
+    }
+    const isOpen = panel && panel.style.display !== "none";
+    const hasNote = !!(state.notes[currentCase.id] && state.notes[currentCase.id].trim());
+    btn.classList.toggle("active", isOpen || hasNote);
+  }
+
+  async function loadCaseDigest(caseObj, openNotes = false) {
     currentCase = caseObj;
     const titleEl = document.getElementById("digestTitle");
     const container = document.getElementById("digestContainer");
+    const openCaseTabBtn = document.getElementById("openCasePdfTabBtn");
     const clean = sanitizeFilename(caseObj.title);
     const targetPath = caseObj.file || `Digests/${clean}.txt`;
 
@@ -642,39 +1000,49 @@
       el.classList.toggle("active", el.dataset.id === caseObj.id);
     });
 
-    const noteVal = state.notes[caseObj.id] || "";
-    const noteHtml = `
-      <div class="note-panel" id="notePanel" style="display:none;">
-        <strong>📌 Case Notes — ${caseObj.title}</strong>
-        <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${noteVal}</textarea>
-      </div>
-    `;
-
     if (casePdfMode) {
-      container.innerHTML = `<p class="empty-state">Checking <code>PDFs/</code>...</p>`;
       const candidates = getCasePdfCandidates(caseObj);
-      const found = await findFirstExistingUrl(candidates);
-      if (found) {
-        container.innerHTML = `<iframe class="pdf-viewer" src="${found.url}"></iframe>${noteHtml}`;
+      const foundUrl = await findFirstExistingUrl(candidates);
+      if (foundUrl) {
+        openCaseTabBtn.href = foundUrl;
+        openCaseTabBtn.style.display = "inline-flex";
+        container.innerHTML = `<iframe class="pdf-viewer" src="${foundUrl}"></iframe>`;
       } else {
-        container.innerHTML = `<p class="empty-state">No case PDF found in <code>PDFs/</code>. Checked:<br>${candidates.map(p => `<code>${p}</code>`).join("<br>")}</p>${noteHtml}`;
+        openCaseTabBtn.style.display = "none";
+        container.innerHTML = `<p class="empty-state">No case PDF found in <code>PDFs/</code>.</p>`;
       }
-    } else {
-      container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
-      const text = await fetchText(targetPath);
-      const contentHtml = text
-        ? `<div id="digestText" style="font-style:normal;">${highlightArticles(text, { onlyAtParagraphStart: false, splitDashTopics: false })}</div>`
-        : `<p class="empty-state">No digest file found at <code>${targetPath}</code>.</p>`;
-      container.innerHTML = contentHtml + noteHtml;
+      appendRichPastePanel(container, caseObj);
+      appendNotePanel(container, caseObj, openNotes);
+      return;
     }
 
-    const textarea = document.getElementById("noteTextarea");
-    if (textarea) {
-      textarea.addEventListener("input", () => {
-        state.notes[caseObj.id] = textarea.value;
-        saveState();
-      });
+    openCaseTabBtn.style.display = "none";
+
+    if (state.richDigests[caseObj.id]) {
+      container.innerHTML = `
+        <div class="digest-card rich-digest" id="digestText">
+          <div class="digest-topic-label">${escapeHtml(caseObj.topicTitle || "Property and Land Law")}</div>
+          <h2 class="digest-case-title">${escapeHtml(caseObj.title)}</h2>
+          <div class="digest-section sec-facts">
+            <div class="digest-section-body">${state.richDigests[caseObj.id]}</div>
+          </div>
+        </div>
+      `;
+      appendRichPastePanel(container, caseObj);
+      appendNotePanel(container, caseObj, openNotes);
+      return;
     }
+
+    container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
+    const text = await fetchText(targetPath);
+
+    if (text) {
+      container.innerHTML = renderDigestHtml(text, caseObj);
+    } else {
+      container.innerHTML = `<p class="empty-state">No digest file found at <code>${targetPath}</code>.</p>`;
+    }
+    appendRichPastePanel(container, caseObj);
+    appendNotePanel(container, caseObj, openNotes);
   }
 
   function updateReadButton() {
@@ -697,7 +1065,6 @@
     const span = document.createElement("span");
     span.textContent = caseObj.title;
     span.style.flex = "1";
-    span.style.fontStyle = "normal";
     span.onclick = () => {
       loadOverview(subtopicObj);
       loadCaseDigest(caseObj);
@@ -705,6 +1072,17 @@
 
     const actions = document.createElement("div");
     actions.className = "case-actions";
+
+    const hasNote = !!(state.notes[caseObj.id] && state.notes[caseObj.id].trim());
+    const noteBtn = document.createElement("button");
+    noteBtn.className = "icon-btn note-icon-btn" + (hasNote ? " has-note" : "");
+    noteBtn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9l7-7V5a2 2 0 0 0-2-2zm-5 15.5V14h4.5L14 18.5zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h5v2H7v-2z"/></svg>`;
+    noteBtn.title = hasNote ? "View/edit case note" : "Add case note";
+    noteBtn.onclick = (e) => {
+      e.stopPropagation();
+      loadOverview(subtopicObj);
+      loadCaseDigest(caseObj, true);
+    };
 
     const starBtn = document.createElement("button");
     starBtn.className = "icon-btn" + (state.starred[caseObj.id] ? " starred" : "");
@@ -718,16 +1096,18 @@
     };
 
     const bmBtn = document.createElement("button");
-    bmBtn.className = "icon-btn" + (state.bookmarked[caseObj.id] ? " bookmarked" : "");
-    bmBtn.textContent = "🔖";
-    bmBtn.title = "Bookmark case";
+    bmBtn.className = "icon-btn bm-btn" + (state.bookmarked[caseObj.id] ? " bookmarked" : "");
+    bmBtn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2a2 2 0 0 0-2 2v18l8-4 8 4V4a2 2 0 0 0-2-2H6z"/></svg>`;
+    bmBtn.title = state.bookmarked[caseObj.id] ? "Remove bookmark" : "Bookmark case";
     bmBtn.onclick = (e) => {
       e.stopPropagation();
       state.bookmarked[caseObj.id] = !state.bookmarked[caseObj.id];
       bmBtn.classList.toggle("bookmarked", state.bookmarked[caseObj.id]);
+      bmBtn.title = state.bookmarked[caseObj.id] ? "Remove bookmark" : "Bookmark case";
       saveState();
     };
 
+    actions.appendChild(noteBtn);
     actions.appendChild(starBtn);
     actions.appendChild(bmBtn);
     li.appendChild(span);
@@ -788,6 +1168,7 @@
             title: c.title,
             file: c.file,
             pdf_file: c.pdf_file,
+            topicTitle: sub.subtopic_title,
             subtopicObj: { ...sub, subtopic_id: subId }
           };
           allCases.push(caseObj);
@@ -822,6 +1203,7 @@
     updateProgress();
   }
 
+  // Event listeners
   document.getElementById("searchInput").addEventListener("input", (e) => {
     renderSyllabus(e.target.value);
   });
@@ -840,15 +1222,21 @@
     if (currentSubtopic) loadOverview(currentSubtopic);
   };
 
-  document.getElementById("openOverviewPdfTabBtn").onclick = openOverviewPdfInNewTab;
-
   document.getElementById("casePdfToggleBtn").onclick = (e) => {
     casePdfMode = !casePdfMode;
     e.target.classList.toggle("active", casePdfMode);
     if (currentCase) loadCaseDigest(currentCase);
   };
 
-  document.getElementById("openCasePdfTabBtn").onclick = openCasePdfInNewTab;
+  document.getElementById("pasteRichBtn").onclick = () => {
+    const panel = document.getElementById("richPastePanel");
+    if (!panel) return;
+    const isOpening = panel.style.display === "none";
+    panel.style.display = isOpening ? "block" : "none";
+    if (isOpening) {
+      document.getElementById("digestContainer").scrollTop = 0;
+    }
+  };
 
   document.getElementById("fontUpBtn").onclick = () => {
     fontScale = Math.min(2.2, fontScale + 0.1);
@@ -863,7 +1251,14 @@
   document.getElementById("pinNoteBtn").onclick = () => {
     const panel = document.getElementById("notePanel");
     if (!panel) return;
-    panel.style.display = panel.style.display === "none" ? "block" : "none";
+    const isOpening = panel.style.display === "none";
+    panel.style.display = isOpening ? "block" : "none";
+    if (isOpening) {
+      document.getElementById("digestContainer").scrollTop = 0;
+      const ta = document.getElementById("noteTextarea");
+      if (ta) ta.focus();
+    }
+    updateNoteButton();
   };
 
   document.getElementById("markReadBtn").onclick = () => {
@@ -884,11 +1279,10 @@
   };
 
   document.getElementById("copyRatioBtn").onclick = () => {
-    const digestEl = document.getElementById("digestText");
-    if (!digestEl) return;
-    const text = digestEl.innerText;
-    const match = text.match(/Ratio(?:\s+Decidendi)?\s*[:\-]\s*([\s\S]*?)(?:\n(?:Fallo|Dispositive|Ruling)\b|$)/i);
-    const toCopy = match ? match[1].trim() : text;
+    const ratioEl = document.querySelector(".sec-ratio .digest-section-body");
+    const fallbackEl = document.getElementById("digestText");
+    const toCopy = ratioEl ? ratioEl.innerText.trim() : (fallbackEl ? fallbackEl.innerText.trim() : "");
+    if (!toCopy) return;
     navigator.clipboard.writeText(toCopy).then(() => {
       const btn = document.getElementById("copyRatioBtn");
       const old = btn.textContent;
@@ -897,6 +1291,7 @@
     });
   };
 
+  // Init
   fetch("syllabus.json")
     .then(r => r.json())
     .then(data => {
