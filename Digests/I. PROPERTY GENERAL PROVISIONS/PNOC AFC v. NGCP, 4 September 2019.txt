@@ -1,0 +1,59 @@
+### Facts
+Land of the public domain in Bataan was reserved for industrial purposes. P.D. No. 949 transferred its administration, management and ownership to PNOC as a petrochemical industrial zone, and allowed portions to be leased or sold to private entities. PNOC assigned ownership to its subsidiary, PAFC. R.A. No. 10516 later expanded the park's uses to energy-related and other businesses.
+
+NGCP, whose franchise under R.A. No. 9511 allows it to expropriate private property, sought to expropriate part of the park for a transmission line. PAFC contends that the land is devoted to public use and is not private property.
+
+### Issue
+Is State-owned land in an industrial park, declared by law as alienable and disposable, still property of the public domain, such that NGCP may not expropriate it?
+
+### Ruling
+**No.** It is patrimonial property, which NGCP may expropriate. In the SC's words:
+
+> Land of the public domain is outside the commerce of man and, thus, cannot be leased, donated, sold, or be the object of any contract, except insofar as they may be the object of repairs or improvements and other incidental things of similar character. Hence, they cannot be appropriated or alienated.
+
+> Hence, the mere fact that a parcel of land is owned by the State or any of its instrumentalities does not necessarily mean that such land is of public dominion and not private property. If land owned by the State is considered patrimonial property, then such land assumes the nature of private property.
+
+> Hence, an express declaration of alienability and disposability by the State negates the characterization of property as land of public dominion.
+
+> Hence, with the subject property expressly declared by law, *i.e.*, P.D. No. 949, as amended by R.A. No. 10516, to be an industrial and commercial estate that may be transferred or conveyed to private persons so that business activities may be conducted therein, there is no doubt in the mind of the Court that the subject property is patrimonial property.
+
+### Legal Basis
+- **Civil Code, Arts. 419 to 422, 424 and 425:** public dominion, patrimonial property and private ownership
+- **R.A. No. 9511, Sec. 4:** NGCP may acquire "such private property as is actually necessary"
+- **P.D. No. 949, Sec. 2, as amended by R.A. No. 10516:** the park may be leased, sold or conveyed
+- **Jurisprudence:** *Republic v. Spouses Alejandre*, *Republic v. East Silverlane Realty* and *Sps. Modesto v. Urbina*
+
+### Ratio Decidendi
+> Simply stated, land of the public dominion expressly deemed by the State to be alienable and disposable, susceptible to the commerce of man through sale, lease, or any other mode of disposition, assumes the nature of patrimonial property.
+
+### Fallo
+> WHEREFORE, the instant appeal is DENIED. The Order dated February 11, 2016 of the Regional Trial Court of Mariveles, Bataan, Branch 4 issued in SCA Case No. 104-ML is AFFIRMED.
+>
+> SO ORDERED.
+
+### Review Notes: Public Domain
+These are study notes, not the Court's words.
+
+**1. What is public dominion property under Art. 420?**
+- Property for public use, such as roads, canals, rivers, ports and bridges built by the State
+- State property for public service
+- State property for developing the national wealth
+
+**2. How does it differ from patrimonial property?**
+
+| | Public dominion | Patrimonial |
+|---|---|---|
+| Capacity of the State | Sovereign or public | Private or proprietary |
+| Commerce of man | Outside it | Within it |
+| Sale or lease | Not allowed | Allowed, subject to rules |
+| Prescription | Cannot run | May run |
+
+**3. How does property become patrimonial?** By its nature or use (Art. 421), or by conversion when it is no longer used or intended for public use or service (Art. 422).
+
+**4. Is all government land public dominion?** No. State ownership alone does not decide it.
+
+**5. Why did the petrochemical purpose not save PAFC?** The park was operated as a commercial venture, and the law allowed its transfer to private persons.
+
+**6. Bar exam caution:** Do not apply "alienable and disposable means patrimonial" automatically to land registration or prescription over public agricultural land. Those have their own statutory and case rules.
+
+*Source: [Lawphil](https://lawphil.net/judjuris/juri2019/sep2019/gr_224936_2019.html).*
