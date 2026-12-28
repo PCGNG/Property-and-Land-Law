@@ -1,0 +1,57 @@
+### Facts
+To obtain financing from Makati Leasing, Wearever assigned several receivables to it. To secure their collection, Wearever executed a chattel mortgage over raw materials and a machine, an Artos Aero Dryer Stentering Range. Wearever defaulted, and Makati Leasing sought foreclosure and replevin.
+
+The machine was bolted to the ground and could be removed only by drilling out or destroying the concrete floor. Wearever contends that it is real property, so the chattel mortgage is void. It also claims that it was merely required to sign a blank printed form.
+
+### Issue
+May machinery bolted to the ground be treated as movable or personal property for purposes of a chattel mortgage, such that the mortgagor is estopped from claiming that it is immovable?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> If a house of strong materials, like what was involved in the above Tumalad case, may be considered as personal property for purposes of executing a chattel mortgage thereon as long as the parties to the contract so agree and no innocent third party will be prejudiced thereby, there is absolutely no reason why a machinery, which is movable in its nature and becomes immobilized only by destination or purpose, may not be likewise treated as such. This is really because one who has so agreed is estopped from denying the existence of the chattel mortgage.
+
+> It must be pointed out that the characterization of the subject machinery as chattel by the private respondent is indicative of intention and impresses upon the property the character determined by the parties.
+
+On the ownership of the land:
+
+> But the law makes no distinction with respect to the ownership of the land on which the house is built and We should not lay down distinctions not contemplated by law.
+
+On the blank form:
+
+> Private respondent could not now therefore, be allowed to impugn the efficacy of the chattel mortgage after it has benefited therefrom,
+
+### Legal Basis
+- **Civil Code, Art. 415:** relied on by the CA to classify the machine as real property
+- **Civil Code, Art. 1390:** voidable contracts remain effective until annulled
+- **Principles of estoppel and equity**
+- **Jurisprudence:** *Tumalad v. Vicencio* and *Standard Oil v. Jaramillo*
+
+### Ratio Decidendi
+> [I]t is undeniable that the parties to a contract may by agreement treat as personal property that which by nature would be real property, as long as no interest of third parties would be prejudiced thereby.
+
+### Fallo
+> WHEREFORE, the questioned decision and resolution of the Court of Appeals are hereby reversed and set aside, and the Orders of the lower court are hereby reinstated, with costs against the private respondent.
+>
+> SO ORDERED.
+
+### Review Notes: Movable or Personal Property
+These are study notes, not the Court's words.
+
+**1. Is the machine movable or immovable?** It is movable by nature and immobilized only by destination or purpose. Between the parties, their agreement allows it to be treated as movable.
+
+**2. Does bolting it to the floor defeat the chattel mortgage?** No. Wearever's characterization of the machine as a chattel controlled.
+
+**3. What are the limits of the doctrine?** It rests on the parties' agreement and must not prejudice innocent third parties.
+
+**4. Does it matter who owns the land?** The SC rejected that distinction when applying *Tumalad*, even though *Tumalad* had considered the rented land as a supporting factor.
+
+**5. Bar exam approach:**
+- State that machinery may be immovable under Art. 415(5).
+- Add that the parties may agree to treat it as personal property.
+- Conclude that the mortgagor who agreed, and benefited, is estopped.
+- Check whether an innocent third party would be prejudiced.
+
+**6. How does it link to *Serg's*?** *Serg's* cited *Makati Leasing* and applied the same rule to a stipulation in a lease agreement.
+
+*Source: [Lawphil](https://lawphil.net/judjuris/juri1983/may1983/gr_l_58469_1983.html).*
