@@ -1,0 +1,60 @@
+### Facts
+PEA, the government agency tasked with reclamation, entered into a negotiated Amended Joint Venture Agreement with Amari, a private corporation. It covered 750 hectares in Manila Bay, including reclaimed lands and areas still submerged, and gave Amari a 70% share. It included the conveyance of 157.84 hectares of reclaimed land at ₱1,200 per square meter.
+
+Chavez challenged the agreement. After the SC ruled against PEA and Amari and denied reconsideration, they filed second motions for reconsideration.
+
+### Issue
+May submerged areas and reclaimed lands of the public domain be conveyed to a private corporation through a joint venture agreement?
+
+### Ruling
+**No.** In the SC's words:
+
+> Submerged lands, like the waters (sea or bay) above them, are part of the State's inalienable natural resources. Submerged lands are property of public dominion, absolutely inalienable and outside the commerce of man. This is also true with respect to foreshore lands. Any sale of submerged or foreshore lands is void being contrary to the Constitution.
+
+> Reclaimed lands are no longer foreshore or submerged lands, and thus may qualify as alienable agricultural lands of the public domain provided the requirements of public land laws are met.
+
+> [U]nder the present Constitution a private corporation like Amari is barred from acquiring alienable lands of the public domain.
+
+On PEA's role, quoting the 6 May 2003 Resolution:
+
+> In the hands of PEA, which took over the leasing and selling functions of DENR, reclaimed foreshore (or submerged lands) lands are public lands in the same manner that these same lands would have been public lands in the hands of DENR.
+
+### Legal Basis
+- **Constitution, Art. XII, Sec. 2:** "All lands of the public domain, waters," and other natural resources are owned by the State, and only agricultural lands may be alienated
+- **Constitution, Art. XII, Sec. 3:** private corporations may not acquire alienable lands of the public domain, and may hold them only by lease
+- **P.D. No. 1445, Sec. 79:** public bidding in the sale of government property
+
+### Ratio Decidendi
+> The submerged lands, being inalienable and outside the commerce of man, could not be the subject of the commercial transactions specified in the Amended JVA.
+
+### Fallo
+> WHEREFORE, the second Motions for Reconsideration filed by Public Estates Authority and Amari Coastal Bay Development Corporation are DENIED for being prohibited pleadings. In any event, these Motions for Reconsideration have no merit. No further pleadings shall be allowed from any of the parties.
+>
+> SO ORDERED.
+
+### Review Notes: Public Domain
+These are study notes, not the Court's words.
+
+**1. How should each kind of area be treated?**
+
+| Area | Status | Can a private corporation acquire it? |
+|---|---|---|
+| Submerged land | Inalienable, public dominion | No |
+| Foreshore land | Inalienable, public dominion | No |
+| Reclaimed land | May qualify as alienable agricultural land of the public domain | No, lease only |
+
+**2. Does reclamation make the land private?** No. It may become alienable if the legal requirements are met, but it can still be land of the public domain.
+
+**3. Does a title in PEA's name remove the constitutional ban?** No. Otherwise PEA could simply pass large areas to private corporations.
+
+**4. How does this differ from an end-user agency?** A government unit that receives land for its own patrimonial purpose may sell it. PEA, as the agency that leases or sells reclaimed lands, was not such an end user.
+
+**5. Careful comparison with *PNOC v. NGCP*:** *PNOC* treated land that statutes allowed to be sold for business use as patrimonial. In *Chavez*, reclaimed land in PEA's hands remained public land. Do not assume that "alienable" always means freely transferable to any buyer.
+
+**6. Bar exam approach:**
+- Classify the area: submerged, foreshore or reclaimed.
+- Ask whether it has become alienable.
+- Ask who is acquiring it.
+- Check for public bidding.
+
+*Source: [Lawphil](https://lawphil.net/judjuris/juri2003/nov2003/gr_133250_2003.html).*
