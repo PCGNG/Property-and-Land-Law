@@ -1,0 +1,45 @@
+### Facts
+Capwire, a Philippine corporation providing international telecommunications services, co-owns submarine cable systems with other local and foreign companies. It claims to co-own only the "Wet Segment" of one system, while the landing station in Nasugbu, Batangas belongs to PLDT.
+
+For loan restructuring, Capwire filed with the Provincial Treasurer of Batangas a sworn statement of the true value of real properties covering the cable systems' Wet Segment. The Provincial Assessor assessed them as taxable real property, and the Provincial Treasurer later issued a warrant of levy and a notice of auction sale.
+
+Capwire contends that it only has a right to use a certain capacity of the system and that the cables lie in international waters.
+
+### Issue
+May submarine communications cables be classified as immovable or real property, and thus be subjected to real property tax by local government units?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> Submarine or undersea communications cables are akin to electric transmission lines which this Court has recently declared in *Manila Electric Company v. City Assessor and City Treasurer of Lucena City*, as "no longer exempted from real property tax" and may qualify as "machinery" subject to real property tax under the Local Government Code. To the extent that the equipment's location is determinable to be within the taxing authority's jurisdiction, the Court sees no reason to distinguish between submarine cables used for communications and aerial or underground wires or lines used for electric transmission, so that both pieces of property do not merit a different treatment in the aspect of real property taxation. Both electric lines and communications cables, in the strictest sense, are not directly adhered to the soil but pass through posts, relays or landing stations, but both may be classified under the term "machinery" as real property under Article 415(5) of the Civil Code for the simple reason that such pieces of equipment serve the owner's business or tend to meet the needs of his industry or works that are on real estate. Even objects in or on a body of water may be classified as such, as "waters" is classified as an immovable under Article 415(8) of the Code. A classic example is a boathouse which, by its nature, is a vessel and, therefore, a personal property but, if it is tied to the shore and used as a residence, and since it floats on waters which is immovable, is considered real property. Besides, the Court has already held that "it is a familiar phenomenon to see things classed as real property for purposes of taxation which on general principle might be considered personal property."
+
+> Thus, absent any showing from Capwire of any express grant of an exemption for its lines and cables from real property taxation, then this interpretation applies and Capwire's submarine cable may be held subject to real property tax.
+
+On territorial jurisdiction:
+
+> As the Court takes judicial notice that Nasugbu is a coastal town and the surrounding sea falls within what the United Nations Convention on the Law of the Sea (UNCLOS) would define as the country's territorial sea (to the extent of 12 nautical miles outward from the nearest baseline, under Part II, Sections 1 and 2) over which the country has sovereignty, including the seabed and subsoil, it follows that indeed a portion of the submarine cable system lies within Philippine territory and thus falls within the jurisdiction of the said local taxing authorities.
+
+### Legal Basis
+- **Civil Code, Art. 415(5):** "Machinery, receptacles, instruments or implements intended by the owner of the tenement for an industry or works which may be carried on in a building or on a piece of land, and which tend directly to meet the needs of the said industry or works"
+- **Civil Code, Art. 415(8):** "Mines, quarries, and slag dumps, while the matter thereof forms part of the bed, and waters either running or stagnant"
+- **UNCLOS:** Part II, and Arts. 49 and 79
+- **Local Government Code:** Secs. 131(r), 193, 206 and 234
+- **Jurisprudence:** *Meralco v. City Assessor of Lucena City*; *Standard Oil v. Jaramillo*; *Caltex v. CBAA*
+
+### Ratio Decidendi
+> Both electric lines and communications cables, in the strictest sense, are not directly adhered to the soil but pass through posts, relays or landing stations, but both may be classified under the term "machinery" as real property under Article 415(5) of the Civil Code for the simple reason that such pieces of equipment serve the owner's business or tend to meet the needs of his industry or works that are on real estate.
+
+### Fallo
+> WHEREFORE, the petition is DENIED. The Court of Appeals' Decision dated May 30, 2007 and Resolution dated October 8, 2007 are AFFIRMED.
+>
+> SO ORDERED.
+
+The petition was denied mainly because factual questions should first have gone to the Boards of Assessment Appeals, though the SC still ruled on the cables' taxability.
+
+### Review Notes: Immovable Property
+These are study notes, not the Court's words.
+
+- **Attachment to soil:** Direct adherence was not required for the cables to be classed as machinery.
+- **Waters:** Art. 415(8) supports treating objects in or on water as immovable, as in the boathouse example.
+- **Civil Code vs. taxation:** Citing *Meralco*, the decision's footnote says that for tax purposes, the Local Government Code does not require the machinery to be placed by the tenement's owner or destined for its industry. It is enough that it tends to directly meet the needs of the owner's industry or works.
+- **Extent of liability:** Capwire is not liable for the tax on PLDT's landing station. How much of the cable is taxable remained a factual matter.
