@@ -1,0 +1,51 @@
+### Facts
+Usero and Samela own adjoining lots. Behind them is the lot of the spouses Polinar. Between the properties is a low-level strip of land holding stagnant water filled with water lilies. During storms, the water rose, and its strong current damaged the Polinars' house, so they built a concrete wall and rip-rapped the bank.
+
+Usero and Samela claim that the strip is their private property, relying on their titles. The Polinars contend that it is part of a creek, as shown by barangay and DPWH certifications, a village map and photographs.
+
+### Issue
+Is a creek between titled lots property of public dominion, and thus incapable of private ownership by the adjoining lot owners?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> All the pieces of evidence taken together, we can only conclude that the adjoining portion of these boundaries is in fact a creek and belongs to no one but the state.
+
+> Property is either of public dominion or of private ownership.
+
+> The phrase "others of similar character" includes a creek which is a recess or an arm of a river. It is property belonging to the public domain which is not susceptible to private ownership. Being public water, a creek cannot be registered under the Torrens System in the name of any individual.
+
+> Accordingly, the Polinar spouses may utilize the rip-rapped portion of the creek to prevent the erosion of their property.
+
+### Legal Basis
+- **Civil Code, Art. 419:** property is either of public dominion or of private ownership
+- **Civil Code, Art. 420(1):** "Those intended for public use, such as roads, canals, rivers, torrents, ports and bridges constructed by the State, banks, shores, roadsteads, and others of similar character"
+- **Jurisprudence:** *Maneclang v. IAC*, 161 SCRA 469, on creeks as public property, and *Diego v. Court of Appeals*, 102 Phil. 494, on registration of public water
+
+### Ratio Decidendi
+> [A] creek . . . is property belonging to the public domain which is not susceptible to private ownership. Being public water, a creek cannot be registered under the Torrens System in the name of any individual.
+
+*The ellipsis omits words and joins the Court's sentences for brevity. The full wording is in the Ruling above.*
+
+### Fallo
+> WHEREFORE, the consolidated petitions are hereby denied. The assailed decisions of the Court of Appeals in CA-G.R. SP 64181 and CA-G.R. SP 64718 are affirmed in toto.
+>
+> SO ORDERED.
+
+### Review Notes: Public Domain
+These are study notes, not the Court's words.
+
+**1. Why is a creek public dominion when Art. 420 does not name it?** It falls under "others of similar character," as a recess or arm of a river.
+
+**2. Can a Torrens title cover it?** No. A creek cannot be registered in a private person's name.
+
+**3. How was the creek proven?** Through the certifications and photographs. The titles had incomplete boundary descriptions and did not disprove the creek.
+
+**4. Did the Polinars become owners of the rip-rapped portion?** No. The ruling allows them to use it to prevent erosion.
+
+**5. Bar exam approach:**
+- Determine as a fact whether the area is a creek.
+- Apply Art. 420(1).
+- Conclude that no adjoining owner may claim it as private property.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43119).*
