@@ -1,0 +1,50 @@
+## Berkenkotter v. Cu Unjieng e Hijos
+G.R. No. L-41643, 31 July 1935, 61 Phil. 663 (En Banc, Villa-Real, J.)
+
+### Facts
+Mabalacat Sugar mortgaged to Cu Unjieng its land with all its buildings, improvements, sugar-cane mill and necessary complements, existing then or in the future. To increase milling capacity, it later bought additional machinery and installed it in the sugar central, using money lent by Berkenkotter and his unpaid salary credit.
+
+Mabalacat's president had promised to reimburse Berkenkotter from an additional loan from Cu Unjieng, and otherwise to hold the machinery as security for him. The additional loan was not obtained. Berkenkotter claims the machinery, contending that its installation was not permanent and that it was later sold to him.
+
+### Issue
+Does machinery that was movable when acquired remain movable or personal property after the owner installs it in its mortgaged sugar central, despite a promise to hold it as security for the lender who financed it?
+
+### Ruling
+**No.** It became real property and was covered by the mortgage. In the SC's words:
+
+> If the installation of the machinery and equipment in question in the central of the Mabalacat Sugar Co., Inc., in lieu of the other of less capacity existing therein, for its sugar industry, converted them into real property by reason of their purpose, it cannot be said that their incorporation therewith was not permanent in character because, as essential and principal elements of a sugar central, without them the sugar central would be unable to function or carry on the industrial purpose for which it was established. Inasmuch as the central is permanent in character, the necessary machinery and equipment installed for carrying on the sugar industry for which it has been established must necessarily be permanent.
+
+> Furthermore, the fact that B.A. Green bound himself to the plaintiff B.H. Berkenkotter to hold said machinery and equipment as security for the payment of the latter's credit and to refrain from mortgaging or otherwise encumbering them until Berkenkotter has been fully reimbursed therefor, is not incompatible with the permanent character of the incorporation of said machinery and equipment with the sugar central of the Mabalacat Sugar Co., Inc., as nothing could prevent B.A. Green from giving them as security at least under a second mortgage.
+
+### Legal Basis
+- **Civil Code of 1889, Art. 334(5):** machinery and implements intended by the owner of a building or land for an industry carried on there are real property
+- **Civil Code of 1889, Art. 1877:** a mortgage includes accessions and improvements
+- **Jurisprudence:** *Bischoff v. Pomar* (12 Phil. 690), cited with approval in *Cea v. Villanueva* (18 Phil. 538)
+
+### Ratio Decidendi
+> [T]he installation of a machinery and equipment in a mortgaged sugar central, in lieu of another of less capacity, for the purpose of carrying out the industrial functions of the latter and increasing production, constitutes a permanent improvement on said sugar central and subjects said machinery and equipment to the mortgage constituted thereon (article 1877, Civil Code)
+
+### Fallo
+> Wherefore, finding no error in the appealed judgment, it is affirmed in all its parts, with costs to the appellant. So ordered.
+
+**Effect of the sale:** The sale to Berkenkotter did not make him owner of the machinery. He acquired only the right of redemption, subject to Cu Unjieng's first mortgage.
+
+### Review Notes: Movable or Personal Property
+These are study notes, not the Court's words.
+
+**1. When does movable machinery become immovable?** When the owner of the land or building installs it for the industry carried on there, and it meets that industry's needs. The present counterpart is Art. 415(5) of the Civil Code.
+
+**2. Did the security arrangement keep it movable?** No. The lender's arrangement with the owner did not change the permanent character of the installation.
+
+**3. Why was it covered by the earlier mortgage?** A real estate mortgage includes later improvements. The present counterpart of Art. 1877 is Art. 2127.
+
+**4. How does it compare with your other cases?**
+
+| Case | Treatment of machinery | Reason |
+|---|---|---|
+| *Berkenkotter* | Immovable | Installed by the owner for its industry |
+| *Burgos* | Movable | Those claiming immovability did not claim to own the land or building |
+| *Makati Leasing*, *Serg's* | Treated as movable | Agreement of the parties |
+| *Tsai* | Treated as movable | Parties' intent to treat it as chattel |
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/scdecisions/jurisprudence1935/jul1935/gr_l-41643_1935.php).*
