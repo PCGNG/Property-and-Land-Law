@@ -1,0 +1,56 @@
+**Scope note:** *PLDT v. Alvarez* makes no ruling on immovable property. Its relevance to your topic is how it distinguishes **personal property** from real property, applying the 2009 *Laurel* ruling.
+
+## PLDT v. Alvarez and Razon
+G.R. No. 179408, 5 March 2014 (Second Division, Brion, J.)
+
+### Facts
+PLDT, a telecommunications franchise holder, made test calls using prepaid cards sold abroad. The overseas calls appeared as local calls from PLDT numbers registered to Alvarez or to entities at premises she occupied. An inspection found PLDT lines connected to routers, computers and other equipment used to route international calls around PLDT's gateway, a practice called International Simple Resale (ISR).
+
+The RTC issued search warrants for theft and for violation of P.D. No. 401. Alvarez and Razon moved to quash them. On the theft warrants, the CA relied on the 2006 *Laurel* decision, then still under reconsideration, and held that telephone services and the business of providing them were not personal property.
+
+### Issue
+Are PLDT's telephone service and its business of providing it personal property that may be the subject of theft, so as to support the issuance of search warrants?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> The Court ruled that even prior to the passage of the RPC, jurisprudence is settled that "any personal property, tangible or intangible, corporeal or incorporeal, capable of appropriation can be the object of theft." This jurisprudence, in turn, applied the prevailing legal meaning of the term "personal property" under the old Civil Code as "anything susceptible of appropriation and not included in the foregoing chapter (not real property)." PLDT's telephone service or its business of providing this was appropriable personal property and was, in fact, the subject of appropriation in an ISR operation, facilitated by means of the unlawful use of PLDT's facilities.
+
+> First, the *Laurel* En Banc ruling categorically equated an ISR activity to theft under the RPC.
+
+### Legal Basis
+- **Revised Penal Code, Art. 308:** theft of personal property
+- **Old Civil Code (Spain), Art. 335:** meaning of personal property
+- **Civil Code, Art. 8:** SC decisions form part of the legal system
+- **Constitution, Art. III, Sec. 2, and Rule 126:** requirements for search warrants
+- **P.D. No. 401, Sec. 1:** unauthorized installation of telephone connections
+- **Controlling precedent:** *Laurel v. Abrogar*, En Banc, 13 January 2009
+
+### Ratio Decidendi
+> PLDT's telephone service or its business of providing this was appropriable personal property and was, in fact, the subject of appropriation in an ISR operation, facilitated by means of the unlawful use of PLDT's facilities.
+
+### Fallo
+> WHEREFORE, premises considered, the petition is PARTIALLY GRANTED. The decision and the resolution of the Court of Appeals in CA-G.R. SP No. 89213 are hereby MODIFIED in that SW A-1 and SW A-2 are hereby declared valid and constitutional.
+>
+> SO ORDERED.
+
+**Why only partially granted:** The theft warrants (SW A-1 and A-2) were upheld. Paragraphs 7 to 9 of the P.D. No. 401 warrants remained void, because the printers, storage media and documents listed there were not shown to be connected with that offense.
+
+### Review Notes: Immovable or Real Property
+These are study notes, not the Court's words.
+
+**1. What does the case teach about immovable property?** It supplies the dividing line: property capable of appropriation that is not real property is personal property. To decide whether something is immovable, check Art. 415 of the present Civil Code.
+
+**2. Is intangible property automatically immovable because it cannot be moved?** No. Telephone service and business are intangible, yet they were treated as personal property.
+
+**3. How does it compare with your other cases?**
+
+| Case | Subject | Classification |
+|---|---|---|
+| *Capitol Wireless* | Submarine cables | Real property |
+| *FELS Energy* | Moored power barges | Real property |
+| *Laurel* (2009) and *PLDT v. Alvarez* | Telephone service and business | Personal property |
+
+**4. Related doctrine often tested:** A ruling still under a timely motion for reconsideration is not yet settled precedent for stare decisis, so the CA erred in relying on the 2006 *Laurel* decision.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56824).*
