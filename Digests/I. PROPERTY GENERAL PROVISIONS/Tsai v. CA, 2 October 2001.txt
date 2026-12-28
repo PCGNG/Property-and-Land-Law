@@ -1,0 +1,51 @@
+### Facts
+EverTex borrowed from PBCom and in 1975 executed a Real and Chattel Mortgage over its factory lot and the listed machinery, including later additions. In 1979, it secured a second loan with a Chattel Mortgage over listed personal properties. In 1981, it acquired additional knitting machines and equipment.
+
+After EverTex defaulted and was declared insolvent, PBCom foreclosed, bought the mortgaged properties at auction, and later sold the factory, including the 1981 machines, to Tsai, who knew of EverTex's claim to them. PBCom and Tsai contend that the machines, being heavy and bolted or cemented to the mortgaged land, are immovable and were covered by the foreclosure.
+
+### Issue
+Are heavy machines bolted or cemented on mortgaged land movable or personal property when the contracting parties treated machinery as chattels?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> Petitioners contend that the nature of the disputed machineries, i.e., that they were heavy, bolted or cemented on the real property mortgaged by EVERTEX to PBCom, make them ipso facto immovable under Article 415 (3) and (5) of the New Civil Code. This assertion, however, does not settle the issue. Mere nuts and bolts do not foreclose the controversy. We have to look at the parties' intent.
+
+> Too, assuming arguendo that the properties in question are immovable by nature, nothing detracts the parties from treating it as chattels to secure an obligation under the principle of estoppel. As far back as *Navarro v. Pineda*, 9 SCRA 631 (1963), an immovable may be considered a personal property if there is a stipulation as when it is used as security in the payment of an obligation where a chattel mortgage is executed over it, as in the case at bar.
+
+> In the instant case, the parties herein: (1) executed a contract styled as "Real Estate Mortgage and Chattel Mortgage," instead of just "Real Estate Mortgage" if indeed their intention is to treat all properties included therein as immovable, and (2) attached to the said contract a separate "LIST OF MACHINERIES & EQUIPMENT". These facts, taken together, evince the conclusion that the parties' intention is to treat these units of machinery as chattels. A fortiori, the contested after-acquired properties, which are of the same description as the units enumerated under the title "LIST OF MACHINERIES & EQUIPMENT," must also be treated as chattels.
+
+On the effect of this classification:
+
+> And, since the disputed machineries were acquired in 1981 and could not have been involved in the 1975 or 1979 chattel mortgages, it was consequently an error on the part of the Sheriff to include subject machineries with the properties enumerated in said chattel mortgages.
+
+### Legal Basis
+- **Civil Code, Art. 415(3) and (5):** invoked by PBCom and Tsai to claim immovability
+- **Principle of estoppel** and ***Navarro v. Pineda***
+- **Chattel Mortgage Law, Sec. 7:** a chattel mortgage covers only the property described, not later-acquired like or substituted property, despite any contrary stipulation
+- ***Nemo dat quod non habet*:** one cannot give what one does not have
+
+### Ratio Decidendi
+> [A]n immovable may be considered a personal property if there is a stipulation as when it is used as security in the payment of an obligation where a chattel mortgage is executed over it.
+
+### Fallo
+> WHEREFORE, the petitions are DENIED. The assailed decision and resolution of the Court of Appeals in CA-G.R. CV No. 32986 are AFFIRMED WITH MODIFICATIONS. Petitioners Philippine Bank of Communications and Ruby L. Tsai are hereby ordered to pay jointly and severally Ever Textile Mills, Inc. the following: (1) P20,000.00 per month, as compensation for the use and possession of the properties in question from November 1986 until subject personal properties are restored to respondent corporation; (2) P100,000.00 by way of exemplary damages, and (3) P50,000.00 as attorney's fees and litigation expenses. Costs against petitioners.
+>
+> SO ORDERED.
+
+### Review Notes: Movable or Personal Property
+These are study notes, not the Court's words.
+
+**1. Can property that looks immovable be treated as movable?** Yes. The parties may treat it as a chattel, and estoppel holds them to that choice.
+
+**2. What showed their intent here?** The contract was labeled as both a real and chattel mortgage, and it had a separate list of machinery and equipment.
+
+**3. Does bolting or cementing settle the classification?** No. Physical attachment was not decisive against the parties' intent.
+
+**4. Why did the 1981 machines stay with EverTex?** They were chattels, so the Chattel Mortgage Law applied. Its Sec. 7 excluded the later-acquired machines despite the clause on additions. PBCom therefore acquired no title to pass to Tsai, who was also found not to be a purchaser in good faith.
+
+**5. Bar exam caution:** The reasoning rests on the contracting parties' agreement. Do not cite *Tsai* to say that their stipulation automatically binds strangers to the contract.
+
+**6. How does it compare with *FELS*?** *FELS* treated floating barges as immovable for real property taxation. *Tsai* allowed machinery to be treated as movable between mortgage parties. Always identify the context: taxation or contract.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/52865).*
