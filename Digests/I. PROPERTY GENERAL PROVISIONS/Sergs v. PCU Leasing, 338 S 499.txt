@@ -1,0 +1,52 @@
+### Facts
+Serg's used machines in its chocolate factory, built on its own land. Its Lease Agreement with PCI Leasing provided that the machines would remain personal property even if attached to or embedded in real property.
+
+PCI Leasing sued for a sum of money and obtained a writ of replevin to seize the machines. Serg's and its co-party Goquiolay contend that the machines are immovable and cannot be seized by replevin, and that the agreement is really a loan.
+
+### Issue
+Are factory machines that have been immobilized by destination nevertheless movable or personal property subject to replevin, when the parties stipulated that they are personal property?
+
+### Ruling
+**Yes, as between the contracting parties.** In the SC's words:
+
+> Indisputably, they were essential and principal elements of their chocolate-making industry. Hence, although each of them was movable or personal property on its own, all of them have become "immobilized by destination because they are essential and principal elements in the industry." In that sense, petitioners are correct in arguing that the said machines are real, not personal, property pursuant to Article 415 (5) of the Civil Code.
+
+> The Court has held that contracting parties may validly stipulate that a real property be considered as personal. After agreeing to such stipulation, they are consequently estopped from claiming otherwise. Under the principle of estoppel, a party to a contract is ordinarily precluded from denying the truth of any material fact found therein.
+
+> Clearly then, petitioners are estopped from denying the characterization of the subject machines as personal property. Under the circumstances, they are proper subjects of the Writ of Seizure.
+
+> It should be stressed, however, that our holding -- that the machines should be deemed personal property pursuant to the Lease Agreement -- is good only insofar as the contracting parties are concerned. Hence, while the parties are bound by the Agreement, third persons acting in good faith are not affected by its stipulation characterizing the subject machinery as personal.
+
+### Legal Basis
+- **Civil Code, Art. 415(5):** machinery intended by the owner of the tenement for an industry, and which directly meets its needs, is immovable
+- **Rules of Court, Rule 60, Sec. 3:** replevin covers personal property only
+- **Principle of estoppel**
+- **Jurisprudence:** *Tumalad v. Vicencio* and *Makati Leasing v. Wearever Textile Mills*
+
+### Ratio Decidendi
+> [C]ontracting parties may validly stipulate that a real property be considered as personal. After agreeing to such stipulation, they are consequently estopped from claiming otherwise.
+
+### Fallo
+> WHEREFORE, the Petition is DENIED and the assailed Decision of the Court of Appeals AFFIRMED. Costs against petitioners.
+>
+> SO ORDERED.
+
+### Review Notes: Movable or Personal Property
+These are study notes, not the Court's words.
+
+**1. Can movable property become immovable?** Yes. Each machine was movable on its own but became immovable by destination once it served the factory owner's industry on the owner's land.
+
+**2. Can it be treated as movable again?** Yes, by the parties' stipulation, which binds them through estoppel.
+
+**3. Who is not bound?** Third persons acting in good faith.
+
+**4. Did the SC decide whether the contract was a lease or a loan?** No. That was left for trial, and the agreement was presumed valid in the meantime.
+
+**5. What is the bar exam framework?**
+- First, classify the machine under Art. 415(5).
+- Second, look for a stipulation treating it as personal property.
+- Third, ask whether the person disputing it is a contracting party or a third person in good faith.
+
+**6. How does it compare with *Tsai*?** Both allow parties to treat machinery as movable. *Serg's* states expressly that this does not affect third persons in good faith.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/36158).*
