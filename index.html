@@ -509,7 +509,11 @@
       paragraphStart = false;
     }
 
-    return out.join("<br>").replace(/<\/h[2-4]><br>/g, (m) => m.replace("<br>", "")).replace(/<\/hr><br>/g, "<hr class=\"topic-divider\" />").replace(/<br><hr/g, "<hr");
+    return out
+      .join("<br>")
+      .replace(/<\/h[2-4]><br>/g, (m) => m.replace("<br>", ""))
+      .replace(/<\/hr><br>/g, '<hr class="topic-divider" />')
+      .replace(/<br><hr/g, "<hr");
   }
 
   function updateProgress() {
