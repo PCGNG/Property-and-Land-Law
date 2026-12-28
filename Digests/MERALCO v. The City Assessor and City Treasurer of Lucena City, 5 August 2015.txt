@@ -1,0 +1,74 @@
+## Facts
+
+MERALCO, an electric distribution utility, owns transformers, electric posts, transmission lines, insulators, and electric meters in Lucena City. In an earlier dispute, the LBAA and CBAA ruled that these were exempt from real property tax under MERALCO's franchise, relying on a 1964 case which also held that MERALCO's steel towers were personal property under the Civil Code. The ruling became final.
+
+The Local Government Code (LGC) took effect on January 1, 1992. It defines taxable "machinery" to include items which may or may not be attached to real property. In 1997, the City Treasurer demanded from MERALCO real property taxes on the same facilities, based on the City Assessor's tax declarations stating lump-sum values without individually identifying or appraising the items.
+
+MERALCO argued that the facilities are personal property because "machinery" under the LGC must be harmonized with Article 415 of the Civil Code.
+
+## Issue
+
+May MERALCO's transformers, electric posts, transmission lines, insulators, and electric meters be classified as immovable or real property subject to real property tax under the LGC, even if they do not meet the requisites for immobilization under Article 415 of the Civil Code?
+
+## Ruling
+
+**Yes, they may qualify as taxable machinery.** The following are verbatim from the SC decision, with footnote numbers omitted.
+
+**Sec. 199(o), LGC**
+
+> (o) "Machinery" embraces machines, equipment, mechanical contrivances, instruments, appliances or apparatus which may or may not be attached, permanently or temporarily, to the real property. It includes the physical facilities for production, the installations and appurtenant service facilities, those which are mobile, self-powered or self- propelled, and those not permanently attached to the real property which are actually, directly, and exclusively used to meet the needs of the particular industry, business or activity and which by their very nature and purpose are designed for, or necessary to its manufacturing, mining, logging, commercial, industrial or agricultural purposes[.]
+
+**Nature of the facilities**
+
+> MERALCO is a public utility engaged in electric distribution, and its transformers, electric posts, transmission lines, insulators, and electric meters constitute the physical facilities through which MERALCO delivers electricity to its consumers. Each may be considered as one or more of the following: a "machine," "equipment," "contrivance," "instrument," "appliance," "apparatus," or "installation."
+
+**Attachment is not required**
+
+> The Court highlights that under Section 199(o) of the Local Government Code, machinery, to be deemed real property subject to real property tax, need no longer be annexed to the land or building as these "may or may not be attached, permanently or temporarily to the real property," and in fact, such machinery may even be "mobile."
+
+**Article 415(5), Civil Code**
+
+> The properties under Article 415, paragraph (5) of the Civil Code are immovables by destination, or "those which are essentially movables, but by the purpose for which they have been placed in an immovable, partake of the nature of the latter because of the added utility derived therefrom." These properties, including machinery, become immobilized if the following requisites concur: (a) they are placed in the tenement by the owner of such tenement; (b) they are destined for use in the industry or work in the tenement; and (c) they tend to directly meet the needs of said industry or works. The first two requisites are not found anywhere in the Local Government Code.
+
+**Which law controls**
+
+> MERALCO insists on harmonizing the aforementioned provisions of the Civil Code and the Local Government Code. The Court disagrees, however, for this would necessarily mean imposing additional requirements for classifying machinery as real property for real property tax purposes not provided for, or even in direct conflict with, the provisions of the Local Government Code.
+
+> As between the Civil Code, a general law governing property and property relations, and the Local Government Code, a special law granting local government units the power to impose real property tax, then the latter shall prevail.
+
+> Therefore, for determining whether machinery is real property subject to real property tax, the definition and requirements under the Local Government Code are controlling.
+
+## Laws and doctrines relied upon
+
+- Secs. 199(o) and 232, LGC
+- Art. 415(1), (3), and (5), Civil Code, discussed and contrasted with the LGC
+- Art. 290(o), LGC Implementing Rules, on general-purpose machinery
+- *Lex specialis derogat generali* (the special law prevails over the general law)
+- *Caltex v. CBAA*: property generally considered personal may be classed as real for taxation
+
+## Ratio decidendi
+
+For real property tax purposes, the LGC, not Article 415 of the Civil Code, determines whether machinery is real property. The Civil Code requisites cannot be added to the LGC definition. Attachment is not indispensable, but the facilities and unattached or mobile items covered by Sec. 199(o) must meet its use and purpose tests.
+
+## Fallo
+
+> WHEREFORE, premises considered, the Court PARTLY GRANTS the instant Petition and AFFIRMS with MODIFICATION the Decision dated May 13, 2004 of the Court of Appeals in CA-G.R. SP No. 67027, affirming in toto the Decision dated May 3, 2001 of the Central Board of Assessment Appeals in CBAA Case No. L-20-98. The Court DECLARES that the transformers, electric posts, transmission lines, insulators, and electric meters of Manila Electric Company are NOT EXEMPTED from real property tax under the Local Government Code. However, the Court also DECLARES the appraisal and assessment of the said properties under Tax Declaration Nos. 019-6500 and 019-7394 as NULL and VOID for not complying with the requirements of the Local Government Code and violating the right to due process of Manila Electric Company, and ORDERS the CANCELLATION of the collection letter dated October 16, 1997 of the City Treasurer of Lucena and the Notice of Assessment dated October 20, 1997 of the City Assessor of Lucena, but WITHOUT PREJUDICE to the conduct of a new appraisal and assessment of the same properties by the City Assessor of Lucena in accord with the provisions of the Local Government Code and guidelines issued by the Bureau of Local Government Financing.
+>
+> SO ORDERED.
+
+## Review notes: immovable or real property
+*These are my study explanations, not the Court's wording.*
+
+| Kind | Meaning | Art. 415 |
+|---|---|---|
+| By nature | Cannot be moved, such as land | Par. 1 |
+| By incorporation | Movable attached so as to be integral or inseparable without damage | Pars. 1 and 3 |
+| By destination | Movable placed by the tenement owner to serve its industry | Par. 5 |
+
+- **Scope:** The ruling concerns real property taxation. It does not make these items immovable for all private-law purposes.
+- **1964 MERALCO case:** It rested mainly on a franchise exemption, and the law then required machinery to be attached to real estate. Its conclusions no longer hold under the LGC.
+- **Electric posts:** Whether cable and telephone companies also use them is a factual question the SC left to the City Assessor.
+- **Why the assessment was void:** The items were lumped together instead of individually appraised, and no valid notice of assessment was given.
+- **Citation caution:** One passage gives the LGC's effectivity as January 1, 1998. This appears to be a typo for January 1, 1992.
+
+**Source:** [SC E-Library, G.R. No. 166102](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/61278)
