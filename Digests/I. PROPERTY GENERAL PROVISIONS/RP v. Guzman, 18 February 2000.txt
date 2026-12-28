@@ -1,0 +1,59 @@
+### Facts
+Simeon, a naturalized American, died in 1968, leaving Bulacan lands to his wife Helen and son David, both American citizens. In 1970, they divided the estate between themselves in an extrajudicial settlement, and the lands were registered in their names in equal undivided shares.
+
+In 1981 and again in 1989, Helen executed quitclaims conveying her half share to David. The Republic filed for escheat, contending that the quitclaims were donations of private land to an alien. David maintains that he acquired the share by accretion through Helen's renunciation.
+
+### Issue
+Do parcels of land become *res nullius*, subject to escheat in favor of the State, when the owner's conveyance or repudiation of her inherited share is without legal effect?
+
+### Ruling
+**No.** In the SC's words:
+
+On donation:
+
+> The element of *animus donandi* therefore was missing.
+
+> Therefore, the provisions of the law not having been complied with, there was no effective conveyance of the parcels of land by way of donation *inter vivos*.
+
+On repudiation:
+
+> Hence, the two (2) quitclaim deeds which she executed eleven (11) years after she had accepted the inheritance have no legal force and effect.
+
+On *res nullius*:
+
+> Nevertheless, the nullity of the repudiation does not *ipso facto* operate to convert the parcels of land into *res nullius* to be escheated in favor of the Government. The repudiation being of no effect whatsoever the parcels of land should revert to their private owner, Helen, who, although being an American citizen, is qualified by hereditary succession to own the property subject of the litigation.
+
+The SC's footnote defines *res nullius*:
+
+> The property of nobody. A thing which has no owner, either because a former owner has finally abandoned it, or because it has never been appropriated by any person, or because (in the Roman Law) it is not susceptible of private ownership; Black's Dictionary of Law. 4th Ed., p. 1470.
+
+### Legal Basis
+- **Constitution, Art. XII, Secs. 7 and 8:** limits on transferring private lands to aliens
+- **Civil Code, Art. 749:** form and acceptance of donations of immovables
+- **Civil Code, Art. 1056:** acceptance or repudiation of an inheritance, once made, is generally irrevocable
+
+### Ratio Decidendi
+> [T]he nullity of the repudiation does not *ipso facto* operate to convert the parcels of land into *res nullius* to be escheated in favor of the Government.
+
+### Fallo
+> WHEREFORE, the assailed Decision of the Court of Appeals which sustained the Decision of the Regional Trial Court of Malolos, Bulacan, dismissing the petition for escheat is AFFIRMED. No costs.
+
+### Review Notes: Res Nullius
+These are study notes, not the Court's words.
+
+**1. What is *res nullius*?** It is a thing that has no owner. The footnote gives abandonment and never having been appropriated as reasons, plus non-susceptibility to private ownership in Roman law.
+
+**2. Why were the lands not *res nullius*?** They still had an owner. Because the quitclaims had no effect, ownership of the share never left Helen.
+
+**3. Does a void transfer leave property ownerless?** No. The property remains with, or reverts to, the previous owner.
+
+**4. How does this relate to occupation?** Under Art. 713 of the Civil Code, things appropriable by nature that have no owner may be acquired by occupation. Art. 714 provides that ownership of land cannot be acquired this way. *Guzman* does not discuss these articles.
+
+**5. Could Helen own land as an alien?** Yes, in this case, because she acquired it by hereditary succession.
+
+**6. Bar exam approach:**
+- Ask first whether there is still a person with title.
+- If a transfer or repudiation is void, the original owner keeps the property.
+- It is therefore not *res nullius*, and there is no basis for escheat on that ground.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/59600).*
