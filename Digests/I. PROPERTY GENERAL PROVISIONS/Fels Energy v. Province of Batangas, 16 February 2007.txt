@@ -1,0 +1,49 @@
+### Facts
+NPC leased, for five years, diesel engine power barges moored at Balayan Bay in Calaca, Batangas, from Polar, which later assigned its rights to FELS. Under their agreement, the supplier owned the barges and would operate them to convert NPC's fuel into electricity, while NPC would pay all real estate taxes on them.
+
+The Provincial Assessor assessed the barges as real property. FELS and NPC contend that the barges, being floating and movable, are personal property and not subject to real property tax.
+
+### Issue
+Are floating power barges moored at a bay immovable or real property, and thus subject to real property tax?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> As found by the appellate court, the CBAA and LBAA[,] power barges are real property and are thus subject to real property tax.
+
+> In *Consolidated Edison Company of New York, Inc., et al. v. The City of New York, et al.*, a power company brought an action to review property tax assessment. On the city's motion to dismiss, the Supreme Court of New York held that the barges on which were mounted gas turbine power plants designated to generate electrical power, the fuel oil barges which supplied fuel oil to the power plant barges, and the accessory equipment mounted on the barges were subject to real property taxation.
+
+> Moreover, Article 415 (9) of the New Civil Code provides that "[d]ocks and structures which, though floating, are intended by their nature and object to remain at a fixed place on a river, lake, or coast" are considered immovable property. Thus, power barges are categorized as immovable property by destination, being in the nature of machinery and other implements intended by the owner for an industry or work which may be carried on in a building or on a piece of land and which tend directly to meet the needs of said industry or work.
+
+### Legal Basis
+- **Civil Code, Art. 415(9):** "Docks and structures which, though floating, are intended by their nature and object to remain at a fixed place on a river, lake, or coast"
+- **Foreign case cited:** *Consolidated Edison Co. of New York v. City of New York*, on the taxability of power plant barges as real property
+- **Doctrine on assessments:** "Tax assessments by tax examiners are presumed correct and made in good faith, with the taxpayer having the burden of proving otherwise."
+
+### Ratio Decidendi
+> Thus, power barges are categorized as immovable property by destination, being in the nature of machinery and other implements intended by the owner for an industry or work which may be carried on in a building or on a piece of land and which tend directly to meet the needs of said industry or work.
+
+### Fallo
+> WHEREFORE, the Petitions are DENIED and the assailed Decisions and Resolutions AFFIRMED.
+>
+> SO ORDERED.
+
+**Note on the disposition:** The SC held that the appeal to the LBAA was filed out of time, and that res judicata and forum shopping were present. It discussed the nature of the barges even though it said this was no longer necessary.
+
+### Review Notes: Immovable or Real Property
+These are study notes, not the Court's words.
+
+**1. Why is a floating barge immovable?** Mobility alone does not make it personal property. Under Art. 415(9), a floating structure is immovable if its nature and object show that it is meant to stay at a fixed place on a river, lake or coast.
+
+**2. What should you look for in a bar problem?**
+- There is a dock or structure, even a floating one.
+- It is intended by its nature and object to remain at a fixed place.
+- That place is on a river, lake or coast.
+
+**3. Why does the ruling also mention machinery?** The Court cited paragraph 9 but described the barges using language that resembles Art. 415(5) on machinery for an industry. In an answer, lead with Art. 415(9), then add that the barges served the industry of power generation.
+
+**4. Did NPC's use make the barges tax-exempt?** No. This is outside the main issue but often tested with it. FELS, a private entity, owned and operated the barges, so it could not claim the exemption for machinery actually, directly and exclusively used by a government corporation. NPC's promise to pay the taxes did not bind the Province.
+
+**5. How does it compare with *Capitol Wireless*?** *FELS* relies on Art. 415(9) for floating structures. *Capitol Wireless* classed submarine cables as machinery under Art. 415(5) and also referred to waters under Art. 415(8).
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/41190). I added the bracketed comma in the first quotation to make it readable.*
