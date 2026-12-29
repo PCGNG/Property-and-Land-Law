@@ -1,0 +1,71 @@
+### Facts
+Dominic, then a minor, held a free patent title issued in May 1995 over 18,280 square meters of land in Isabela. In 1997, his father sued to recover possession from Cullado, who had allegedly been squatting there since 1977.
+
+Cullado, later substituted by his heirs, claimed open and continuous possession and alleged fraud in obtaining the title. He raised these as defenses and sought reconveyance. The RTC ordered Dominic to reconvey the land, and the CA reversed.
+
+### Issue
+In an *accion publiciana* filed by a registered owner, may the court resolve the occupants' claim of ownership and order reconveyance of the land to them?
+
+### Ruling
+**Ownership may be resolved only provisionally, to determine the better right of possession. Reconveyance cannot be ordered.** In the SC's words:
+
+On the actions to recover:
+
+> [T]he three usual actions to recover possession of real property are:
+> 1. *Accion interdictal* or a summary ejectment proceeding, which may be either for forcible entry (*detentacion*) or unlawful detainer (*desahucio*), for the recovery of physical or material possession (*possession de facto*) where the dispossession has not lasted for more than one year, and should be brought in the proper inferior court;
+> 2. *Accion publiciana* or the plenary action to recover the better right of possession (*possession de jure*), which should be brought in the proper inferior court or Regional Trial Court (depending upon the value of the property) when the dispossession has lasted for more than one year (or for less than a year in cases other than those mentioned in Rule 70 of the Rules of Court); and
+> 3. *Accion reivindicatoria* or *accion de reivindicacion* or reivindicatory action, which is an action for recovery of ownership which must be brought in the proper inferior court or Regional Trial Court (depending upon the value of the property).
+
+On the outcome:
+
+> Dominic has a better right of possession because his right is based on ownership recognized by OCT P-61499 registered and titled under his name.
+
+> While the RTC could have resolved the issue of ownership provisionally to determine the "better right of possession," which is allowed in an *accion publiciana*, it was without any power or jurisdiction to order the reconveyance of the land in dispute because that can be done only upon a definitive ruling on the said issue — something that cannot be done in an *accion publiciana*.
+
+### Legal Basis
+- **Civil Code, Art. 428, par. 2:** "The owner has also a right of action against the holder and possessor of the thing in order to recover it."
+- **Civil Code, Art. 434:** "In an action to recover, the property must be identified, and the plaintiff must rely on the strength of his title and not on the weakness of the defendant's claim."
+- **Civil Code, Art. 555:** loss of possession
+- **P.D. No. 1529, Secs. 32, 47, 48 and 103:** incontrovertibility, no prescription against registered land, no collateral attack, and patent titles
+- **Jurisprudence:** *Supapo v. De Jesus* and *Catindig v. Vda. de Meneses*
+
+### Ratio Decidendi
+> [I]n an *accion publiciana*, the defense of ownership (i.e., that the defendant, and not the plaintiff, is the rightful owner) will not trigger a collateral attack on the plaintiffs Torrens or certificate of title because the resolution of the issue of ownership is done only to determine the issue of possession.
+
+### Fallo
+> WHEREFORE, the Petition is hereby DENIED for lack of merit. The Court of Appeals Decision dated December 6, 2013 and Resolution dated May 27, 2014 in CA-G.R. SP No. 121737 are hereby AFFIRMED. The petitioners, the heirs of Alfredo Cullado, and all persons claiming under them are ORDERED to vacate and surrender the land covered by Original Certificate of Title No. P-61499 to its registered owner, respondent Dominic V. Gutierrez.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What are the attributes of ownership listed in the decision?**
+
+| Right | Meaning |
+|---|---|
+| *Jus possidendi* | Possess |
+| *Jus utendi* | Use and enjoy |
+| *Jus fruendi* | Receive the fruits |
+| *Jus accessionis* | Accessories |
+| *Jus abutendi* | Consume by use |
+| *Jus disponendi* | Dispose or alienate |
+| *Jus vindicandi* | Recover |
+
+**2. Which right supports recovery?** *Jus vindicandi*, under Art. 428, par. 2.
+
+**3. Is the finding on ownership final?** No. In an *accion publiciana*, it does not bar a separate action on ownership.
+
+**4. How should the occupants have sought reconveyance?** Not as a mere defense. The decision says it could only be a permissive counterclaim with docket fees paid, or be pursued in a proper direct action.
+
+**5. Can long possession defeat registered title?** No. Registered land is not acquired by prescription. The evidence also did not show that the land was already private when Cullado's possession began.
+
+**6. What remains open to a defrauded party?** After one year from the decree, an action for reconveyance, or damages if an innocent purchaser for value has acquired the land. The State may also seek reversion. These remain subject to their own requirements and defenses.
+
+**7. Bar exam approach:**
+- Identify how long the owner has been dispossessed.
+- Determine whether possession or ownership is sought.
+- Test the title for collateral attack.
+- Check identity of the property under Art. 434.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65566).*
