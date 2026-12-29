@@ -1,0 +1,75 @@
+### Facts
+In 1972, NIA bulldozed about ten hectares of the Diaz estate's riceland to build irrigation canals, without expropriation or payment. The canals occupied 22,073 square meters, while the surrounding 74,582 square meters were left unproductive for several years but later recovered.
+
+Negotiations for a sale of the canal sites did not push through. In 1993, the estate's administrator sued for just compensation and damages, alternatively seeking the return of the property. NIA pleaded laches.
+
+### Issue
+May an owner whose land was taken without expropriation still recover possession of the portion not actually devoted to public use, and compensation for the portion that is?
+
+### Ruling
+**Yes.** In the SC's words:
+
+On the owner's remedies:
+
+> The owner may recover his property if its return is feasible, or, if it is not, the aggrieved owner may demand payment of just compensation for the land taken.
+
+On delay:
+
+> [W]here private property is taken by the Government for public use without first acquiring title thereto either through expropriation or negotiated sale, the owner's action to recover the land or the value thereof **does not prescribe**.
+
+> The principle of laches finds no application in the present case.
+
+On the surrounding land:
+
+> In this case, the return to respondent of a substantial portion of his Property, specifically, the 74,582 square meters surrounding the Canal Sites, is indeed feasible.
+
+On the canal sites:
+
+> Just compensation for the Canal Sites must thus be computed as of the time of taking.
+
+### Legal Basis
+- **Constitution:** private property shall not be taken for public use without just compensation
+- **R.A. No. 3601, as amended by P.D. No. 552, Sec. 2(e):** NIA's power of eminent domain and the required procedure
+- **Civil Code, Arts. 2224 and 2229:** temperate and exemplary damages
+- **Jurisprudence:** *NPC v. Campos*, *Ansaldo v. Tantuico*, *Amigable v. Cuenca* and *NPC v. CA*
+
+### Ratio Decidendi
+> The owner may recover his property if its return is feasible, or, if it is not, the aggrieved owner may demand payment of just compensation for the land taken.
+
+### Fallo
+> WHEREFORE, we AFFIRM the Decision of 26 January 2001 of the Court of Appeals in CA-G.R. CV No. 57493 with the following MODIFICATIONS:
+>
+> 1. The National Irrigation Authority shall immediately return possession and control of the 74,582 square meter portion of the Property surrounding, but not occupied by, the irrigation canals to the Estate of the late Manuel Diaz, represented by its Administrator, respondent Francisco Diaz;
+>
+> 2. We reduce the award of ₱4 Million and instead order the National Irrigation Authority to pay the Estate of Manuel Diaz, through respondent Administrator, ₱30,681.47 or ₱1.39 per square meter as just compensation for the 15,677, 1,897 and 4,499 square meter portions of the Property occupied by the irrigation canals, as well as legal interest of 12% *per annum* on the amount adjudged from 1972 until fully paid. The National Irrigation Authority shall further pay respondent temperate and exemplary damages of ₱150,000 and ₱250,000, respectively, and costs of suit; and
+>
+> 3. Upon receipt of full payment, the Estate of Manuel Diaz shall convey the 22,073 square meter portion of the Property occupied by the irrigation canals to the National Irrigation Authority.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What rights of the owner were protected?** The right to recover possession (Art. 428, Civil Code) and the right not to be deprived of property without just compensation (Art. 435 and the Constitution). The decision relies on the constitutional guarantee.
+
+**2. What are the remedies for a taking without expropriation?**
+
+| Situation | Remedy | Result here |
+|---|---|---|
+| Return is feasible | Recover possession | 74,582 sq. m. returned |
+| Return is not feasible | Just compensation | Paid for the canal sites |
+| Abuse by the taker | Damages | Temperate and exemplary damages |
+
+**3. Does long delay bar the claim?** Not here. The owner had pursued it, and NIA had contributed to the delay.
+
+**4. When is compensation valued?** At the time of taking, which was 1972.
+
+**5. Is 12% still the rate?** It was the rate applied in this decision. For current problems, legal interest has generally been 6% per year since July 2013.
+
+**6. Bar exam approach:**
+- Determine whether there was a taking.
+- Check whether expropriation was filed.
+- Separate the portion still needed for public use from the rest.
+- Grant compensation for the first and return of the second, if feasible.
+
+*Source: [ChanRobles copy of the decision](https://www.chanrobles.com/scdecisions/jurisprudence2005/mar2005/147245.php).*
