@@ -1,0 +1,58 @@
+### Facts
+The Lauroras possessed land in Carmona, Cavite, where Pedro had planted trees. Sterling and S.P. Properties bulldozed the trees and plants and, using armed men and intimidation, forcibly ejected them. The Lauroras sued for forcible entry.
+
+Sterling and S.P. Properties claim ownership, asserting that the Lauroras had long ago sold the land to a buyer from whose successors the title passed to S.P. Properties.
+
+### Issue
+May persons claiming ownership forcibly eject one in prior physical possession, and may that possessor recover possession even from the owners?
+
+### Ruling
+**Owners may not use force, and the prior possessor may recover.** In the SC's words:
+
+> The only issue in forcible entry cases is the physical or material possession of real property -- possession *de facto*, not possession *de jure*. Only prior physical possession, not title, is the issue.
+
+> Notwithstanding the actual condition of the title to the property, a person in possession cannot be ejected by force, violence or terror -- not even by the owners. If such illegal manner of ejectment is employed, as it was in the present case, the party who proves prior possession -- in this case, petitioners -- can recover possession even from the owners themselves.
+
+> Verily, even if petitioners were mere usurpers of the land owned by respondents, still they are entitled to remain on it until they are lawfully ejected therefrom. Under appropriate circumstances, respondents may file, other than an ejectment suit, an *accion publiciana* -- a plenary action intended to recover the better right to possess; or an *accion reivindicatoria* -- an action to recover ownership of real property.
+
+### Legal Basis
+- **Rules of Court, Rule 70, Sec. 16:** ownership is resolved only to determine possession
+- **Doctrine:** prior physical possession controls in forcible entry
+- **Jurisprudence cited:** *Muñoz v. Court of Appeals*, *German Management v. Court of Appeals* and *Gener v. De Leon*, among others
+
+The SC's own ruling cites no Civil Code article.
+
+### Ratio Decidendi
+> The owners of a property have no authority to use force and violence to eject alleged usurpers who were in prior physical possession of it. They must file the appropriate action in court and should not take the law into their own hands.
+
+### Fallo
+> WHEREFORE, the Petition is GRANTED and the assailed Decision REVERSED and SET ASIDE. No costs.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. Does ownership include a right to take back property by force?** No. The owner's right to recover must be enforced through the proper action.
+
+**2. How does this relate to Art. 429?** Self-help allows reasonable force to repel or prevent an unlawful invasion. It does not justify ousting someone already in possession. The decision itself does not cite this article.
+
+**3. Related provision:** Art. 536 of the Civil Code says possession may not be acquired through force or intimidation while there is a possessor who objects. The decision does not cite it either.
+
+**4. What are the remedies?**
+
+| Who | Remedy | Issue |
+|---|---|---|
+| Person forcibly ousted | Forcible entry, within one year | Prior physical possession |
+| Owner claiming a better right to possess | *Accion publiciana* | Better right to possess |
+| Owner claiming title | *Accion reivindicatoria* | Ownership and possession |
+
+**5. Did the SC decide who owns the land?** No. Ownership was not intertwined with the question of prior possession.
+
+**6. Bar exam approach:**
+- Identify who had prior physical possession.
+- Check for force, intimidation, threat, strategy or stealth.
+- Disregard title unless it is needed to settle possession.
+- State that even an owner must go to court.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/48070).*
