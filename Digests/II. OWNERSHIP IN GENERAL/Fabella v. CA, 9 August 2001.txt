@@ -1,0 +1,63 @@
+### Facts
+The heirs of Anastacio Fabela sued the heirs of Roque Neri, Sr. for reconveyance of a 48,121-square-meter Lot 868. The Fabelas claim that their predecessors had entrusted the land to a Neri for 14 years under a 1924 *Escritura de Transaccion*, after which it was to be returned.
+
+The original document was not presented, and the Fabelas did not prove the lot's boundaries or connect it with the land described. Lot 868 was surveyed in Roque's name, and he declared it for taxation. The Neris were declared in default.
+
+### Issue
+May claimants recover ownership of land without sufficiently proving their title and the identity of the property, even if the defendants are in default?
+
+### Ruling
+**No.** In the SC's words:
+
+> The invariable applicable rule is to the effect that in order to maintain an action for recovery of ownership, the person who claims that he has a better right to the property must prove not only his ownership of the property claimed but also the identity thereof. The party who desires to recover must fix the identity of the land claimed by describing the location, area and boundaries thereof.
+
+> What really defines a piece of land is not the area mentioned in its description, but the boundaries therein laid down, as enclosing the land and indicating its limits.
+
+> He must rely on the strength of his own evidence and not upon the weakness of that of his opponent.
+
+On tax declarations:
+
+> Although a tax declaration is not considered as conclusive proof of ownership the same is admissible in evidence to show the nature of the possession of the claimant of the property for which taxes have been paid.
+
+On default:
+
+> The judgment of default against defendants who have not appeared or filed their answers does not imply a waiver of all their rights, except their right to be heard and to present evidence to support their allegations.
+
+### Legal Basis
+- **Civil Code, Art. 434:** identity of the property and strength of the plaintiff's title (applied by the CA, whose conclusion the SC upheld)
+- **Rules of Court, Rule 18, Sec. 1 (old Rules):** default does not dispense with proof
+- **Jurisprudence:** *Javier v. CA*, *Beo v. CA*, *Vda. de Tan v. IAC* and *Del Valle v. Mercado*
+
+### Ratio Decidendi
+> [I]n order to maintain an action for recovery of ownership, the person who claims that he has a better right to the property must prove not only his ownership of the property claimed but also the identity thereof.
+
+### Fallo
+> WHEREFORE, the petition is DENIED and the decision of the respondent Court of Appeals is AFFIRMED.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What action is involved?** An action to recover ownership (*accion reivindicatoria*), pleaded here as reconveyance.
+
+**2. What must the claimant prove under Art. 434?**
+
+| Requirement | How shown | Failure here |
+|---|---|---|
+| Identity of the land | Location, area and boundaries | Boundaries were not established |
+| Title or ownership | Competent evidence on the claimant's own strength | The *Escritura* did not suffice |
+
+**3. Does the defendant's default guarantee victory?** No. The claimant must still prove the case.
+
+**4. Are tax declarations proof of ownership?** They are not conclusive, but they help show the nature of possession.
+
+**5. How do the other actions differ?** Forcible entry and unlawful detainer decide physical possession. *Accion publiciana* decides the better right to possess. *Accion reivindicatoria* seeks ownership with possession.
+
+**6. Bar exam approach:**
+- Identify the action.
+- Check identity of the property first.
+- Then test the plaintiff's title.
+- Do not award the land merely because the defendant's evidence is weak or absent.
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/cralaw/2001augustdecisions.php?id=776).*
