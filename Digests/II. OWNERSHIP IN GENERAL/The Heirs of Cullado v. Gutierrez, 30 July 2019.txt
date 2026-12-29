@@ -1,0 +1,77 @@
+### Facts
+A free patent title was issued in May 1995 over 18,280 square meters of land in Isabela in the name of Dominic, then a minor. In 1997, his father sued on his behalf to recover possession from Cullado, who had allegedly been squatting there since 1977.
+
+Cullado, later substituted by his heirs, claimed open, adverse and continuous possession, alleged that the title was fraudulently obtained, and sought reconveyance by way of defense. The RTC dismissed the complaint and ordered Dominic to reconvey the land. The CA reversed.
+
+### Issue
+As between a registered owner and long-time occupants claiming ownership, who has the better right to possess the land, and may reconveyance be ordered in an *accion publiciana*?
+
+### Ruling
+**Dominic has the better right to possess, and reconveyance cannot be ordered in that action.** In the SC's words:
+
+On the bundle of rights:
+
+> In an *accion reivindicatoria*, the cause of action of the plaintiff is to recover possession by virtue of his ownership of the land subject of the dispute. This follows that universe of rights conferred to the owner of property, or more commonly known as the attributes of ownership. In classical Roman law terms, they are:
+> - *Jus possidendi* or the right to possess;
+> - *Jus utendi* or the right to use and enjoy;
+> - *Jus fruendi* or the right to the fruits;
+> - *Jus accessionis* or right to accessories;
+> - *Jus abutendi* or the right to consume the thing by its use;
+> - *Jus disponendi* or the right to dispose or alienate; and
+> - *Jus vindicandi* or the right to vindicate or recover.
+
+On the better right of possession:
+
+> Applying *Supapo* and *Catindig*, Dominic has a better right of possession because his right is based on ownership recognized by OCT P-61499 registered and titled under his name. The age-old rule that the person who has a Torrens title over the land is entitled to possession thereof squarely applies in his favor.
+
+On reconveyance:
+
+> While the RTC could have resolved the issue of ownership provisionally to determine the "better right of possession," which is allowed in an *accion publiciana*, it was without any power or jurisdiction to order the reconveyance of the land in dispute because that can be done only upon a definitive ruling on the said issue — something that cannot be done in an *accion publiciana*.
+
+### Legal Basis
+- **Civil Code, Art. 428, par. 2:** "The owner has also a right of action against the holder and possessor of the thing in order to recover it."
+- **Civil Code, Art. 434:** the property must be identified, and the plaintiff relies on the strength of his own title
+- **Civil Code, Art. 555:** loss of possession
+- **P.D. No. 1529, Secs. 32, 47, 48 and 103:** incontrovertibility of title, no prescription against registered land, no collateral attack, and titles from patents
+- **Jurisprudence:** *Supapo v. De Jesus* and *Catindig v. Vda. de Meneses*
+
+### Ratio Decidendi
+> [I]n an *accion publiciana*, the defense of ownership (i.e., that the defendant, and not the plaintiff, is the rightful owner) will not trigger a collateral attack on the plaintiffs Torrens or certificate of title because the resolution of the issue of ownership is done only to determine the issue of possession.
+
+### Fallo
+> WHEREFORE, the Petition is hereby DENIED for lack of merit. The Court of Appeals Decision dated December 6, 2013 and Resolution dated May 27, 2014 in CA-G.R. SP No. 121737 are hereby AFFIRMED. The petitioners, the heirs of Alfredo Cullado, and all persons claiming under them are ORDERED to vacate and surrender the land covered by Original Certificate of Title No. P-61499 to its registered owner, respondent Dominic V. Gutierrez.
+>
+> SO ORDERED.
+
+**Important limit:** The ruling on ownership is provisional and does not bar a separate action to determine ownership.
+
+### Review Notes: Ownership and Art. 429
+These are study notes, not the Court's words.
+
+**1. What is ownership?** It is the independent and general right to control a thing, to enjoy and dispose of it, subject only to limits set by law or the rights of others. See Arts. 427 and 428.
+
+**2. What does Art. 429 provide?**
+
+> The owner or lawful possessor of a thing has the right to exclude any person from the enjoyment and disposal thereof. For this purpose, he may use such force as may be reasonably necessary to repel or prevent an actual or threatened unlawful physical invasion or usurpation of his property.
+
+**3. What are the elements of self-help?**
+- The person using it is the owner or lawful possessor.
+- There is an actual or threatened unlawful physical invasion or usurpation.
+- The force used is reasonably necessary.
+- The force is used to repel or prevent the invasion.
+
+**4. Could Dominic have forced Cullado out under Art. 429?** No. The occupation had long been established. Once possession is lost and self-help is no longer timely, the remedy is in court.
+
+**5. What are the three court remedies?**
+
+| Action | Issue |
+|---|---|
+| Forcible entry or unlawful detainer | Physical possession, within one year |
+| *Accion publiciana* | Better right to possess |
+| *Accion reivindicatoria* | Ownership, with possession |
+
+**6. Does a Torrens title create ownership?** No. The decision states that registration is evidence of title, not a mode of acquiring ownership.
+
+**7. Bar exam approach:** Name the owner's right invoked, choose the correct action, and state that registered land cannot be acquired by prescription.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65566).*
