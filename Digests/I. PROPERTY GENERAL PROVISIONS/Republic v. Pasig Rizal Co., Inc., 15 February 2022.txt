@@ -1,0 +1,111 @@
+## I. Facts
+
+Manuel had a 944-sq. m. lot in Pasig City surveyed in 1958. The survey plan was approved, and the lot was declared in his name for tax purposes. After his death, his wife Esperanza and their children transferred their beneficial ownership to their family corporation, PRCI, which then paid the realty taxes.
+
+In 2010, PRCI applied with the RTC for original registration of title, claiming open, continuous, exclusive, and notorious possession for more than 50 years. To show that the lot was alienable and disposable, it presented DENR certifications.
+
+Rep did not controvert PRCI's possession since 1956. It argued, however, that land classified as alienable and disposable remains property of public dominion, and cannot be acquired by prescription, unless the State expressly declares that it is no longer intended for public service or the development of national wealth. It also argued that the certifications were insufficient proof of classification.
+
+While the case was pending before the SC, R.A. No. 11573 took effect on September 1, 2021.
+
+## II. Issue
+
+Does agricultural land of the public domain, once classified as alienable and disposable, become patrimonial property of the State that may be acquired as private property, without a further express declaration that it is no longer intended for public use, public service, or the development of national wealth?
+
+## III. Ruling
+
+**YES, where the land had no prior State use.** PRCI's title, however, was not yet confirmed, because the land's classification still had to be properly proven.
+
+*The passages below are verbatim from the Decision, with footnote numbers omitted.*
+
+**On patrimonial property as private in nature:**
+> "Being private in nature, patrimonial property is subject to alienation and disposition in the same way as properties owned by private individuals, and may thus be subject to prescription and be the object of ordinary contracts or agreements."
+
+**On what constitutes private property:**
+> "The provisions governing prescription only permit the acquisition of private unregistered lands. As previously noted, lands of private ownership may either be lands owned by private persons, or, pursuant to Article 425 of the Civil Code, patrimonial property of the State, provinces, cities, or municipalities, owned by them in their private capacity."
+
+**On the effect of classification:**
+> "In effect, the classification of agricultural land as alienable and disposable serves as unequivocal proof of the withdrawal by the State of the said land from the public dominion, and its "conversion" to patrimonial property. The clear intention of such conversion is to open the land to private acquisition or ownership."
+
+**On the burden of proof:**
+> "For while the burden to prove that the land subject of the application is alienable and disposable is placed on the applicant, the burden to prove that such land is retained for public service or for the development of the national wealth, notwithstanding its previous classification as alienable and disposable, rests, as it should, with the State."
+
+**On property previously used by the State:**
+> "However, and to be clear, where the property subject of the application had been previously utilized by the State for some public purpose, proof of conversion requires the establishment of a positive fact — the abandonment by the State of its use and the consequent withdrawal of the property from the public dominion."
+
+**On the effect of R.A. No. 11573:**
+> "The final proviso thus clarifies that for purposes of confirmation of title under PD 1529, no further "express government manifestation that said land constitutes patrimonial property, or is 'no longer retained' by the State for public use, public service, or the development of national wealth" shall henceforth be required."
+
+## IV. Legal Bases
+
+**Civil Code**
+> "ART. 420. The following things are property of public dominion:
+> (1) Those intended for public use, such as roads, canals, rivers, torrents, ports and bridges constructed by the State, banks, shores, roadsteads, and others of similar character;
+> (2) Those which belong to the State, without being for public use, and are intended for some public service or for the development of the national wealth."
+
+> "ART. 421. All other property of the State, which is not of the character stated in the preceding article, is patrimonial property."
+
+> "ART. 422. Property of public dominion, when no longer intended for public use or for public service, shall form part of the patrimonial property of the State."
+
+> "ART. 425. Property of private ownership, besides the patrimonial property of the State, provinces, cities, and municipalities, consists of all property belonging to private persons, either individually or collectively."
+
+- **Art. 1113:** Property of the State or its subdivisions that is not patrimonial cannot be acquired by prescription.
+- **Art. 1118:** Possession for prescription must be in the concept of owner, public, peaceful, and uninterrupted.
+
+**Other provisions**
+- **Art. XII, Sec. 3, 1987 Constitution:** Only agricultural lands of the public domain may be alienable.
+- **Sec. 14, P.D. No. 1529, as amended by Sec. 6, R.A. No. 11573:** This governs who may apply for original registration.
+- **Sec. 7, R.A. No. 11573:** This governs proof that land is alienable and disposable.
+
+## V. Ratio Decidendi
+
+1. Classifying agricultural land as alienable and disposable converts it from public dominion into patrimonial property, placing it within the commerce of man.
+
+2. Where the State never used the land for a public purpose, there is nothing for it to abandon, so requiring a separate law or proclamation of abandonment would be unreasonable.
+
+3. Where there was prior State use, abandonment must be shown by an express government manifestation and cannot be inferred from mere non-use.
+
+4. R.A. No. 11573 is curative and applies retroactively to registration applications pending on September 1, 2021. It requires possession for at least 20 years immediately before filing.
+
+5. PRCI's possession since 1956 was uncontroverted, but its DENR certifications did not meet the new standard of proof. Hence the remand.
+
+## VI. Fallo
+
+> "WHEREFORE, premises considered, the petition for review on certiorari filed by the Republic of the Philippines is DENIED in part.
+>
+> The February 25, 2014 Decision and June 27, 2014 Resolution respectively rendered by the Court of Appeals First Division and Special First Division in CA-G.R. CV. No. 98531 are AFFIRMED insofar as it holds that Pasig Rizal Co., Inc., by itself and through its predecessors in interest, has been in open, continuous, exclusive, and notorious possession and occupation of the Subject Property since 1956.
+>
+> The case is REMANDED to the Court of Appeals for reception of evidence on the Subject Property's land classification status based on the parameters set forth in Section 7 of Republic Act No. 11573. Thereafter, the Court of Appeals is directed to resolve the present case in accordance with this Decision with due and deliberate dispatch.
+>
+> SO ORDERED."
+
+## VII. Review Notes on Private Property
+
+**1. What is private property?**
+Under Art. 425, it covers (a) property of private persons, held individually or collectively, and (b) patrimonial property of the State and its political subdivisions. Private ownership therefore does not mean ownership by private persons only.
+
+**2. How does it differ from public dominion?**
+
+| Point | Public dominion | Patrimonial property | Property of private persons |
+|---|---|---|---|
+| Holder | State, in its public capacity | State, in its private capacity | Private persons |
+| Purpose | Public use, public service, national wealth | Economic ends | Private use |
+| Commerce of man | Outside | Within | Within |
+| Prescription | Not allowed | Allowed | Allowed, but not against Torrens-registered title |
+
+**3. What are the two kinds of patrimonial property?**
+- **By nature (Art. 421):** It is not property of public dominion based on the State's current or intended use.
+- **By conversion (Art. 422):** It was formerly of public dominion but is no longer used or intended for that purpose.
+
+**4. Does classification as alienable and disposable make the occupant the owner?**
+No. It makes the land patrimonial and open to private acquisition. The claimant must still acquire it through a mode recognized by law and prove the requirements. This is a likely bar trap.
+
+**5. Is "public domain" the same as "public dominion"?**
+No. Public domain under the Constitution is broader and includes both public dominion and patrimonial property of the State.
+
+**6. Is all land presumed to belong to the State?**
+Under the Regalian doctrine, land not clearly under private ownership is presumed part of the public domain. The recognized exception is native title, held under a claim of private ownership since time immemorial.
+
+**Bar-answer formula:** Alienable and disposable classification → patrimonial property → within the commerce of man → susceptible to private acquisition → applicant proves the required possession and classification → confirmation of title.
+
+**Source:** [SC E-Library, G.R. No. 213207](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68138)
