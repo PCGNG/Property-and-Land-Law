@@ -1,0 +1,54 @@
+### Facts
+The government expropriated Gopuco's 995-square-meter lot for the expansion of Lahug Airport in Cebu. The judgment became final without any express condition of return, and title passed to the Republic and later to MCIAA.
+
+After Mactan International Airport opened and Lahug Airport was closed, Gopuco sued to recover ownership. He contends that the public purpose had ceased and that he had been assured of repurchase, but he proved no such agreement.
+
+### Issue
+May a former owner recover expropriated land once the public use for which it was taken is abandoned, when the government acquired it in fee simple without condition?
+
+### Ruling
+**No.** In the SC's words, quoting *Fery v. Municipality of Cabanatuan*:
+
+> When land has been acquired for public use in fee simple, unconditionally, either by the exercise of eminent domain or by purchase, the former owner retains no rights in the land, and the public use may be abandoned or the land may be devoted to a different use, without any impairment of the estate or title acquired, or any reversion to the former owner.
+
+And on this case:
+
+> We have also already held that the terms of that judgment granted title in fee simple to the Republic of the Philippines. Therefore, pursuant to our ruling in *Fery*, as recently cited in *Reyes v. National Housing Authority*, no rights to Lot No. 72, either express or implied, have been retained by the herein respondent.
+
+### Legal Basis
+- **Constitution, Art. III, Sec. 9:** just compensation
+- **Jurisprudence:** *Fery v. Municipality of Cabanatuan*, *MCIAA v. Court of Appeals* (2000) and *Reyes v. NHA*
+- **Distinguished:** *Heirs of Moreno v. MCIAA*, where a right of repurchase had been proven
+
+### Ratio Decidendi
+> When land has been acquired for public use in fee simple, unconditionally . . . the former owner retains no rights in the land.
+
+### Fallo
+> WHEREFORE, the petition is GRANTED. The Decision of the Court of Appeals in CA-G.R. SP No. 49898 dated 28 February 2001, and its Resolution of 22 May 2003 are hereby REVERSED and SET ASIDE. The Decision of RTC-Branch X of Cebu dated 20 May 1994 in Civil Case No. CEB-11914 is REINSTATED with the modification that the award of exemplary damages, litigation expenses and costs are DELETED.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What action did Gopuco file?** An action to recover ownership, in effect seeking reconveyance.
+
+**2. Why did it fail?** *Jus vindicandi* belongs to an owner. The expropriation judgment had transferred full ownership, leaving him no right to enforce.
+
+**3. When may a former owner recover?**
+- The expropriation or sale was subject to a condition of return.
+- A right of repurchase is proven by competent evidence.
+
+**4. Caution on current doctrine:** *Vda. de Ouano v. Republic* (2011) ruled in favor of former Lahug lot owners seeking reconveyance. In a bar problem, do not apply *Gopuco* mechanically; check for assurances of return and for abandonment of the public purpose, and discuss the later ruling.
+
+**5. How does it compare with *Republic (NIA) v. CA*?**
+
+| Point | *NIA* | *Gopuco* |
+|---|---|---|
+| Expropriation proceedings | None filed | Completed with final judgment |
+| Compensation | Unpaid | Part of the adjudged process |
+| Recovery | Unused portion returned | Denied |
+
+**6. Bar exam approach:** Ask how the government acquired title, whether it was conditional, and whether a repurchase right is proven.
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/scdecisions/jurisprudence2005/jun2005/158563.php).*
