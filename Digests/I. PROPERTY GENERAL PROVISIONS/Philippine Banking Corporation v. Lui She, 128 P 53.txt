@@ -1,0 +1,47 @@
+### Facts
+Justina, an elderly and blind Filipino, owned land in Manila with no living relatives. Her long-time lessee and trusted friend was Wong, a Chinese national. She leased the property to him for 50 years, later extended to 99 years. She also gave him an option to buy, conditioned on his obtaining Philippine citizenship and later fixed at 50 years, during which she could not sell or encumber the land. Wong's application for naturalization was withdrawn, and an attempt to adopt him and his children was abandoned.
+
+Justina later sought to annul the contracts, among other grounds, as a circumvention of the constitutional ban on alien landownership. Both died during the case and were substituted by Philippine Banking Corporation and Lui She.
+
+### Issue
+May the owner of private land give an alien a long-term lease coupled with an option to buy that bars the owner from disposing of the land?
+
+### Ruling
+**No.** The contracts are void. In the SC's words:
+
+> Taken singly, the contracts show nothing that is necessarily illegal, but considered collectively, they reveal an insidious pattern to subvert by indirection what the Constitution directly prohibits. To be sure, a lease to an alien for a reasonable period is valid. So is an option giving an alien the right to buy real property on condition that he is granted Philippine citizenship.
+
+> But if an alien is given not only a lease of, but also an option to buy, a piece of land, by virtue of which the Filipino owner cannot sell or otherwise dispose of his property, this to last for 50 years, then it becomes clear that the arrangement is a virtual transfer of ownership whereby the owner divests himself in stages not only of the right to enjoy the land (*jus possidendi, jus utendi, jus fruendi* and *jus abutendi*) but also of the right to dispose of it (*jus disponendi*) — rights the sum total of which make up ownership.
+
+On recovery despite both parties' participation:
+
+> [A]rticle 1416 of the Civil Code provides, as an exception to the rule on *pari delicto*, that "When the agreement is not illegal *per se* but is merely prohibited, and the prohibition by law is designed for the protection of the plaintiff, he may, if public policy is thereby enhanced, recover what he has paid or delivered."
+
+### Legal Basis
+- **1935 Constitution, Art. XIII, Sec. 5:** ban on transferring private agricultural land, including residential land, to unqualified persons, except by hereditary succession
+- **Civil Code, Art. 1416:** exception to *pari delicto*
+- **Civil Code, Art. 1308:** the lessee's right to withdraw did not destroy mutuality
+- **Jurisprudence:** *Krivenko v. Register of Deeds*, 79 Phil. 461
+
+### Ratio Decidendi
+> [T]he arrangement is a virtual transfer of ownership whereby the owner divests himself in stages not only of the right to enjoy the land . . . but also of the right to dispose of it . . . rights the sum total of which make up ownership.
+
+### Fallo
+> ACCORDINGLY, the contracts in question (Plff Exhs. 3-7) are annulled and set aside; the land subject-matter of the contracts is ordered returned to the estate of Justina Santos as represented by the Philippine Banking Corporation; Wong Heng (as substituted by the defendant-appellant Lui She) is ordered to pay the Philippine Banking Corporation the sum of P56,564.35, with legal interest from the date of the filing of the amended complaint; and the amounts consigned in court by Wong Heng shall be applied to the payment of rental from November 15, 1959 until the premises shall have been vacated by his heirs. Costs against the defendant-appellant.
+
+### Review Notes: Private Property
+These are study notes, not the Court's words.
+
+**1. What is private property?** Under Art. 425 of the Civil Code, it is property belonging to private persons, individually or collectively, as well as the patrimonial property of the State and local governments.
+
+**2. What rights make up ownership?** The right to possess, use, enjoy the fruits, consume or abuse, and dispose. Arts. 427 and 428 are the present general provisions on ownership.
+
+**3. Is private property free from limits?** No. An owner's power to lease or grant options cannot be used to do what the Constitution forbids.
+
+**4. Why could the land be recovered despite *pari delicto*?** The prohibition protects Filipino landownership, and Art. 1416 allowed recovery to serve that policy.
+
+**5. What is the current constitutional counterpart?** Art. XII, Sec. 7 of the 1987 Constitution.
+
+**6. Caution on long leases today:** Legislation passed in 2025 (R.A. No. 12252) allows qualified foreign investors to lease private land for up to 99 years, subject to conditions. Check it before answering a problem on lease duration. A lease is still not ownership.
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/scdecisions/jurisprudence1967/sep1967/gr_l-17587_1967.php).*
