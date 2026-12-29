@@ -1,0 +1,60 @@
+### Facts
+Out of compassion, the spouses Manuel, owners of a titled 251-square-meter lot, allowed Del Rosario, whose house had been destroyed by a typhoon, to occupy it. They agreed that he could build a temporary shelter of light materials, but he built a concrete house without their consent.
+
+They later demanded that he vacate and, after barangay proceedings failed, sued for unlawful detainer. Del Rosario contends that the complaint did not allege the spouses' prior physical possession and that he is a builder in good faith.
+
+### Issues
+1. May owners recover possession through unlawful detainer from an occupant by tolerance without alleging prior physical possession?
+2. Is such an occupant a builder in good faith entitled to reimbursement?
+
+### Ruling
+**1. Yes.** In the SC's words:
+
+> Prior physical possession is not always a condition *sine qua non* in an ejectment case. We must distinguish the two kinds of ejectment, namely, forcible entry and unlawful detainer. In forcible entry, the plaintiff is deprived of physical possession of his land or building by means of force, intimidation, threat, strategy or stealth. In this light, he must allege and prove prior physical possession. In illegal detainer, the defendant unlawfully withholds possession after the expiration or termination of his right thereto under any contract, express or implied.
+
+> We have held in a number of cases that one whose stay is merely tolerated becomes a deforciant occupant the moment he is required to leave. He is bound by his implied promise, in the absence of a contract, that he will vacate upon demand.
+
+**2. No.**
+
+> Considering that he occupies the land by mere tolerance, he is aware that his occupation of the same may be terminated by respondents any time.
+
+### Legal Basis
+- **Civil Code, Art. 448:** invoked by Del Rosario and held inapplicable
+- **Jurisprudence:** *Benitez v. CA* and *Rodil Enterprises v. CA*, on prior possession; *Go v. CA* and *Pengson v. Ocampo*, on tolerance
+
+### Ratio Decidendi
+> [O]ne whose stay is merely tolerated becomes a deforciant occupant the moment he is required to leave.
+
+### Fallo
+> WHEREFORE, the petition is hereby DENIED. The assailed Decision of the Court of Appeals is AFFIRMED.
+>
+> SO ORDERED.
+
+**Note on the disposition:** The petition to the CA had been filed out of time, which was enough for dismissal. The SC discussed the merits on the assumption that the petition before it was sufficient.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What rights did the owners enforce?** The rights to possess and recover (Art. 428, Civil Code). Allowing someone to stay did not give up ownership.
+
+**2. What action applies?** Unlawful detainer, because possession was lawful at the start and became unlawful after demand.
+
+**3. How do the two ejectment actions differ?**
+
+| Point | Forcible entry | Unlawful detainer |
+|---|---|---|
+| Possession at the start | Unlawful | Lawful |
+| Prior physical possession of plaintiff | Must be alleged and proved | Not required |
+| One-year period counted from | Entry, or discovery in stealth cases | Last demand to vacate |
+
+**4. Why was there no builder's reimbursement?** He knew his stay could be ended at any time, so he could not claim good faith as one who believed he owned the land.
+
+**5. How does it fit with *Reyes v. Manalo*?** Tolerance was established here. In *Reyes*, it was not shown, so unlawful detainer failed.
+
+**6. Bar exam approach:**
+- Find out how possession began.
+- Confirm tolerance and a demand to vacate.
+- Check the one-year period.
+- Reject a builder-in-good-faith claim by one who knows the land belongs to another.
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/scdecisions/jurisprudence2004/jan2004/153652.php).*
