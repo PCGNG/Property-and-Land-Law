@@ -1,0 +1,70 @@
+### Facts
+Ayala sold a 1,188-square-meter lot in Salcedo Village subject to deed restrictions on building height (42 meters) and floor area. The lot passed to RBDC, whose purchase Ayala approved on condition that it comply.
+
+RBDC submitted to Ayala plans for a 5-storey building but secured a permit using a second set for a much taller one, and built the 27-storey Trafalgar Plaza. RBDC contends that the restrictions are unreasonable, form a contract of adhesion and can no longer be enforced because Ayala tolerated other violators.
+
+### Issue
+May deed restrictions limit a lot owner's right to build on his property, and be enforced despite claims of adhesion and estoppel?
+
+### Ruling
+**Yes.** In the SC's words:
+
+On the binding restriction:
+
+> Consequently, as a matter of contractual obligation, RBDC is bound to observe the deed restrictions which impose a building height of not more than 42 meters.
+
+> The fact that RBDC was later issued a building permit from the Makati City Engineer's Office for the construction of the "Trafalgar Plaza" is not a valid justification to disregard the stipulated contractual restriction of 42 meters.
+
+On estoppel:
+
+> Here, we find no admission, false representation or concealment that can be attributed to AYALA relied upon by RBDC.
+
+On adhesion:
+
+> A contract of adhesion in itself is not an invalid agreement.
+
+On the remedy:
+
+> Thus, we perforce instead rule that RBDC may only be held alternatively liable for substitute performance of its obligations - the payment of damages.
+
+### Legal Basis
+- **Deed Restrictions and the Consolidated and Revised Deed Restrictions**
+- **Civil Code, Art. 24:** court vigilance for a party at a disadvantage, held not applicable on these facts
+- **Doctrines of estoppel and contracts of adhesion:** *Ong Yiu v. CA* and *PhilAm General Insurance v. Sweet Lines*
+- **Civil Code, Art. 428:** invoked earlier by RBDC in its HLRB complaint, not the basis of the SC's ruling
+
+### Ratio Decidendi
+> [A]s a matter of contractual obligation, RBDC is bound to observe the deed restrictions.
+
+### Fallo
+> WHEREFORE, premises considered, the assailed Decision of the Court of Appeals dated February 27, 1996, in CA-G.R. CV No. 46488, and its Resolution dated October 7, 1996 are hereby REVERSED and SET ASIDE, and in lieu thereof, judgment is hereby rendered finding that:
+>
+> (1) The Deed Restrictions are valid and petitioner AYALA is not estopped from enforcing them against lot owners who have not yet adopted the Consolidated and Revised Deed Restrictions;
+>
+> (2) Having admitted that the Consolidated and Revised Deed Restrictions are the applicable Deed Restrictions to Ray Burton Development Corporation's Trafalgar Plaza, RBDC should be, and is, bound by the same;
+>
+> (3) Considering that Ray Burton Development Corporation's Trafalgar Plaza exceeds the floor area limits of the Deed Restrictions, RBDC is hereby ordered to pay development charges as computed under the provisions of the Consolidated and Revised Deed Restrictions currently in force.
+>
+> (4) Ray Burton Development Corporation is further ordered to pay AYALA exemplary damages in the amount of P2,500,000.00, attorney's fees in the amount of P250,000.00, and the costs of suit.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Limitations of Ownership
+These are study notes, not the Court's words.
+
+**1. What limited RBDC's ownership?** Contractual deed restrictions that it accepted when it bought the lot.
+
+**2. Does a building permit override them?** No. Government approval does not release an owner from a contractual restriction.
+
+**3. Why was there no demolition?** The building was already completed and apparently tenanted, so the SC ordered development charges as damages.
+
+**4. How does it compare with *Fajardo*?** *Fajardo* ordered removal of the excess structure. *Ayala* awarded money instead, because of its particular facts and the deed's charge formula.
+
+**5. What did bad faith add?** RBDC's double set of plans supported exemplary damages and attorney's fees.
+
+**6. Bar exam approach:**
+- Establish notice and consent to the restriction.
+- Test claims of adhesion and estoppel.
+- Decide whether removal or damages is the proper remedy.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/36204).*
