@@ -1,0 +1,63 @@
+### Facts
+The Lacsons were the registered owners of tenanted agricultural lands. Their tenants executed deeds assigning their tenancy rights to Tayag and granting him the exclusive right to buy the land if the Lacsons, with the tenants' concurrence, agreed to sell. The Lacsons were not parties to the deeds.
+
+The tenants later told Tayag that they would instead sell their rights to the Lacsons. Tayag sued and sought to enjoin the Lacsons from encumbering or alienating the land.
+
+### Issue
+May registered owners be enjoined from selling or encumbering their land because their tenants granted a third person the exclusive right to buy it?
+
+### Ruling
+**No.** In the SC's words:
+
+> As the registered owners of the property, the respondents have the right to enjoy and dispose of their property without any other limitations than those established by law, in accordance with Article 428 of the Civil Code. The right to dispose of the property is the power of the owner to sell, encumber, transfer, and even destroy the property. Ownership also includes the right to recover the possession of the property from any other person to whom the owner has not transmitted such property, by the appropriate action for restitution, with the fruits, and for indemnification for damages.
+
+> The right of ownership of the respondents is not, of course, absolute. It is limited by those set forth by law, such as the agrarian reform laws.
+
+> Not being the registered owners of the property, the defendants-tenants could not legally grant to the petitioner the option, much less the "exclusive right" to buy the property. As the Latin saying goes, "*NEMO DAT QUOD NON HABET.*"
+
+### Legal Basis
+- **Civil Code, Art. 428:** the owner's right to enjoy, dispose of and recover property
+- **Civil Code, Art. 1306:** freedom to contract within the limits of law and public policy
+- **Civil Code, Art. 1314:** liability for inducing another to violate a contract, not established here
+- **R.A. No. 3844, Sec. 11:** the tenant's preferential right to buy
+- **R.A. No. 6657 and P.D. No. 27:** agrarian reform limits
+- **Rules of Court, Rule 58, Sec. 3:** grounds for preliminary injunction
+- ***Nemo dat quod non habet***
+
+### Ratio Decidendi
+> As the registered owners of the property, the respondents have the right to enjoy and dispose of their property without any other limitations than those established by law, in accordance with Article 428 of the Civil Code.
+
+### Fallo
+> IN LIGHT OF ALL THE FOREGOING, the petition is PARTIALLY GRANTED. The Decision of the Court of Appeals nullifying the February 13, 1996 and April 16, 1997 Orders of the RTC is AFFIRMED. The writ of injunction issued by the Court of Appeals permanently enjoining the RTC from further proceeding with Civil Case No. 10910 is hereby LIFTED and SET ASIDE. The Regional Trial Court of Mabalacat, Pampanga, Branch 44, is ORDERED to continue with the proceedings in Civil Case No. 10910 as provided for by the Rules of Court, as amended.
+>
+> SO ORDERED.
+
+**Why only partially granted:** Tayag got no injunction, but the SC allowed the main case to continue. The fallo's "February 13, 1996" appears to mean the 1997 order mentioned in the body.
+
+### Review Notes: Ownership and Art. 429
+These are study notes, not the Court's words.
+
+**1. What is ownership?** It is the right to enjoy and dispose of a thing, without other limits than those established by law, plus the right to recover it.
+
+**2. What rights does the case highlight?**
+
+| Right | Meaning |
+|---|---|
+| Enjoy | Possess, use and receive the fruits |
+| Dispose | Sell, encumber, transfer or destroy |
+| Recover | Sue for restitution, fruits and damages |
+
+**3. What does Art. 429 provide?** The owner or lawful possessor may exclude others from the enjoyment and disposal of the thing, and may use reasonably necessary force to repel or prevent an actual or threatened unlawful physical invasion or usurpation.
+
+**4. Did the Lacsons need self-help under Art. 429?** No. There was no physical invasion at issue. The dispute concerned contract claims and the right to dispose.
+
+**5. Is ownership absolute?** No. Law limits it, including agrarian reform laws.
+
+**6. How does it fit your other ownership cases?**
+- *Cullado* upheld the registered owner's better right to possess.
+- *Sabio* held that ownership may exist without possession.
+- *Tayag* protected the registered owner's right to dispose against a stranger's claim.
+
+**7. Bar exam approach:** Identify the owner, name the right being restricted, and ask whether a law or the owner's own consent justifies the restriction.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/46005).*
