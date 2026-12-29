@@ -1,0 +1,60 @@
+### Facts
+Freedom to Build sold the Fajardos a house and lot in De la Costa Homes, a low-cost housing project. A restrictive covenant, stated in the sale contract and annotated on their title, limited front easements and second-floor expansion.
+
+Despite warnings, the Fajardos extended their roof to the property line and expanded the second floor beyond the limit. They argue that neighbors did not object, that their children may need the space, and that the developer no longer had any interest to enforce the covenant.
+
+### Issue
+May a restrictive covenant limit a homeowner's right to build on his own property, such that the excess construction may be demolished?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> Restrictive covenants are not, strictly speaking, synonymous with easements.
+
+> Courts which generally view restrictive covenants with disfavor for being a restriction on the use of one's property, have, nevertheless, sustained them where the covenants are reasonable, not contrary to public policy, or to law, and not in restraint of trade.
+
+> There appears to be no cogent reasons for not upholding restrictive covenants aimed to promote aesthetics, health, and privacy or to prevent overcrowding.
+
+> Nor can petitioners claim good faith; the restrictive covenants are explicitly written in the Contract To Sell and annotated at the back of the Transfer Certificate of Title.
+
+On demolition:
+
+> Since the extension constructed exceeds the floor area limits of the Restrictive Covenant, petitioner-spouses can be required to demolish the structure to the extent that it exceeds the prescribed floor area limits.
+
+### Legal Basis
+- **Restrictive Covenant:** limits on easement and expansion
+- **Civil Code, Art. 1168:** "When the obligation consists in not doing and the obligor does what has been forbidden him, it shall be undone at his expense."
+- **Doctrine:** restrictive covenants are enforced if reasonable and not contrary to law or public policy, and not in restraint of trade
+- **Distinguished:** *Ayala Corporation v. Ray Burton*, where the deed provided for damages instead
+
+### Ratio Decidendi
+> There appears to be no cogent reasons for not upholding restrictive covenants aimed to promote aesthetics, health, and privacy or to prevent overcrowding.
+
+### Fallo
+> WHEREFORE, the assailed decision, dated 13 July 1998, of the Court of Appeals in CA-G.R. CV No. 50085, sustaining that of the court *a quo*, is AFFIRMED. No costs.
+>
+> SO ORDERED.
+
+**Reconsideration:** On 8 December 2000, the SC denied it with finality, holding that the developer retained enough interest to sue.
+
+### Review Notes: Specific Limitations of Ownership
+These are study notes, not the Court's words.
+
+**1. What limited the ownership here?** A voluntary restriction accepted as part of the purchase and annotated on the title.
+
+**2. Is a restrictive covenant an easement?** Not strictly. The SC described it as a burden, sometimes treated as a negative easement, which stops the owner from doing what he could otherwise do.
+
+**3. When is it valid?**
+- It is reasonable.
+- It is not contrary to law or public policy.
+- It is not in restraint of trade.
+
+**4. Does the neighbors' consent excuse a violation?** No. The covenant was meant to control the use of buildings for the whole community.
+
+**5. Does family need excuse it?** No.
+
+**6. How does it compare with *TLC v. AAVA*?** Both enforced restrictions on titled property. *Fajardo* concerned building limits, while *TLC* concerned land use despite a zoning reclassification.
+
+**7. Bar exam approach:** Check that the owner had notice, test the covenant's validity, identify who may enforce it, and apply Art. 1168 for removal.
+
+*Sources: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/37881) and [8 December 2000 Resolution](https://chanrobles.com/scdecisions/jurisprudence2000/dec2000/134692.php).*
