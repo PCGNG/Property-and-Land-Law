@@ -229,6 +229,48 @@
       color: #1a4b84;
     }
 
+    /* User Persistent Highlights */
+    mark.user-highlight {
+      background: #fde047;
+      color: #1b2a41;
+      padding: 0 2px;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+    mark.user-highlight.hl-pink {
+      background: #fbcfe8;
+    }
+    .highlight-toolbar {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      background: var(--primary);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      padding: 4px 6px;
+      gap: 4px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      align-items: center;
+    }
+    .highlight-toolbar.visible {
+      display: inline-flex;
+    }
+    .highlight-toolbar button {
+      padding: 3px 8px;
+      font-size: 0.78rem;
+      border: none;
+      font-weight: bold;
+    }
+    .highlight-toolbar button.btn-hl-yellow {
+      background: #fde047;
+      color: #1b2a41;
+    }
+    .highlight-toolbar button.btn-hl-pink {
+      background: #fbcfe8;
+      color: #1b2a41;
+    }
+
     /* Syllabus Tree */
     .search-box {
       width: 100%;
@@ -301,7 +343,7 @@
       border-radius: 4px;
       font-size: 0.82rem;
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 6px;
       cursor: pointer;
@@ -319,6 +361,19 @@
     .case-item.read {
       background: var(--read-bg);
       color: var(--read-text);
+    }
+
+    .case-num {
+      font-weight: 700;
+      color: var(--primary);
+      flex-shrink: 0;
+      min-width: 24px;
+      text-align: left;
+    }
+
+    .case-title-text {
+      flex: 1;
+      font-style: normal;
     }
 
     .case-actions {
@@ -573,6 +628,12 @@
   </div>
 </header>
 
+<!-- Floating Highlight Toolbar -->
+<div class="highlight-toolbar" id="highlightToolbar">
+  <button type="button" class="btn-hl-yellow" id="btnHlYellow" title="Highlight selection in yellow">Highlight</button>
+  <button type="button" class="btn-hl-pink" id="btnHlPink" title="Highlight selection in pink">Pink</button>
+</div>
+
 <div class="workspace">
   <!-- LEFT PANE: SYLLABUS -->
   <div class="pane pane-left">
@@ -629,6 +690,7 @@
   let pdfMode = false;
   let casePdfMode = false;
   let fontScale = 1.5;
+  let pendingSelection = null;
 
   let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
   state.read = state.read || {};
@@ -636,6 +698,7 @@
   state.bookmarked = state.bookmarked || {};
   state.notes = state.notes || {};
   state.richDigests = state.richDigests || {};
+  state.highlights = state.highlights || {};
 
   function saveState() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -789,9 +852,11 @@
     }
     if (current) sections.push(current);
 
+    const numberedTitle = caseObj.num ? `${caseObj.num}. ${caseObj.title}` : caseObj.title;
+
     let html = `<div class="digest-card" id="digestText">`;
     html += `<div class="digest-topic-label">${escapeHtml(caseObj.topicTitle || "Property and Land Law")}</div>`;
-    html += `<h2 class="digest-case-title">${parseInlineMarkdown(headerLines[0] || caseObj.title)}</h2>`;
+    html += `<h2 class="digest-case-title">${parseInlineMarkdown(headerLines[0] || numberedTitle)}</h2>`;
     if (headerLines.length > 1) {
       html += `<div class="digest-citation">${parseInlineMarkdown(headerLines.slice(1).join(" · "))}</div>`;
     }
@@ -813,6 +878,152 @@
     html += `</div>`;
     return html;
   }
+
+  /* --- Persistent Highlight Helpers --- */
+  function getTextOffsets(container, range) {
+    const pre = document.createRange();
+    pre.selectNodeContents(container);
+    pre.setEnd(range.startContainer, range.startOffset);
+    const start = pre.toString().length;
+    const end = start + range.toString().length;
+    return { start, end };
+  }
+
+  function clearUserHighlightsFromDom(container) {
+    if (!container) return;
+    container.querySelectorAll("mark.user-highlight").forEach(mark => {
+      const parent = mark.parentNode;
+      while (mark.firstChild) parent.insertBefore(mark.firstChild, mark);
+      parent.removeChild(mark);
+      parent.normalize();
+    });
+  }
+
+  function applySavedHighlights(container, docKey) {
+    if (!container || !docKey) return;
+    const list = state.highlights[docKey] || [];
+    if (!list.length) return;
+
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    let pos = 0, n;
+    while ((n = walker.nextNode())) {
+      nodes.push({ node: n, start: pos, end: pos + n.nodeValue.length });
+      pos += n.nodeValue.length;
+    }
+
+    [...list].sort((a, b) => b.start - a.start).forEach(h => {
+      for (let i = nodes.length - 1; i >= 0; i--) {
+        const { node, start, end } = nodes[i];
+        const ovStart = Math.max(h.start, start);
+        const ovEnd = Math.min(h.end, end);
+        if (ovStart >= ovEnd) continue;
+        try {
+          const range = document.createRange();
+          range.setStart(node, ovStart - start);
+          range.setEnd(node, ovEnd - start);
+          const mark = document.createElement("mark");
+          mark.className = "user-highlight" + (h.color === "pink" ? " hl-pink" : "");
+          mark.dataset.hlId = h.id;
+          mark.dataset.docKey = docKey;
+          mark.title = "Click to remove highlight";
+          range.surroundContents(mark);
+        } catch {}
+      }
+    });
+  }
+
+  function getDocContextForSelection(node) {
+    const ov = document.getElementById("overviewContainer");
+    const dg = document.getElementById("digestText");
+    if (ov && ov.contains(node) && !pdfMode && currentSubtopic) {
+      return {
+        container: ov,
+        docKey: "overview:" + (currentSubtopic.overview_file || currentSubtopic.subtopic_id || currentSubtopic.subtopic_title)
+      };
+    }
+    if (dg && dg.contains(node) && !casePdfMode && currentCase) {
+      return {
+        container: dg,
+        docKey: "digest:" + (currentCase.file || currentCase.id || currentCase.title)
+      };
+    }
+    return null;
+  }
+
+  function hideHighlightToolbar() {
+    document.getElementById("highlightToolbar").classList.remove("visible");
+    pendingSelection = null;
+  }
+
+  function handleTextSelection() {
+    const sel = window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.toString().trim()) {
+      hideHighlightToolbar();
+      return;
+    }
+    const range = sel.getRangeAt(0);
+    const ctx = getDocContextForSelection(range.commonAncestorContainer);
+    if (!ctx) {
+      hideHighlightToolbar();
+      return;
+    }
+    const rect = range.getBoundingClientRect();
+    const toolbar = document.getElementById("highlightToolbar");
+    toolbar.style.top = Math.max(8, rect.top - 40) + "px";
+    toolbar.style.left = Math.max(8, Math.min(window.innerWidth - 150, rect.left)) + "px";
+    toolbar.classList.add("visible");
+    pendingSelection = { ctx, range: range.cloneRange(), text: sel.toString() };
+  }
+
+  function commitHighlight(color) {
+    if (!pendingSelection) return;
+    const { ctx, range, text } = pendingSelection;
+    const { start, end } = getTextOffsets(ctx.container, range);
+    if (end <= start) {
+      hideHighlightToolbar();
+      return;
+    }
+    if (!state.highlights[ctx.docKey]) state.highlights[ctx.docKey] = [];
+    const id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : ("hl_" + Date.now() + "_" + Math.random().toString(36).slice(2));
+    state.highlights[ctx.docKey].push({ id, start, end, color, quote: text.slice(0, 120) });
+    saveState();
+    clearUserHighlightsFromDom(ctx.container);
+    applySavedHighlights(ctx.container, ctx.docKey);
+    window.getSelection().removeAllRanges();
+    hideHighlightToolbar();
+  }
+
+  document.addEventListener("mouseup", (e) => {
+    if (e.target.closest("#highlightToolbar")) return;
+    setTimeout(handleTextSelection, 10);
+  });
+
+  document.getElementById("btnHlYellow").addEventListener("mousedown", (e) => {
+    e.preventDefault();
+    commitHighlight("yellow");
+  });
+
+  document.getElementById("btnHlPink").addEventListener("mousedown", (e) => {
+    e.preventDefault();
+    commitHighlight("pink");
+  });
+
+  document.addEventListener("click", (e) => {
+    const mark = e.target.closest("mark.user-highlight");
+    if (!mark) return;
+    const id = mark.dataset.hlId;
+    const docKey = mark.dataset.docKey;
+    if (!id || !docKey || !state.highlights[docKey]) return;
+    state.highlights[docKey] = state.highlights[docKey].filter(h => h.id !== id);
+    if (!state.highlights[docKey].length) delete state.highlights[docKey];
+    saveState();
+    const container = docKey.startsWith("overview:")
+      ? document.getElementById("overviewContainer")
+      : document.getElementById("digestText");
+    clearUserHighlightsFromDom(container);
+    applySavedHighlights(container, docKey);
+  });
 
   function updateProgress() {
     const total = allCases.length;
@@ -902,6 +1113,8 @@
 
     if (text) {
       container.innerHTML = `<div>${formatOverviewText(text)}</div>`;
+      const docKey = "overview:" + (subtopicObj.overview_file || subtopicObj.subtopic_id || subtopicObj.subtopic_title);
+      applySavedHighlights(container, docKey);
     } else {
       container.innerHTML = `<p class="empty-state">No overview file found at <code>${targetPath}</code>.</p>`;
     }
@@ -952,8 +1165,9 @@
     panel.className = "note-panel";
     panel.id = "notePanel";
     panel.style.display = openNotes ? "block" : "none";
+    const numberedTitle = caseObj.num ? `${caseObj.num}. ${caseObj.title}` : caseObj.title;
     panel.innerHTML = `
-      <strong>📌 Case Notes — ${escapeHtml(caseObj.title)}</strong>
+      <strong>📌 Case Notes — ${escapeHtml(numberedTitle)}</strong>
       <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${escapeHtml(noteVal)}</textarea>
     `;
     container.prepend(panel);
@@ -992,8 +1206,10 @@
     const openCaseTabBtn = document.getElementById("openCasePdfTabBtn");
     const clean = sanitizeFilename(caseObj.title);
     const targetPath = caseObj.file || `Digests/${clean}.txt`;
+    const numberedTitle = caseObj.num ? `${caseObj.num}. ${caseObj.title}` : caseObj.title;
+    const docKey = "digest:" + (caseObj.file || caseObj.id || caseObj.title);
 
-    titleEl.textContent = casePdfMode ? `PDF: ${caseObj.title}` : caseObj.title;
+    titleEl.textContent = casePdfMode ? `PDF: ${numberedTitle}` : numberedTitle;
     updateReadButton();
 
     document.querySelectorAll(".case-item").forEach(el => {
@@ -1022,12 +1238,13 @@
       container.innerHTML = `
         <div class="digest-card rich-digest" id="digestText">
           <div class="digest-topic-label">${escapeHtml(caseObj.topicTitle || "Property and Land Law")}</div>
-          <h2 class="digest-case-title">${escapeHtml(caseObj.title)}</h2>
+          <h2 class="digest-case-title">${escapeHtml(numberedTitle)}</h2>
           <div class="digest-section sec-facts">
             <div class="digest-section-body">${state.richDigests[caseObj.id]}</div>
           </div>
         </div>
       `;
+      applySavedHighlights(document.getElementById("digestText"), docKey);
       appendRichPastePanel(container, caseObj);
       appendNotePanel(container, caseObj, openNotes);
       return;
@@ -1038,6 +1255,7 @@
 
     if (text) {
       container.innerHTML = renderDigestHtml(text, caseObj);
+      applySavedHighlights(document.getElementById("digestText"), docKey);
     } else {
       container.innerHTML = `<p class="empty-state">No digest file found at <code>${targetPath}</code>.</p>`;
     }
@@ -1062,13 +1280,20 @@
     li.className = "case-item" + (state.read[caseObj.id] ? " read" : "") + (currentCase && currentCase.id === caseObj.id ? " active" : "");
     li.dataset.id = caseObj.id;
 
+    const numSpan = document.createElement("span");
+    numSpan.className = "case-num";
+    numSpan.textContent = `${caseObj.num}.`;
+
     const span = document.createElement("span");
+    span.className = "case-title-text";
     span.textContent = caseObj.title;
-    span.style.flex = "1";
-    span.onclick = () => {
+
+    const selectCase = () => {
       loadOverview(subtopicObj);
       loadCaseDigest(caseObj);
     };
+    numSpan.onclick = selectCase;
+    span.onclick = selectCase;
 
     const actions = document.createElement("div");
     actions.className = "case-actions";
@@ -1110,6 +1335,7 @@
     actions.appendChild(noteBtn);
     actions.appendChild(starBtn);
     actions.appendChild(bmBtn);
+    li.appendChild(numSpan);
     li.appendChild(span);
     li.appendChild(actions);
     return li;
@@ -1125,6 +1351,8 @@
       container.innerHTML = `<p class="empty-state">Invalid syllabus.json structure.</p>`;
       return;
     }
+
+    let runningNumber = 0;
 
     syllabusData.forEach((topic, tIdx) => {
       const topicDiv = document.createElement("div");
@@ -1163,7 +1391,9 @@
         let subMatches = 0;
 
         (sub.cases || []).forEach((c, cIdx) => {
+          runningNumber++;
           const caseObj = {
+            num: runningNumber,
             id: c.id || `${subId}_${cIdx}`,
             title: c.title,
             file: c.file,
@@ -1174,6 +1404,7 @@
           allCases.push(caseObj);
 
           const matchesQuery = !q ||
+            String(caseObj.num).includes(q) ||
             caseObj.title.toLowerCase().includes(q) ||
             sub.subtopic_title.toLowerCase().includes(q) ||
             topic.topic_title.toLowerCase().includes(q);
