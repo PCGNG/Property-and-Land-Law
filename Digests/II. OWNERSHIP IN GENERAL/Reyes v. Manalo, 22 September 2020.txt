@@ -1,0 +1,65 @@
+### Facts
+Reyes co-owns a 19,735-square-meter titled parcel inherited from her grandparents. She alleged that her family had long tolerated occupants on it, including Manalo and others, who built houses and commercial structures. After demanding that they vacate, she sued for unlawful detainer in the MTC.
+
+Manalo and others claim possession since 1944 through predecessors and documents showing ownership. Reyes did not allege how or when they entered or who permitted them.
+
+### Issue
+May a claimed owner recover land from long-time occupants through unlawful detainer without proving how their possession began by tolerance?
+
+### Ruling
+**No.** The proper course is a plenary action in the RTC. In the SC's words:
+
+> Time and again, the Court has held that a person claiming to be the owner of a piece of real property cannot simply wrest possession thereof from whoever is in actual occupation of the property. To recover possession of real property, said party claiming to be the owner thereof must first resort to the proper judicial remedy, and thereafter, satisfy all the conditions necessary for such action to prosper. Accordingly, the owner may choose among three kinds of actions to recover possession of real property — an *accion interdictal*, *accion publiciana* or an *accion reivindicatoria*.
+
+> Indeed, the Court has always been consistent in emphasizing that the fact of tolerance is of utmost importance in an action for unlawful detainer.
+
+> Rather, "tolerance always carries with it 'permission' and not merely silence or inaction for silence or inaction is negligence, not tolerance."
+
+> Accordingly, when the complaint fails to aver the facts constitutive of forcible entry or unlawful detainer, as where it does not state how entry was effected or how and when dispossession started, the remedy should either be an *accion publiciana* or *accion reivindicatoria*.
+
+### Legal Basis
+- **Rules of Court, Rule 70:** forcible entry and unlawful detainer
+- **Jurisprudence:** *Javelosa v. Tapus*, G.R. No. 204361, and the cases it cites on tolerance and plenary actions
+- **Doctrine:** procedural rules may be relaxed where property is at stake and compelling reasons exist
+
+The decision cites no Civil Code provision.
+
+### Ratio Decidendi
+> [W]hen the complaint fails to aver the facts constitutive of forcible entry or unlawful detainer, as where it does not state how entry was effected or how and when dispossession started, the remedy should either be an *accion publiciana* or *accion reivindicatoria*.
+
+### Fallo
+> WHEREFORE, premises considered, the instant petition is DENIED for lack of merit. The Decision dated February 13, 2017 and the Resolution dated January 11, 2018 of the Court of Appeals in CA-G.R. SP No. 145429 is AFFIRMED. The instant case is REMANDED to the Regional Trial Court of Pinamalayan, Oriental Mindoro, Branch 41, and the latter is DIRECTED to conduct further proceedings and try the case as a plenary action for recovery of possession and ownership.
+>
+> SO ORDERED.
+
+**Important limit:** The SC did not decide who owns the occupied portions.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What specific rights are involved?** The owner's right to possess and to recover (Art. 428, Civil Code). The right to exclude under Art. 429 does not let an owner simply wrest back land long occupied by others.
+
+**2. What actions are available?**
+
+| Action | Issue decided | Court and timing |
+|---|---|---|
+| Forcible entry | Physical possession | MTC, within one year |
+| Unlawful detainer | Physical possession | MTC, within one year from last demand |
+| *Accion publiciana* | Better right to possess | Plenary action, dispossession over one year |
+| *Accion reivindicatoria* | Ownership and possession | Plenary action based on title |
+
+The decision places the two plenary actions in the RTC. In other problems, check the property's assessed value, since it can put them in the MTC.
+
+**3. What must unlawful detainer show?**
+- Possession began by contract or tolerance.
+- It became illegal upon notice ending the right.
+- The defendant stayed on.
+- The case was filed within one year from the last demand.
+
+**4. Is a title and a demand letter enough?** No. Tolerance must be alleged and proved.
+
+**5. How does it compare with your other cases?** *Barber* allowed ejectment because stealth was sufficiently alleged. *Reyes* rejected it because tolerance was not shown. *Cullado* shows what an *accion publiciana* can and cannot decide.
+
+**6. Bar exam approach:** Ask how the defendant entered, when dispossession began, and whether ownership must be settled. Then choose the action.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/66384).*
