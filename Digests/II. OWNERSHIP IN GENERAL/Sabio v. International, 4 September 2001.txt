@@ -1,0 +1,56 @@
+### Facts
+Under a memorandum of agreement, the Sabios ceded to Interbank their rights over a parcel of land, except a 58,000-square-meter portion. Interbank agreed to complete and perfect its ownership and title and to convey that portion to the Sabios, free from liens and encumbrances. The land later passed to the Ayala Group.
+
+Ayala offered a deed of conveyance, but the Sabios refused to sign while squatters occupied the portion. They contend that without possession, ownership had not been perfected and could not be meaningfully transferred. The agreement did not require clearing the land of occupants.
+
+### Issue
+Does lack of physical possession, because squatters occupy the land, mean that ownership has not been perfected and cannot be transferred?
+
+### Ruling
+**No.** In the SC's words:
+
+> It is well-established that ownership and possession are two entirely different legal concepts. Just as possession is not a definite proof of ownership, neither is non-possession inconsistent with ownership. Thus, it is of no legal consequence that respondents were never in actual possession or occupation of the subject property. They, nevertheless, perfected and completed ownership and title to the subject property.
+
+> Notwithstanding the presence of illegal occupants on the subject property, transfer of ownership by symbolic delivery under Article 1498 can still be effected through the execution of the deed of conveyance.
+
+> Petitioners, as owners, have several options. Among these, they could file ejectment suits against the occupants, or to amicably secure the latter's evacuation of the premises.
+
+On encumbrances:
+
+> [T]he possession of squatters or any other persons occupying the subject property without any legal right whatsoever, cannot and should not be considered a "lien or encumbrance" as commonly defined and accepted.
+
+### Legal Basis
+- **Civil Code, Art. 1498:** execution of a public instrument is equivalent to delivery, unless the deed shows otherwise
+- **Civil Code, Art. 1370:** clear contract terms control
+- **Rules of Court, Rule 130, Sec. 9:** parol evidence rule
+- **Jurisprudence:** *Dulay Enterprises v. Court of Appeals* and *Power Commercial and Industrial Corp. v. Court of Appeals*
+
+### Ratio Decidendi
+> Just as possession is not a definite proof of ownership, neither is non-possession inconsistent with ownership.
+
+### Fallo
+> WHEREFORE, in view of all the foregoing, the instant petition for review is DENIED and the Decision of the Court of Appeals dated April 30, 1997 in CA-G.R. CV No. 48870 is AFFIRMED in toto. No pronouncement as to costs.
+>
+> SO ORDERED.
+
+### Review Notes: Ownership and Art. 429
+These are study notes, not the Court's words.
+
+**1. What is ownership?** It is the right to enjoy, dispose of and recover a thing, subject to limits set by law or the rights of others. See Arts. 427 and 428.
+
+**2. What is in the bundle of rights?** The rights to possess, use, enjoy the fruits, enjoy accessions, consume, dispose and recover.
+
+**3. Can one be an owner without possessing?** Yes. Possession is an attribute of ownership, but its absence does not defeat ownership.
+
+**4. What does Art. 429 add?** The owner or lawful possessor may exclude others and may use reasonably necessary force to repel or prevent an actual or threatened unlawful physical invasion or usurpation.
+
+**5. Could the Sabios drive out the squatters by force under Art. 429?** As a study point, no. Self-help is for repelling or preventing an invasion, not for recovering land already long occupied. The SC pointed to ejectment suits or amicable settlement.
+
+**6. How does it compare with *Cullado*?** *Cullado* upheld the registered owner's better right to possess against occupants. *Sabio* shows that the owner remains owner even while others possess.
+
+**7. Bar exam approach:**
+- Distinguish ownership from possession.
+- Check for delivery, including constructive delivery under Art. 1498.
+- State the owner's remedies, using Art. 429 only for timely and reasonable self-help.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/52695).*
