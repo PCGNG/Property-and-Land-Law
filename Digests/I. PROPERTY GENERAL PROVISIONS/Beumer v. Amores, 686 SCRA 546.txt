@@ -1,0 +1,62 @@
+### Facts
+Beumer, a Dutch national, and Amores, a Filipina, were married until the marriage was declared void. Lots bought during the marriage were registered in Amores' name, and two houses stood on two of them.
+
+In the dissolution of their property relations, Beumer claims that his own money paid for the lots, which were placed in Amores' name because aliens cannot own land. He seeks reimbursement of one-half of the price. Amores counters that she used her own funds.
+
+### Issue
+May an alien who knowingly paid for private land registered in the name of a Filipino spouse recover any part of the purchase price?
+
+### Ruling
+**No.** In the SC's words:
+
+> [T]he Court cannot, even on the grounds of equity, grant reimbursement to petitioner given that he acquired no right whatsoever over the subject properties by virtue of its unconstitutional purchase.
+
+> Surely, a contract that violates the Constitution and the law is null and void, vests no rights, creates no obligations and produces no legal effect at all.
+
+> The law will not aid either party to an illegal contract or agreement; it leaves the parties where it finds them.
+
+On buildings:
+
+> To be sure, the constitutional ban against foreigners applies only to ownership of Philippine land and not to the improvements built thereon, such as the two (2) houses standing on Lots 1 and 2142 which were properly declared to be co-owned by the parties subject to partition.
+
+### Legal Basis
+- **1987 Constitution, Art. XII, Sec. 7:** "Save in cases of hereditary succession, no private lands shall be transferred or conveyed except to individuals, corporations, or associations qualified to acquire or hold lands of the public domain."
+- **Civil Code, Art. 1412:** *pari delicto*
+- **Civil Code, Art. 22:** unjust enrichment, held unavailable where the Constitution proscribes the action
+- **Equity:** one who seeks equity must come with clean hands
+- **Jurisprudence:** *Muller v. Muller*, G.R. No. 149615, and *Frenzel v. Catito*, G.R. No. 143958
+
+### Ratio Decidendi
+> [O]ne cannot salvage any rights from an unconstitutional transaction knowingly entered into.
+
+### Fallo
+> WHEREFORE, the petition is DENIED. Accordingly, the assailed October 8, 2009 Decision and January 24, 2011 Resolution of the Court of Appeals in CA-G.R. CV No. 01940 are AFFIRMED.
+>
+> SO ORDERED.
+
+### Review Notes: Private Property
+These are study notes, not the Court's words.
+
+**1. Who may own private land?** Only those qualified to acquire or hold lands of the public domain, except in cases of hereditary succession.
+
+**2. Does paying for land give an alien any right to it?** No. It gives neither ownership nor reimbursement in this situation.
+
+**3. May an alien own a house?** Yes. The ban covers land, not the improvements on it.
+
+**4. Is this consistent with accession?** Note that the decision separates ownership of the land from ownership of the houses for purposes of the constitutional ban.
+
+**5. How does it compare with *Lui She*?**
+
+| Point | *Lui She* | *Beumer* |
+|---|---|---|
+| Arrangement | Lease and option that transferred ownership in stages | Purchase registered in Filipino spouse's name |
+| Relief | Land returned to the Filipino owner's estate (Art. 1416) | No reimbursement to the alien (Art. 1412) |
+| Who sought relief | The side the prohibition protects | The alien who knowingly evaded it |
+
+**6. Bar exam approach:**
+- State the constitutional ban.
+- Check for hereditary succession.
+- Deny reimbursement to an alien who knowingly evaded the ban.
+- Treat improvements separately from land.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/55395).*
