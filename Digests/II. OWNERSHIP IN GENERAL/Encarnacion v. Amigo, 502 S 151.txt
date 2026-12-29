@@ -1,0 +1,56 @@
+### Facts
+Encarnacion is the registered owner of two lots in Cauayan, Isabela. He acquired the property in April 1995 and obtained titles in 1996. Amigo had allegedly entered a portion in 1985 without the then owner's permission and stayed on.
+
+Encarnacion sent a demand to vacate, received on 12 February 2001, and filed an ejectment case in the MTCC on 2 March 2001. Amigo claims possession since 1968 and alleges irregularities in the titles.
+
+### Issue
+May a registered owner who has been deprived of possession for more than one year recover it through unlawful detainer by filing within one year from his demand to vacate?
+
+### Ruling
+**No.** The proper action is *accion publiciana*. In the SC's words:
+
+> Based on the foregoing distinctions, the material element that determines the proper action to be filed for the recovery of the possession of the property in this case is the length of time of dispossession.
+
+> From the date of the petitioner's dispossession in 1995 up to his filing of his complaint for ejectment in 2001, almost 6 years have elapsed. The length of time that the petitioner was dispossessed of his property made his cause of action beyond the ambit of an *accion interdictal* and effectively made it one for *accion publiciana*.
+
+Quoting *Go, Jr. v. Court of Appeals*:
+
+> For even if one is the owner of the property, the possession thereof cannot be wrested from another who had been in physical or material possession of the same for more than one year by resorting to a summary action for ejectment.
+
+### Legal Basis
+- **Rules of Court, Rule 70, Sec. 1:** forcible entry and unlawful detainer within one year
+- **Rules of Court, Rule 40, Sec. 8:** how the RTC handles an appeal when the lower court lacked jurisdiction
+- **Jurisprudence:** *Go, Jr. v. Court of Appeals* and *Lopez v. David, Jr.*
+
+### Ratio Decidendi
+> [I]f the dispossession has not lasted for more than one year, an ejectment proceeding is proper and the inferior court acquires jurisdiction. On the other hand, if the dispossession lasted for more than one year, the proper action to be filed is an *accion publiciana* which should be brought to the proper Regional Trial Court.
+
+### Fallo
+> WHEREFORE, the petition is DENIED. The Decision of the Court of Appeals dated June 30, 2005 in CA-G.R. SP No. 73857 ordering the remand of Civil Case No. Br. 20-1194 to the Regional Trial Court of Cauayan, Isabela, Branch 20, for further proceedings, is AFFIRMED.
+>
+> No costs.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What rights of the owner are involved?** The rights to possess and to recover (Art. 428, Civil Code). Title does not permit the owner to use the wrong remedy.
+
+**2. What are the three actions?**
+
+| Action | Purpose | When |
+|---|---|---|
+| *Accion interdictal* | Physical possession | Within one year |
+| *Accion publiciana* | Better right to possess | After one year |
+| *Accion reivindicatoria* | Recovery of ownership | When ownership is sought |
+
+**3. Did the demand letter restart the one-year period?** No, not on these facts. The SC counted the length of dispossession from 1995.
+
+**4. Which court has jurisdiction today?** The decision says the RTC. In current problems, check the assessed value. R.A. No. 11576 gives first-level courts jurisdiction over plenary real actions where it does not exceed ₱400,000.
+
+**5. How does it compare with *Reyes v. Manalo*?** Both reject unlawful detainer. *Reyes* did so for failure to show tolerance, and *Encarnacion* because dispossession had lasted more than one year.
+
+**6. Bar exam approach:** Determine how and when possession was lost, check whether the case is really for physical possession, and choose the remedy from the allegations of the complaint.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/42498).*
