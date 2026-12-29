@@ -1,0 +1,70 @@
+### Facts
+Chua and Barber were neighbors. Barber built part of the second floor of her house on top of Chua's firewall. Chua alleged that he had let her workers use the firewall to lay the foundation but never consented to the structure extending over it. He filed an ejectment case in the MTC.
+
+Barber and her co-parties contend that ejectment does not apply because a firewall is neither land nor a building, and the case seeks only removal of structures.
+
+### Issue
+May an owner resort to an action for forcible entry to remove a neighbor's structure built without consent on top of the owner's firewall?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> These allegations clearly qualify as dispossession by stealth, which is defined as any secret, sly, or clandestine act to avoid discovery and to gain entrance into, or to remain within residence of another without permission.
+
+> That respondent's complaint did not refer to dispossession of a parcel of land or a building does not mean that the remedy of ejectment is unavailable.
+
+> The owner of a parcel of land has rights not only to the land's surface, but also to everything underneath and the airspace above it up to a reasonable height.
+
+> By parity of reasoning, an aggrieved owner/possessor of a property can properly resort to a case for ejectment in order to remove structures affecting his right to possess the entirety of his property, including his firewall.
+
+### Legal Basis
+- **Rules of Court, Rule 70, Sec. 1:** forcible entry through force, intimidation, threat, strategy or stealth, filed within one year
+- **Rules of Court, Rule 14, Sec. 7:** substituted service of summons
+- **Jurisprudence:** *PLDT v. Citi Appliance M.C. Corporation*, G.R. No. 214546, that rights over land are indivisible
+
+The SC cited no Civil Code article in its own reasoning. The RTC had relied on Art. 415 to treat the firewall as immovable.
+
+### Ratio Decidendi
+> [A]n aggrieved owner/possessor of a property can properly resort to a case for ejectment in order to remove structures affecting his right to possess the entirety of his property, including his firewall.
+
+### Fallo
+> WHEREFORE, in view of the foregoing, the petition is hereby DENIED. The Decision dated 09 October 2012 and Resolution dated 28 January 2013 of the Court of Appeals in CA-G.R. SP No. 122303 are AFFIRMED. The Municipal Trial Court of Cainta, Rizal is DIRECTED to resolve the instant case with dispatch.
+>
+> SO ORDERED.
+
+**Important limit:** The SC ruled on jurisdiction and the sufficiency of the complaint. The merits were still for the MTC to decide.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What specific rights of an owner are involved?**
+
+| Right | Basis | Application |
+|---|---|---|
+| Recover | Art. 428, Civil Code | Sue the holder or possessor |
+| Exclude and self-help | Art. 429 | Repel or prevent unlawful invasion with reasonable force |
+| Surface, subsurface and airspace | Art. 437 and the decision's reasoning | A structure above a firewall can affect possession |
+
+**2. What actions recover possession or ownership?**
+
+| Action | What it decides | When to use |
+|---|---|---|
+| Forcible entry | Physical possession | Entry was unlawful from the start; within one year |
+| Unlawful detainer | Physical possession | Possession was lawful at first, then became illegal; within one year from the last demand |
+| *Accion publiciana* | Better right to possess | Dispossession has lasted more than one year |
+| *Accion reivindicatoria* | Ownership, with possession | Recovery based on title |
+| Replevin | Possession of movables | Recovery of personal property |
+
+**3. What must a forcible entry complaint show?** Prior possession, deprivation by one of the five means, and filing within one year. The exact words of the rule need not be used if the facts show them.
+
+**4. What does Art. 434 require in an action to recover?** The property must be identified, and the plaintiff must rely on the strength of his own title, not the weakness of the other side's claim.
+
+**5. Why was this stealth and not tolerance?** Chua allowed the workers to use the firewall for construction, but not the permanent intrusion.
+
+**6. Bar exam approach:**
+- Identify how possession was lost.
+- Count the one-year period.
+- Choose the action.
+- Remember that a partial or overhead intrusion may still support ejectment.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/67053).*
