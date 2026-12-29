@@ -1,0 +1,55 @@
+### Facts
+Part of the fence of Siari Valley's cattle ranch was destroyed, and some of its cattle strayed into Lucasan's adjoining unfenced range. Lucasan's men also drove many of them there. He refused to return them despite demands, rebranded some with his own brand, and sold cattle.
+
+Siari Valley sued to recover the cattle with their offspring, or the value of those disposed of. Lucasan contends that the cattle in his ranch are his own.
+
+### Issue
+Who is entitled to cattle and offspring that can no longer be distinguished, when the owner's herd was mixed with another's through the latter's bad faith?
+
+### Ruling
+**The owner of the original herd, Siari Valley.** Lucasan lost his share because of bad faith. In the SC's words:
+
+> Although generally, offspring or the increase of domestic animals belongs to the owner of the dam by accretion, (*U.S. v. Caballero*, 25 Phil. 356) *In re Ebdon* 98 N.Y.S. 2d. 697, it is impossible to trace such ownership of these mestizos under the circumstances.
+
+> Yet as the trial judge said "Filemon had been actuated by bad faith in retaining in his ranch, to multiply and increased there for his own benefit, the cattle belonging to the Siari Valley Estate" and under the Civil Code "if the commingling of two things is made in bad faith, the one responsible for it will lose his share x x x". (Art. 382; See Art. 473 New Civil Code.)
+
+### Legal Basis
+- **Civil Code of 1889, Art. 382 (now Art. 473):** the party who mixes in bad faith loses his share
+- **Jurisprudence:** *U.S. v. Caballero*, 25 Phil. 356, on offspring belonging to the owner of the dam
+- **Persuasive American authority:** the doctrine on confusion of goods
+
+### Ratio Decidendi
+> [O]ffspring or the increase of domestic animals belongs to the owner of the dam by accretion
+
+This is the general rule for fruits. The result here rested further on the rule that one who commingles in bad faith loses his share.
+
+### Fallo
+> Therefore it is hereby affirmed, with costs against appellant, So ordered,,
+
+**What was affirmed:** Siari Valley received all cattle found in Lucasan's ranch, including the 321 entrusted to him as court trustee, or their value of ₱40,000. It also received ₱40,000 for 400 head sold, with interest. Lucasan was also fined for contempt.
+
+### Review Notes: Accession Discreta (Fruits)
+These are study notes, not the Court's words.
+
+**1. What is accession discreta?** It is the owner's right to what the property itself produces. Art. 440 covers accession generally, and Art. 441 gives the owner the fruits.
+
+**2. What are the three kinds of fruits?**
+
+| Kind | Meaning (Art. 442) | Example |
+|---|---|---|
+| Natural | Spontaneous products of the soil, and the young and other products of animals | Calves, milk |
+| Industrial | Produced on land through cultivation or labor | Crops |
+| Civil | Rents and similar income | Lease rentals |
+
+**3. Who owns a calf?** Generally the owner of the mother, not of the father.
+
+**4. When do the general rules on fruits yield?** A possessor in good faith, a usufructuary, a lessee or an antichretic creditor may have rights to fruits, subject to the law governing each.
+
+**5. How does commixtion differ?** Accession discreta concerns what a thing produces. Commixtion under Arts. 472 and 473 concerns things of different owners becoming mixed.
+
+**6. Bar exam approach:**
+- State that offspring follow the dam.
+- Check the possessor's good or bad faith.
+- If the animals are mixed and cannot be traced, apply Art. 473.
+
+*Source: [Lawyerly copy of the decision](https://lawyerly.ph/juris/view/c3a79).*
