@@ -1,0 +1,64 @@
+### Facts
+The Republic expropriated Cebu lots for a military reservation and took possession. The judgment fixing just compensation became final in 1948, but the Republic never paid. In an earlier case, *Valdehueza*, the SC held that the owners kept title but could demand only the fair market value, not possession. The Republic still did not pay.
+
+The owners mortgaged Lot 932 to Lim, who later foreclosed and obtained title. Lim sued to quiet title. The Republic claims that it owns the lot.
+
+### Issue
+May the titled owner recover possession of expropriated land when the government has failed to pay just compensation for more than 50 years?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> Clearly, without full payment of just compensation, there can be no transfer of title from the landowner to the expropriator. Otherwise stated, the Republic's acquisition of ownership is conditioned upon the full payment of just compensation within a reasonable time.
+
+> We cannot but construe the Republic's failure to pay just compensation as a deliberate refusal on its part. Under such circumstance, recovery of possession is in order.
+
+> [I]n cases where the government failed to pay just compensation within five (5) years from the finality of the judgment in the expropriation proceedings, the owners concerned shall have the right to recover possession of their property. This is in consonance with the principle that "the government cannot keep the property and dishonor the judgment."
+
+On the owner's rights while expropriation is incomplete, quoting *Republic v. Salem Investment Corp.*:
+
+> Consequently, the latter can exercise all rights pertaining to an owner, including the right to dispose of his property subject to the power of the State ultimately to acquire it through expropriation.
+
+### Legal Basis
+- **Constitution, Art. III, Sec. 9:** "Private property shall not be taken for public use without just compensation."
+- **Civil Code, Art. 2127:** a mortgage extends to expropriation indemnity
+- **Rules of Court, Rule 39, Sec. 6:** the five-year period for execution by motion, referred to in the footnote
+- **Jurisprudence:** *Republic v. Salem Investment*, *Cosculluela v. CA* and *Provincial Government of Sorsogon v. Vda. de Villaroya*
+
+### Ratio Decidendi
+> [W]ithout full payment of just compensation, there can be no transfer of title from the landowner to the expropriator.
+
+### Fallo
+> WHEREFORE, the assailed Decision of the Court of Appeals in CA-G.R. CV No. 72915 is AFFIRMED in toto.
+>
+> The Republic's motion for reconsideration of our Resolution dated March 1, 2004 is DENIED with FINALITY. No further pleadings will be allowed.
+>
+> Let an entry of judgment be made in this case.
+>
+> SO ORDERED.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What rights did Lim hold?** The rights of an owner, including to possess, recover and remove clouds on title. His predecessors could still mortgage the land while compensation was unpaid.
+
+**2. What action did he file?** Quieting of title, which resulted in a declaration of ownership with the right to possess.
+
+**3. Does non-payment always entitle the owner to recover?** No. The general rule is that it does not. The exception stated here applies when payment is not made within five years from finality of the judgment.
+
+**4. How do your three expropriation cases compare?**
+
+| Case | Situation | Recovery |
+|---|---|---|
+| *NIA v. CA* | No expropriation filed | Unused portion returned |
+| *Gopuco* | Fee simple acquired; public use later ended | Denied |
+| *Lim* | Judgment final but compensation unpaid for decades | Allowed |
+
+**5. Did Lim's knowledge of the annotation defeat his claim?** No. The Republic had not completed expropriation and so had acquired no title.
+
+**6. Bar exam approach:**
+- Check whether compensation was fully paid.
+- Count the period from finality of the judgment.
+- State the general rule, then the five-year exception.
+
+*Source: [ChanRobles copy of the Resolution](https://www.chanrobles.com/scdecisions/jurisprudence2005/jun2005/161656.php).*
