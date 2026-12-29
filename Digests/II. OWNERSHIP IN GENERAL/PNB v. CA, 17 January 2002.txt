@@ -1,0 +1,60 @@
+### Facts
+The Monsods mortgaged titled land to PNB. After they defaulted, PNB foreclosed extrajudicially, bought the land, and obtained title in its name upon expiry of the redemption period.
+
+PNB applied *ex parte* for a writ of possession, knowing that the Austrias occupied the lot. The Austrias claim they bought it from the Monsods before the mortgage, and that it forms part of their fenced family compound.
+
+### Issue
+May a registered owner recover possession through an *ex parte* writ of possession from a third person who occupies the property under an adverse claim of ownership?
+
+### Ruling
+**No.** The owner must bring the appropriate judicial action. In the SC's words:
+
+> Art. 433. Actual possession under claim of ownership raises a disputable presumption of ownership. The true owner must resort to judicial process for the recovery of the property.
+
+> Under the aforequoted provision, one who claims to be the owner of a property possessed by another must bring the appropriate judicial action for its physical recovery. The term "judicial process" could mean no less than an ejectment suit or reinvindicatory action, in which the ownership claims of the contending parties may be properly heard and adjudicated.
+
+> Likewise, registration of the lot in petitioner PNB's name does not automatically entitle the latter to possession thereof.
+
+> To enforce the writ against an unwitting third party possessor, who took no part in the foreclosure proceedings, would be tantamount to the taking of real property without the benefit of proper judicial intervention.
+
+### Legal Basis
+- **Civil Code, Art. 433:** presumption from actual possession, and judicial process for recovery
+- **Civil Code, Art. 541:** presumption of just title of a possessor in the concept of owner
+- **Act No. 3135, as amended:** extrajudicial foreclosure
+- **Rules of Court, Rule 39, Sec. 33:** no delivery of possession when a third party holds adversely to the judgment obligor
+- **Jurisprudence:** *Barican v. IAC*, 162 SCRA 358
+
+### Ratio Decidendi
+> [O]ne who claims to be the owner of a property possessed by another must bring the appropriate judicial action for its physical recovery.
+
+### Fallo
+> WHEREFORE, the instant petition is DENIED and the resolution of the Court of Appeals in CA G.R. SP No. 48660 is AFFIRMED.
+>
+> SO ORDERED.
+
+**Important limit:** The SC did not decide whether PNB or the Austrias own the lot.
+
+### Review Notes: Specific Rights and Actions
+These are study notes, not the Court's words.
+
+**1. What rights are in play?**
+
+| Holder | Right | Basis |
+|---|---|---|
+| True owner | Recover the property | Arts. 428 and 433 |
+| Actual possessor claiming ownership | Disputable presumption of ownership and judicial process before ouster | Art. 433 |
+
+**2. What actions may PNB use?** An ejectment suit, if its requirements and one-year period are met, or a plenary action such as *accion reivindicatoria*.
+
+**3. When may an *ex parte* writ issue?** Against the mortgagor and successors, but not against a third party holding adversely.
+
+**4. Does a Torrens title justify summary ouster?** No. Title still has to be enforced through proper judicial process against an adverse possessor.
+
+**5. How does it compare with *Laurora*?** *Laurora* forbids ouster by force. *PNB* forbids ouster of an adverse third-party possessor by an *ex parte* shortcut.
+
+**6. Bar exam approach:**
+- Ask who is in actual possession.
+- Determine whether that person derives the right from the mortgagor or claims adversely.
+- If adverse, require an independent judicial action.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49834).*
