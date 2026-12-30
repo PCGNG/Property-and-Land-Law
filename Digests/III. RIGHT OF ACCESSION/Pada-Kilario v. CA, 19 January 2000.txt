@@ -1,0 +1,56 @@
+### Facts
+With permission from Jacinto, the owner, a relative built a house on the northern portion of a lot in Leyte. Verona, a descendant of the builder, later lived there with her husband without paying rent.
+
+Jacinto's heirs privately partitioned his estate and allotted the lot to the branches of Ananias and Marciano. Silverio bought Marciano's branch's share and demanded that the Kilarios vacate. Some other heirs then donated their supposed shares to Verona. The Kilarios claim co-ownership and contend that they are builders in good faith.
+
+### Issue
+Are occupants by mere tolerance, who were promised a donation of the land, builders in good faith entitled to reimbursement for improvements and retention?
+
+### Ruling
+**No.** In the SC's words:
+
+> Considering that petitioners were in possession of the subject property by sheer tolerance of its owners, they knew that their occupation of the premises may be terminated any time.
+
+> Thus, they cannot be considered possessors nor builders in good faith.
+
+> It is well-settled that both Article 448 and Article 546 of the New Civil Code which allow full reimbursement of useful improvements and retention of the premises until reimbursement is made, apply only to a possessor in good faith, *i.e.*, one who builds on land with the belief that he is the owner thereof.
+
+On the promised donation:
+
+> [F]or at the time the improvements were built on the premises, such promise was not yet fulfilled, *i.e.*, it was a mere expectancy of ownership that may or may not be realized.
+
+> More importantly, even as that promise was fulfilled, the donation is void for Concordia, Esperanza and Angelito Pada were not the owners of Cadastral Lot No. 5581.
+
+### Legal Basis
+- **Civil Code, Arts. 448 and 546:** available only to a possessor in good faith
+- **Civil Code, Arts. 1358 and 1403:** an unregistered private partition remained valid among the heirs
+- **Jurisprudence:** *Geminiano v. CA* and *Refugia v. CA*, on tolerance and good faith
+
+### Ratio Decidendi
+> [P]ersons whose occupation of a realty is by sheer tolerance of its owners are not possessors in good faith.
+
+### Fallo
+> WHEREFORE, the petition for review is HEREBY DENIED.
+>
+> Costs against petitioners.
+>
+> SO ORDERED.
+
+### Review Notes: Artificial or Industrial Accession
+These are study notes, not the Court's words.
+
+**1. What is the general rule?** Under Art. 445, whatever is built on another's land belongs to the landowner, subject to the rules on good and bad faith.
+
+**2. Why did Art. 448 not apply?** The Kilarios did not build in the concept of owner. Their stay depended on tolerance.
+
+**3. Does a promise to donate create good faith?** No. An expectancy is not ownership, and the later donors owned nothing in this lot.
+
+**4. How does it differ from *Belvis* and *Agapito*?** Those cases applied Art. 453 because the owners knew of and did not oppose the construction, so Art. 448 applied. *Pada-Kilario* did not discuss Art. 453.
+
+**5. How should you answer a tolerance problem?**
+- State that tolerance alone is not good faith.
+- Then check whether the owner consented to or knew of the construction without opposing it.
+- If so, discuss Art. 453 and the line of *Belvis* and *Agapito*.
+- If not, deny reimbursement of useful expenses and retention.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/50617).*
