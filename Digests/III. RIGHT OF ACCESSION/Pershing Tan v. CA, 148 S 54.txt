@@ -1,0 +1,34 @@
+FACTS
+Restituta, married to Juan, acquired a lot by purchase during the marriage, and it was titled in Juan's name, "married to Restituta." Tan Queto leased it. He later obtained it from Juan by bartering his own lot and house for it, then built a concrete building there without objection from Restituta.
+
+Restituta sued to recover the lot, claiming that it was her paraphernal property and that Tan Queto was a builder in bad faith.
+
+ISSUE
+Is a person who built on a lot acquired by barter from the husband a builder in bad faith who has no right to the building or to reimbursement?
+
+RULING
+No. The lot was conjugal, and Tan Queto was its owner-possessor. In the SC's words:
+
+"Even assuming that despite registration of the lot as conjugal, Tan Queto nursed the belief that the lot was actually RESTITUTA's (making him in bad faith), still RESTITUTA's failure to prohibit him from building despite her knowledge that construction was actually being done, makes her also in bad faith. The net resultant of mutual bad faith would entitle TAN QUETO to the rights of a builder in good faith (Art. 448, Civil Code), ergo, reimbursement should be given him if RESTITUTA decides to appropriate the building for herself (Art. 448, Civil Code)."
+
+"Certainly he is not merely a possessor or builder in good faith (this phrase presupposes ownership in another); much less is he a builder in bad faith. He is a builder-possessor jus possidendi because he is the OWNER himself."
+
+LEGAL BASIS
+- Civil Code, Art. 448: rights of a builder in good faith
+- Art. 526: possessor in good or bad faith
+- Art. 712: acquisition of ownership, including by tradition
+- Art. 749: form of a donation of immovable property
+
+RATIO DECIDENDI
+"In the case of TAN QUETO there is no such flaw or defect because it is he himself (not somebody else) who is the owner of the property."
+
+FALLO
+"WHEREFORE, Our decision promulgated on May 16,1983 is hereby SET ASIDE, and a new one is hereby rendered declaring the questioned lot together with the building thereon, as TAN QUETO's exclusive property. No costs.
+SO ORDERED."
+
+REVIEW NOTES: ARTIFICIAL OR INDUSTRIAL ACCESSION
+(Study notes, not the Court's words)
+1. Rules on building on another's land do not apply when the builder owns the land. The building belongs to him as owner.
+2. The mutual bad faith discussion was an alternative ("even assuming"). The controlling result is that Tan Queto was the owner.
+3. Under that alternative, the landowner who knew of the construction and did not object would also be in bad faith, so Art. 448 would apply.
+4. This Resolution reversed the 16 May 1983 Decision. Do not cite the 1983 ruling that he was a builder in bad faith.
