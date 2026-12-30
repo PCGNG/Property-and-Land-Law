@@ -1,0 +1,56 @@
+### Facts
+Antonio died, leaving a will that gave a residential lot in Cavite to Maximino, whom he had raised. Soon after, and before the partition was approved, Antonio's widow Valentina demolished the conjugal house and built a new one on the lot at her own expense. Maximino consented and even helped.
+
+While litigation was pending, in which Valentina asserted rights as a builder in good faith, Maximino sold the lot and house to Santos. Valentina's successors contend that they had the preferential right to buy the lot. Maximino later admitted that Valentina had built the house.
+
+### Issue
+Is a widow who built a house, with the heir's consent, on land she believed to be still conjugal a builder in good faith under Article 448, with a preferential right to buy the land once its owner opts to sell?
+
+### Ruling
+**Yes.** In the SC's words:
+
+> The late Valentina Barron, predecessor-in-interest of private respondents, except Maximino de Leon, has in her favor the presumption that she constructed the house in question in good faith.
+
+> It, therefore, stands to reason that when Valentina Barron constructed the house she thought that said land was still her conjugal property unknowing that it was the same land bequeathed by her husband to Maximino de Leon
+
+> In fact, the error in the identification of the land, if any, is attributable not only to Valentina Barron alone but also to Maximino de Leon who as earlier stated, not only consented but also helped in the construction of the house in litigation.
+
+> Having opted to sell the land, de Leon is bound under the law to sell the same to Barron and not to petitioner.
+
+### Legal Basis
+- **Civil Code, Art. 448:** rights of a builder in good faith and the landowner's options
+- **Art. 527:** good faith is presumed, and the party alleging bad faith bears the burden of proof
+- **Art. 777:** succession rights pass from the moment of death
+- **Art. 1381(4):** rescission of a contract involving property under litigation
+- **Jurisprudence:** *Aringo v. Arenas* (14 Phil. 263), on building with the owner's permission
+
+### Ratio Decidendi
+> Having opted to sell the land, de Leon is bound under the law to sell the same to Barron and not to petitioner. Hence, the sale of the land to petitioner is rescissible under Article 1381, Civil Code, paragraph 4.
+
+### Fallo
+> PREMISES CONSIDERED, the instant petition is hereby DENIED and the assailed decision of the Intermediate Appellate Court, now Court of Appeals, is hereby AFFIRMED.
+>
+> SO ORDERED.
+
+**What was affirmed:** The sale to Santos was rescinded. Maximino's side was ordered to convey the land to Valentina's successors for ₱11,700, the ₱15,700 price less ₱4,000 for the house. Santos was also a buyer in bad faith.
+
+### Review Notes: Artificial or Industrial Accession
+These are study notes, not the Court's words.
+
+**1. Why was Valentina in good faith?** She honestly believed the land was still conjugal, the presumption was not rebutted, and the owner consented and helped.
+
+**2. Is building with permission relevant?** Yes. The SC relied on it, citing *Aringo*.
+
+**3. What are the owner's options under Art. 448?**
+- Appropriate the house after paying indemnity.
+- Require the builder to pay the price of the land, unless its value is considerably more than that of the house, in which case rent is due.
+
+**4. What happens once the owner chooses to sell?** He must sell to the builder, not to a third person.
+
+**5. Does the buyer of the land step in freely?** Not here. Santos knew that the litigation involved the property.
+
+**6. How does it compare with *Pada-Kilario*?** *Santos* involved a builder who believed the land was partly hers. In *Pada-Kilario*, the builders' stay rested only on tolerance, so Art. 448 did not apply.
+
+**7. Bar exam approach:** Presume good faith, identify what the builder believed, check the owner's consent, state the owner's option, and test any buyer's good faith.
+
+*Source: [ChanRobles copy of the decision](https://chanrobles.com/cralaw/1990junedecisions.php?id=1109).*
