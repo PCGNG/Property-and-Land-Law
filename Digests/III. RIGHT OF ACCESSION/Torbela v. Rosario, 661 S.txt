@@ -1,0 +1,46 @@
+FACTS
+The Torbela siblings transferred their lot to their nephew, Dr. Rosario, so that he could title it and borrow money for a hospital building. He then executed a quitclaim acknowledging that he had only borrowed the lot. With their knowledge, he built a four-storey building on it, later used for commercial leases.
+
+Dr. Rosario afterwards mortgaged the lot without their consent. Banco Filipino foreclosed and obtained title. The siblings sued to recover the lot.
+
+ISSUE
+What rules of accession govern the building and its rents when the builder knew that the land belonged to others, and the landowners knew of the construction?
+
+RULING
+Both are in bad faith, so their rights are determined as if both were in good faith. In the SC's words:
+
+"The accessory follows the principal."
+
+"When it comes to the improvements on Lot No. 356-A, both the Torbela siblings (as landowners) and Dr. Rosario (as builder) are deemed in bad faith. The Torbela siblings were aware of the construction of a building by Dr. Rosario on Lot No. 356-A, while Dr. Rosario proceeded with the said construction despite his knowledge that Lot No. 356-A belonged to the Torbela siblings. This is the case contemplated under Article 453 of the Civil Code"
+
+"The landowner has to make a choice between appropriating the building by paying the proper indemnity or obliging the builder to pay the price of the land. But even as the option lies with the landowner, the grant to him, nevertheless, is preclusive. He must choose one."
+
+"Still following the rules of accession, civil fruits, such as rents, belong to the owner of the building."
+
+LEGAL BASIS
+- Civil Code, Art. 440: right of accession
+- Art. 441(3) and Art. 442: civil fruits, including rents
+- Art. 448: the landowner's options
+- Art. 453: bad faith of both landowner and builder
+- Art. 546: necessary and useful expenses, with retention
+- Pecson v. CA: determination of indemnity
+
+RATIO DECIDENDI
+"When it comes to the improvements on Lot No. 356-A, both the Torbela siblings (as landowners) and Dr. Rosario (as builder) are deemed in bad faith."
+
+FALLO
+"WHEREFORE, in view of the foregoing, the Petition of the Torbela siblings in G.R. No. 140528 is GRANTED, while the Petition of Lena Duque-Rosario in G.R. No. 140553 is DENIED for lack of merit. The Decision dated June 29, 1999 of the Court of Appeals in CA-G.R. CV No. 39770, which affirmed with modification the Amended Decision dated January 29, 1992 of the RTC in Civil Case Nos. U-4359 and U-4733 and Pet. Case No. U-822, is AFFIRMED WITH MODIFICATIONS, to now read as follows:
+(1) Banco Filipino is ORDERED to reconvey Lot No. 356-A to the Torbela siblings;
+(2) The Register of Deeds of Pangasinan is ORDERED to cancel TCT No. 165813 in the name of Banco Filipino and to issue a new certificate of title in the name of the Torbela siblings for Lot No. 356-A;
+(3) The case is REMANDED to the RTC for further proceedings to determine the facts essential to the proper application of Articles 448 and 546 of the Civil Code, particularly: (a) the present fair market value of Lot No. 356-A; (b) the present fair market value of the improvements thereon; (c) the option of the Torbela siblings to appropriate the improvements on Lot No. 356-A or require Dr. Rosario to purchase Lot No. 356-A; and (d) in the event that the Torbela siblings choose to require Dr. Rosario to purchase Lot No. 356-A but the value thereof is considerably more than the improvements, then the reasonable rent of Lot No. 356-A to be paid by Dr. Rosario to the Torbela siblings;
+(4) The Torbela siblings are DIRECTED to submit an accounting of the rents of the improvements on Lot No. 356-A which they had received and to turn over any balance thereof to Dr. Rosario;
+(5) Dr. Rosario is ORDERED to pay the Torbela siblings P200,000.00 as moral damages, P100,000.00 as exemplary damages, and P100,000.00 as attorney's fees; and
+(6) Banco Filipino is entitled to a writ of possession over Lot-5-F-8-C-2-B-2-A, covered by TCT No. 165812. The RTC Branch Clerk of Court is ORDERED to issue a writ of possession for the said property in favor of Banco Filipino.
+SO ORDERED."
+
+REVIEW NOTES: ARTIFICIAL OR INDUSTRIAL ACCESSION
+(Study notes, not the Court's words)
+1. The Torbelas, as landowners, choose: appropriate the building and pay indemnity, or require Dr. Rosario to buy the lot. If the lot is worth considerably more than the building, he pays reasonable rent instead.
+2. Until they choose, the rents of the building belong to Dr. Rosario.
+3. If they appropriate, he may keep the building and its rents until paid.
+4. Bad faith in handling the title did not remove the effect of Art. 453 on the building, but it did make him liable for damages.
