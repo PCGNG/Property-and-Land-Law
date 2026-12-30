@@ -1,0 +1,60 @@
+### Facts
+Josefa leased San Buenaventura's titled lot in Pasig for five years, "renewable upon agreement of the parties," and introduced renovations and improvements. When the lease expired, they failed to agree on a new rent. San Buenaventura asked him to vacate, but he stayed.
+
+In the ejectment case, Josefa claims that he is a builder in good faith and demands reimbursement of one-half of the value of his useful improvements.
+
+### Issue
+Is a lessee who made useful improvements on the leased land a builder in good faith who may compel the lessor to reimburse him?
+
+### Ruling
+**No.** In the SC's words, quoting its earlier doctrine:
+
+> In a plethora of cases, this Court has held that Article 448 of the Civil Code, in relation to Article 546 of the same Code, which allows full reimbursement of useful improvements and retention of the premises until reimbursement is made, applies only to a possessor in good faith, *i.e.*, one who builds on land with the belief that he is the owner thereof. It does not apply where one's only interest is that of a lessee under a rental contract; otherwise, it would always be in the power of the tenant to "improve" his landlord out of his property.
+
+And on Josefa:
+
+> However, as a mere lessee whose possession after the expiration of the contract is at the sufferance of the owner of the property, he cannot claim to be a builder in good faith. Under Article 1678 of the New Civil Code, petitioner is entitled to one-half of the value of the improvements only if respondent, as the owner, decides to appropriate the improvements. Since respondent refused to appropriate the improvements, petitioner cannot compel her to reimburse to him one-half their value. The sole right of petitioner under Article 1678 is to remove the improvements without causing any more damage upon the property leased than is necessary.
+
+### Legal Basis
+- **Civil Code, Art. 1678:** the lessee's rights over useful improvements
+- **Arts. 448 and 546:** held inapplicable to a lessee
+- **Jurisprudence:** *Geminiano v. CA*, G.R. No. 120303
+
+### Ratio Decidendi
+> It does not apply where one's only interest is that of a lessee under a rental contract; otherwise, it would always be in the power of the tenant to "improve" his landlord out of his property.
+
+### Fallo
+> IN LIGHT OF ALL THE FOREGOING, the petition is PARTIALLY GRANTED. The decision of the Court of Appeals is AFFIRMED WITH MODIFICATION. The award of P30,000.00 a month, by way of reasonable compensation for petitioner Johnny Josefa's occupancy of the property from July 31, 1995, is DELETED, and the award of P15,000.00 a month made by the MeTC of Pasig City, Branch 69, is REINSTATED. No costs.
+>
+> SO ORDERED.
+
+**Why only partially granted:** Josefa won only on the amount of monthly compensation, which had no evidentiary basis at ₱30,000.
+
+### Review Notes: Artificial or Industrial Accession
+These are study notes, not the Court's words.
+
+**1. Why is a lessee not a builder in good faith?** He knows the land belongs to another and that his stay lasts only as long as the lease.
+
+**2. What does Art. 1678 give him?**
+
+| Lessor's choice | Lessee's right |
+|---|---|
+| Appropriates the useful improvements | One-half of their value at the end of the lease |
+| Refuses to reimburse | Removal, without causing more damage than necessary |
+
+**3. Who has the choice?** The lessor. The lessee cannot force a purchase.
+
+**4. Is there a right of retention?** No right of retention under Arts. 448 and 546 applies to him.
+
+**5. How does it compare with your other cases?**
+
+| Case | Status of builder | Governing rule |
+|---|---|---|
+| *Josefa* | Lessee | Art. 1678 |
+| *Pada-Kilario* | Tolerated occupant | No Art. 448 relief |
+| *Belvis*, *Agapito* | Occupant, with owner's knowledge and no opposition | Arts. 453 and 448 |
+| *Princess Rachel* | Bad faith encroacher | Arts. 449 to 451 |
+
+**6. Bar exam approach:** First identify the builder's relationship to the land. If there is a lease, go to Art. 1678 before considering Art. 448.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/41059).*
