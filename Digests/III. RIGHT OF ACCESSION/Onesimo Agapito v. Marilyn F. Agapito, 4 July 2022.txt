@@ -1,0 +1,67 @@
+### Facts
+Marilyn owns a titled lot in Bocaue. Out of brotherly love, she let her brother Onesimo occupy it. He built a house there, and she, living only a few houses away, raised no objection for over 14 years. The house was also declared for taxation under her name.
+
+Marilyn later demanded that he vacate. Onesimo claims reimbursement for the house and retention until paid. Marilyn contends that she never consented and that he, as a mere tolerated occupant, is not a builder in good faith.
+
+### Issue
+Is a builder who knew he did not own the land entitled to the rights under Article 448 when the landowner knew of the construction and did not oppose it?
+
+### Ruling
+**Yes.** Both were in bad faith, so they are treated as though both acted in good faith. In the SC's words:
+
+> Under the law, these rights are available only to a possessor in good faith or one who builds on land with the belief that he is the owner thereof.
+
+The SC stated this as what the lower courts had held, then continued:
+
+> This notwithstanding, the law recognizes an instance where Article 448 of the Civil Code may be applied notwithstanding the bad faith of the builder, planter, or sower — that is, when the landowner is also in bad faith.
+
+> All told, the Court is convinced that the improvements on the property could not have been unknown to nor introduced without Marilyn's consent.
+
+> Based on the foregoing reasons, the Court finds that Onesimo, as a builder, and Marilyn, as a landowner, are both in bad faith.
+
+### Legal Basis
+- **Civil Code, Art. 453:** when both are in bad faith, their rights are as though both acted in good faith; an owner is in bad faith if the work was done "with his knowledge and without opposition on his part"
+- **Art. 448:** the landowner's options
+- **Arts. 546 and 548:** necessary, useful and luxury expenses
+- **Jurisprudence:** *Spouses Belvis v. Spouses Erola*, *DepEd v. Casibang* and *Spouses Macasaet v. Spouses Macasaet*
+
+### Ratio Decidendi
+> [I]n situations wherein a builder, planter, or sower introduces improvements on titled land with the knowledge and consent of the owner, the rights and obligations of the parties shall be the same as though both acted in good faith following Article 453 of the Civil Code.
+
+### Fallo
+> WHEREFORE, the petition is GRANTED. The December 28, 2020 Decision of the Court of Appeals in CA-G.R. SP No. 157507 is REVERSED. The instant case is REMANDED to the court of origin for a determination of the facts essential to the proper application of Articles 448, 546 and 548 of the Civil Code pursuant to prevailing jurisprudence as delineated in this Decision.
+>
+> SO ORDERED.
+
+**Important limit:** The unlawful detainer ruling had already become final. Only reimbursement and retention were at issue.
+
+### Review Notes: Artificial or Industrial Accession
+These are study notes, not the Court's words.
+
+**1. What are Marilyn's options under Art. 448?**
+
+| Option | Consequence |
+|---|---|
+| Appropriate the house | Pay the indemnity under Arts. 546 and 548; Onesimo may retain until reimbursed |
+| Sell the land to Onesimo | At current market value |
+| If the land is worth considerably more | He cannot be forced to buy; he pays reasonable rent |
+
+**2. Who chooses?** The landowner. The builder cannot choose for her.
+
+**3. Is tolerance by itself good faith?** No. What changed the result was Marilyn's own bad faith through knowledge and silence.
+
+**4. How does it compare with your other cases?**
+
+| Case | Builder | Owner | Result |
+|---|---|---|---|
+| *Princess Rachel* | Bad faith | Good faith | Arts. 449 to 451 |
+| *Agapito* | Bad faith | Bad faith | Art. 453, then Art. 448 |
+| *Del Rosario* | Tolerated occupant | Had permitted only a light, temporary shelter | No reimbursement |
+
+**5. Bar exam approach:**
+- Test the builder's good faith.
+- Then test the owner's knowledge and opposition.
+- If both are in bad faith, apply Art. 453 and then Art. 448.
+- Check the scope of any consent, since permission for a temporary structure may not cover a permanent one.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68764).*
