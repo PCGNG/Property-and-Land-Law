@@ -1,0 +1,68 @@
+### Facts
+Conrado owns a titled lot of 29,772 square meters in Capiz. He and his wife let his sister Cecilia and her family possess it, on condition that they vacate on demand. The Belvises planted bamboo, nipa and coconut trees and built fishponds, without objection for over 34 years.
+
+The Erolas later demanded that they vacate and sued for unlawful detainer. The Belvises claim co-ownership and contend that they are builders in good faith entitled to retain the lot until reimbursed.
+
+### Issue
+Are occupants by tolerance, who built and planted on titled land with the owners' knowledge and without their opposition, entitled to the rights under Article 448?
+
+### Ruling
+**Yes.** They were not builders in good faith, but the owners were also in bad faith. In the SC's words:
+
+On the occupants:
+
+> The Court agrees with the CA and the lower courts that petitioners cannot be deemed builders in good faith.
+
+On co-ownership, assuming Cecilia had been a co-owner:
+
+> A co-owner of a parcel of land, however, builds on his own land and not that of another
+
+On the owners:
+
+> While respondents may have merely tolerated petitioners' possession, respondents never denied having knowledge of the fact that petitioners possessed, cultivated and constructed various permanent improvements on the subject lot for over 34 years.
+
+> Pursuant to the aforementioned article, the rights and obligations of the parties shall be the same as though both acted in good faith. Therefore, Article 448 in relation to Articles 546 and 548 of the Civil Code applies.
+
+### Legal Basis
+- **Civil Code, Art. 445:** accession covers what is built, planted or sown on another's land
+- **Art. 448:** the landowner's options
+- **Art. 453:** bad faith of both parties
+- **Arts. 546 and 548:** reimbursement, retention and ornaments
+- **Arts. 484 to 501:** co-ownership, which governs a co-owner who builds
+- **Jurisprudence:** *Macasaet v. Macasaet*, *DepEd v. Casibang* and *Ignao v. IAC*
+
+### Ratio Decidendi
+> In exceptional cases, the Court has applied Article 448 to instances where a builder, planter, or sower introduces improvements on titled land if with the knowledge and consent of the owner.
+
+### Fallo
+> WHEREFORE, the Petition is GRANTED. The August 7, 2017 Decision and the April 16, 2018 Resolution of the Court of Appeals in CA G.R. CEB-SP No. 10632 are REVERSED. The instant case is REMANDED to the court of origin for a determination of the facts essential to the proper application of Articles 448, 546 and 548 of the Civil Code and thereafter, a determination of which between the parties is entitled to the physical possession of the subject lot.
+>
+> SO ORDERED.
+
+**Important limit:** This was an unlawful detainer case, so any finding on ownership is provisional.
+
+### Review Notes: Artificial or Industrial Accession
+These are study notes, not the Court's words.
+
+**1. What is the basic rule?** Under Art. 445, what is built, planted or sown on another's land belongs to the landowner, subject to the articles on good and bad faith.
+
+**2. What may the Erolas choose?**
+
+| Option | Consequence |
+|---|---|
+| Appropriate the improvements | Pay indemnity and expenses; the Belvises may retain the lot until necessary and useful expenses are paid |
+| Require payment for the land | Only if its value is not considerably more than that of the improvements |
+
+**3. What about planted crops or trees?** Art. 448 also covers planting and sowing. A sower may be required to pay proper rent.
+
+**4. Does Art. 448 apply between co-owners?** Generally, no. Co-ownership rules apply.
+
+**5. How does it relate to *Agapito*?** *Agapito* relied on *Belvis*. Both involve siblings, long silence by the owner and the application of Art. 453.
+
+**6. Bar exam approach:**
+- Ask whether the builder owns or co-owns the land.
+- Test the builder's good faith.
+- Test the owner's knowledge and opposition.
+- If both are in bad faith, apply Art. 448.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/65574).*
