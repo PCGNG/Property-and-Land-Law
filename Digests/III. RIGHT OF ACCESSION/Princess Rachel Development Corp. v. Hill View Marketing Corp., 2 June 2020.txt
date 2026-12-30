@@ -1,0 +1,72 @@
+### Facts
+PRDC owns titled lots in Boracay adjoining the titled lot of Hillview, a property developer. A relocation survey showed that Hillview's condominium project, the Alargo Residences, occupied 2,783 square meters of PRDC's land.
+
+Hillview's surveyor had told one of its owners that the boundary being used did not conform to the titles and would cause encroachment, but he was told to proceed. Hillview contends that it relied in good faith on approved survey plans. PRDC learned of the encroachment only after construction.
+
+### Issue
+What are the rights of a landowner in good faith against a developer who built on the owner's land despite knowing of the encroachment?
+
+### Ruling
+**The developer is a builder in bad faith and loses what it built.** In the SC's words:
+
+> [T]o be deemed a builder in good faith, it is essential that a person asserts title to the land on which he builds, *i.e.*, that he be a possessor in the concept of owner, and that he be unaware that there exists in his title or mode of acquisition any flaw which invalidates it.
+
+> Given that such encroachment is substantial, visible to the naked eye, and not merely negligible, Hillview could not feign ignorance thereof.
+
+> Hillview was also actually informed by Engr. Lopez of the intrusion, but nevertheless proceeded with the development.
+
+On the landowner:
+
+> A landowner is deemed in bad faith when there are circumstances indicating that he had become aware of the encroachment and had chosen not to act on it.
+
+On the landowner's rights:
+
+> Thus, petitioners have the right to appropriate what has been built on its property, without any obligation to pay indemnity therefor. Due to its bad faith, Hillview forfeits what it has built without any right to be paid indemnity.
+
+### Legal Basis
+- **Civil Code, Art. 449:** "He who builds, plants or sows in bad faith on the land of another, loses what is built, planted or sown without right to indemnity."
+- **Art. 450:** the landowner may demand demolition at the builder's expense, or compel payment of the price of the land
+- **Art. 451:** damages
+- **Art. 452:** necessary expenses of preservation
+- **Art. 453:** when both parties are in bad faith
+- **Arts. 2221 and 2222:** nominal damages
+- **Arts. 448, 546 and 548:** held inapplicable because Hillview was in bad faith
+
+### Ratio Decidendi
+> Due to its bad faith, Hillview forfeits what it has built without any right to be paid indemnity.
+
+### Fallo
+The petition was **partly granted**. The key directive states:
+
+> The case is REMANDED to the Regional Trial Court for further proceedings for the proper application of Articles 449, 450, and 451 of the Civil Code. The trial court shall grant petitioners a reasonable period within which to exercise its option either to:
+> - Appropriate what has been built without any obligation to pay indemnity therefor, or
+> - Demand that Hillview Marketing Corporation remove what it had built, or
+> - Compel Hillview Marketing Corporation to pay the value of the land.
+>
+> In any case, Hillview Marketing Corporation is further ORDERED to pay nominal damages in the amount of P100,000.00.
+
+The SC also reversed the CA's good faith finding, ordered Hillview to vacate, reinstated ₱143,494.20 in litigation expenses and ₱200,000 in attorney's fees, and cleared the Dornaus of solidary liability.
+
+### Review Notes: Artificial or Industrial Accession
+These are study notes, not the Court's words.
+
+**1. What is industrial accession?** It is accession over immovables through human acts of building, planting or sowing. The accessory follows the principal, with rights adjusted by good or bad faith.
+
+**2. What are the usual results?**
+
+| Landowner | Builder | Result |
+|---|---|---|
+| Good faith | Good faith | Art. 448: owner appropriates with indemnity, or requires purchase of land (rent if land is worth considerably more) |
+| Good faith | Bad faith | Arts. 449 to 452: forfeiture, demolition or forced sale, plus damages |
+| Bad faith | Bad faith | Art. 453: treated as both in good faith |
+| Bad faith | Good faith | Art. 454, referring to Art. 447 |
+
+**3. Who has the option here?** The landowner, not the builder.
+
+**4. Does a builder in bad faith get retention?** No. Necessary expenses of preservation may be refunded, but there is no right of retention. Hillview also claimed none by counterclaim.
+
+**5. Does the land's greater value prevent a forced sale?** Not against a builder in bad faith.
+
+**6. Bar exam approach:** Establish ownership of the land, test each party's good faith separately, pick the governing article, state the owner's options, then add damages.
+
+*Source: [SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/66328).*
