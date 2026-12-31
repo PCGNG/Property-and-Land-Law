@@ -1,0 +1,47 @@
+SYLLABUS
+
+---
+CODAL PROVISIONS
+
+---
+STUDY NOTES
+
+COMPARISON UNDER ART. 476
+QUIETING, REMOVING AND PREVENTING A CLOUD
+
+
+TEXT OF ART. 476
+Paragraph 1: when a cloud already exists, an action may be brought "to remove such cloud or to quiet the title."
+Paragraph 2: an action may also be brought "to prevent a cloud from being cast."
+
+REMOVE A CLOUD
+Timing: the cloud already exists.
+Focus: a particular instrument, record, claim, encumbrance or proceeding.
+Relief: declare it ineffective, or cancel it.
+Example: cancelling an annotation based on a void deed.
+
+QUIET TITLE
+Timing: an adverse claim already disturbs the title.
+Focus: the parties' respective rights in the property.
+Relief: settle them so the plaintiff is free from the hostile claim.
+Example: Almazan's challenge to decisions that did not bind him.
+
+PREVENT A CLOUD
+Timing: no cloud has yet been cast, but one is threatened.
+Focus: the threatened instrument or proceeding.
+Relief: preventive, to stop it from being created.
+Example: stopping the registration of a void deed about to be filed.
+
+COMMON REQUIREMENTS
+1. Legal or equitable title or interest (Art. 477).
+2. Possession is not required (Art. 477).
+3. The claim attacked looks valid but is actually invalid or unenforceable.
+
+NOT QUIETING OF TITLE
+Mere physical intrusion calls for an action to recover (Velarde).
+
+WHICH CASE FOR WHICH POINT
+Deloy: failure to prove title
+Serapion: wrong party
+Velarde: wrong remedy
+Almazan: what may be a cloud
