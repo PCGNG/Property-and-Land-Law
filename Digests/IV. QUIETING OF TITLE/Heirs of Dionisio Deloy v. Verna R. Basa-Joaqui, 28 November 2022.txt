@@ -1,1 +1,33 @@
+FACTS
+Lots originally co-owned by Dionisio passed into the names of Verna's parents, the Spouses Del Rosario, and Maxima, through titles traced to a reconstituted title. In an earlier case brought by Dionisio's heirs, that reconstituted title was ordered cancelled. The Deloys then had the holders' titles cancelled and obtained new ones.
 
+Verna and the other holders sued to quiet title, claiming that their predecessors had bought the lots from Dionisio. Verna had no document of sale, and the others relied mainly on their titles and tax declarations; no copy of their deeds appeared in the records.
+
+ISSUE
+May claimants maintain an action to quiet title based on titles derived from a void reconstituted title, without proving that their predecessors validly bought the lots?
+
+RULING
+No. In the SC's words:
+
+"[A]n action to quiet title has the following requisites: '(1) the plaintiff or complainant must have a legal or an equitable title to or interest in the real property subject of the action; and (2) the deed, claim, encumbrance, or proceeding claimed to be casting cloud on his [or her] title must be shown to be in fact invalid or inoperative despite its prima facie appearance of validity or legal efficacy.' Legal title refers to registered ownership while equitable title refers to beneficial ownership."
+
+"[T]hese certificates of title cannot be relied upon to prove the validity of the transfer of ownership considering that they were derived from a void reconstituted title."
+
+"[R]espondents were unable to prove that their predecessors-in-interest validly purchased Lot Nos. 4012-J, 4012-K, and 4012-L from Dionisio. As such, their petitions for quieting of title cannot be granted for lack of basis."
+
+LEGAL BASIS
+- Civil Code, Art. 476
+- Doctrine that an innocent purchaser for value may acquire ownership despite a void reconstituted source title
+- Doctrine that tax declarations alone are not conclusive evidence of ownership
+
+RATIO DECIDENDI
+A plaintiff must first prove legal or equitable title; titles derived from a void reconstituted title did not by themselves prove the transfer. (This is a summary; quote the Ruling above.)
+
+FALLO
+"WHEREFORE, the petition is GRANTED. The Decision dated March 12, 2018 and the Resolution dated August 24, 2018 of the Court of Appeals in CA-G.R. CV No. 102176 are REVERSED and SET ASIDE. The petitions for quieting of title or removal of the cloud thereof and damages with prayer for temporary restraining order and/or preliminary injunction filed by respondents [...] are hereby DISMISSED."
+
+REVIEW NOTES: ART. 476
+(Study notes, not the Court's words)
+1. The plaintiff's own title is the first hurdle.
+2. A registered title loses force as proof when its source is void and no valid transfer is shown.
+3. The SC did not need to treat a weak defense as a substitute for the plaintiffs' proof.
