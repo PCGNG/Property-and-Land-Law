@@ -1,1 +1,36 @@
+FACTS
+The Quisumbings own titled land bounded by Laguna de Bay. A gradually formed area next to it had earlier been adjudged and confirmed as accretion in their favor.
 
+Meneses obtained free patents and titles over portions of that area through fraud, with the help of land officials. He contends that the portions are part of the public domain and not accretion.
+
+ISSUE
+Does land gradually added by the waters of a lake to adjoining titled land belong to the adjoining owner, despite free patents later issued to another?
+
+RULING
+Yes. In the SC's words:
+
+"Accretion as a mode of acquiring property under Article 457 of the Civil Code requires the concurrence of these requisites: (1) that the deposition of soil or sediment be gradual and imperceptible; (2) that it be the result of the action of the waters of the river (or sea); and (3) that the land where accretion takes place is adjacent to the banks of rivers (or the sea coast)."
+
+"Consequently, the lands held to be accretion lands could only benefit the Quisumbings, who own the property adjacent to the lands in controversy"
+
+"We hold, however, that in the light of the fraud attending the issuance of the free patents and titles to Pablito Meneses, said assertions crumble."
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- Republic v. CA, 131 SCRA 532: Laguna de Bay is a lake, and its bed is measured by its highest ordinary depth
+- Law of Waters of 1866, Art. 84: applied in the earlier possession case on accretions along lakes
+- Res judicata effect of the in rem registration decision
+
+RATIO DECIDENDI
+"[T]he lands held to be accretion lands could only benefit the Quisumbings, who own the property adjacent to the lands in controversy"
+
+FALLO
+"WHEREFORE, the petition in G.R. No. 82220 is DENIED while the petition in G.R. No. 83059 is GRANTED. The Decision dated August 31, 1987 of the Court of Appeals is AFFIRMED while its Resolution of February 23, 1988 insofar as it reduces the amount of damages awarded to the Quisumbing family is SET ASIDE. Costs against petitioners in G.R. No. 82220 and respondent Braulio Darum in G.R. No. 83059.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION ALONG LAKES
+(Study notes, not the Court's words)
+1. A lake is not the sea. Seashore rules do not apply to Laguna de Bay.
+2. Land above the highest ordinary depth is not part of the lake bed.
+3. The SC relied on earlier final findings and did not re-examine the requisites itself.
+4. Fraudulent titles cannot defeat the riparian owner's right.
