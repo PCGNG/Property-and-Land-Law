@@ -1,1 +1,33 @@
+FACTS
+The Tancincos own a titled fishpond bordering two rivers. They applied to register adjoining lots of almost four hectares as accretion. In 1951, their dikes had been moved toward the river bed, and the lots claimed were under water inside the fishpond.
 
+ISSUE
+Is an area enclosed by moving fishpond dikes into a river bed an accretion belonging to the riparian owner?
+
+RULING
+No. It remains part of the river bed. In the SC's words:
+
+"The requirement that the deposit should be due to the effect of the current of the river is indispensable. This excludes from Art. 457 of the New Civil Code all deposits caused by human intervention. Alluvion must be the exclusive work of nature."
+
+"Hence, the riparian owner does not acquire the additions to his land caused by special works expressly intended or designed to bring about accretion."
+
+"These lots were portions of the bed of the Meycauayan river and are therefore classified as property of the public domain under Article 420 paragraph 1 and Article 502, paragraph 1 of the Civil Code of the Philippines."
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- Art. 420(1) and Art. 502(1): rivers and river beds are public dominion
+- Cortes v. City of Manila: reason for the right of accretion
+
+RATIO DECIDENDI
+"Alluvion must be the exclusive work of nature."
+
+FALLO
+"WHEREFORE, the instant petition is GRANTED. The decision appealed from is hereby REVERSED and SET ASIDE. The private respondents are ordered to move back the dikes of their fishponds to their original location and return the disputed property to the river to which it belongs.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION
+(Study notes, not the Court's words)
+1. Reclamation by the owner is not accretion.
+2. Accretion compensates riparian owners for the risk of loss from the river.
+3. A river bed cannot be registered as private property.
+4. Bar tip: look for dikes, fill or other works designed to cause the addition.
