@@ -1,0 +1,33 @@
+FACTS
+The Cagayan River moved gradually eastward for 49 years, eroding land on the eastern bank, including Agustin's lot, and adding soil to the western bank owned or possessed by Melad and Binayug.
+
+After a 1968 flood, the river returned to its old bed and cut across the lands of Melad and Binayug, placing portions, including the accretions, on the eastern side. Agustin claimed them and drove the Melads and Binayug away.
+
+ISSUE
+Do riparian owners keep ownership of accretion that is later separated from their lands by a sudden change in the river's course?
+
+RULING
+Yes. In the SC's words:
+
+"Accretion benefits a riparian owner when the following requisites are present: (1) that the deposit be gradual and imperceptible; (2) that it resulted from the effects of the current of the water; and (3) that the land where accretion takes place is adjacent to the bank of a river"
+
+"The private respondents' ownership of the accretion to their lands was not lost upon the sudden and abrupt change of the course of the Cagayan River in 1968 or 1969 when it reverted to its old 1919 bed, and separated or transferred said accretions to the other side (or eastern bank) of the river. Articles 459 and 463 of the New Civil Code apply to this situation."
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- Art. 459 (avulsion)
+- Art. 463 (land separated or isolated by the current)
+- Republic v. CA, 132 SCRA 514, and Cortes v. City of Manila, 10 Phil. 567
+
+RATIO DECIDENDI
+"The private respondents have retained the ownership of the portion that was transferred by avulsion to the other side of the river."
+
+FALLO
+"WHEREFORE, the petition is denied for lack of merit. The decision of the Intermediate Appellate Court, now Court of Appeals, is hereby affirmed. Costs against the petitioners.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION AND AVULSION
+(Study notes, not the Court's words)
+1. Gradual deposit transfers ownership to the riparian owner.
+2. Sudden separation does not transfer ownership.
+3. Slow movement over many years remains alluvion even if the total area added is large.
