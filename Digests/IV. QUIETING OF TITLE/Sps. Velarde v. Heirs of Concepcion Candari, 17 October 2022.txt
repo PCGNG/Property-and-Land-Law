@@ -1,1 +1,36 @@
+FACTS
+Concepcion sold lots to Isagani with a right to repurchase within five years, did not repurchase, and later executed a quitclaim. Isagani also bought a lot from her sister. After Isagani died, Concepcion placed tenants on the lands, collected rentals and took the produce.
 
+Isagani's heirs filed a complaint captioned as quieting of title. Concepcion alleged fraud.
+
+ISSUE
+Is an action to quiet title the proper characterization of a suit where the alleged cloud consists of physical intrusion on the property?
+
+RULING
+No. It is an accion reivindicatoria. In the SC's words:
+
+"In Titong v. Court of Appeals, we emphatically ruled that physical intrusion is not a ground for quieting of title. With an allegation of a violation (physical intrusion) of a right (ownership), petitioners clearly do not seek a declaratory relief or mere removal of cloud over their title."
+
+"[T]he true nature of the action is not determined by the caption of the pleading, but by the allegations it contain."
+
+"[F]raud is not presumed"
+
+LEGAL BASIS
+- Civil Code, Arts. 476 and 477
+- Rules of Court, Rule 63
+- Civil Code, Art. 1607: judicial order before registering consolidated ownership
+- Titong v. Court of Appeals
+- Presumption of regularity of notarized documents
+
+RATIO DECIDENDI
+"[P]hysical intrusion is not a ground for quieting of title."
+
+FALLO
+"ACCORDINGLY, the Petition for Review on Certiorari is GRANTED. The Decision dated October 30, 2008 and the Resolution dated September 29, 2009 of the Court of Appeals-Cebu City in CA-G.R. CV No. 72998 are REVERSED. The Decision dated July 5, 2001 of the Regional Trial Court of Culasi, Antique, Branch 13, in Civil Case No. C-031 is REINSTATED. Petitioners [...] are declared as the true and rightful owners entitled to the possession of the disputed properties.
+SO ORDERED."
+
+REVIEW NOTES: ART. 476
+(Study notes, not the Court's words)
+1. A cloud arises from an instrument, record, claim, encumbrance or proceeding, not mere physical intrusion.
+2. The wrong caption did not defeat the suit; the court granted the relief the allegations supported.
+3. Ownership vested in the buyer when the seller failed to repurchase.
