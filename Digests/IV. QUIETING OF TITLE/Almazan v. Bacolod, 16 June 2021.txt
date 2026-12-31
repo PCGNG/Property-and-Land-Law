@@ -1,1 +1,35 @@
+FACTS
+Almazan co-owns titled land inherited from his grandfather. He found the Bacolods occupying it. They claimed to be tenants, relying on agrarian adjudication (PARAD and DARAB) decisions rendered against the Eranas, who had no relationship with Almazan.
 
+Almazan sued in the RTC for quieting of title, recovery and damages, alleging that those decisions clouded his title. The Bacolods contend that the matter belongs to the DARAB.
+
+ISSUE
+May agrarian decisions rendered in a case where the owner was not a party be alleged as a cloud on title in an action to quiet title before the RTC?
+
+RULING
+Yes. The RTC has jurisdiction. In the SC's words:
+
+"[T]he purpose of an action to quiet title is to secure a ruling that a claim of title to, or an interest in property, adverse to that of the plaintiff is invalid, so that the plaintiff and all others claiming rights under him/her may be perpetually liberated from any danger of a hostile claim."
+
+"There, the Court affirmed that a party who is not bound by a DARAB Decision which injuriously affects his/her interest, may vindicate his/her right through an action to quiet title."
+
+"[I]t is apparent that the allegations in the petitioner's Complaint make out an action to quiet title."
+
+LEGAL BASIS
+- Civil Code, Arts. 476 and 477
+- Green Acres Holdings v. Cabral: elements of a cloud on title
+- R.A. No. 6657, Sec. 50, and R.A. No. 3844, Secs. 7 and 10
+- Doctrine that jurisdiction is determined by the allegations in the complaint
+
+RATIO DECIDENDI
+"[A] party who is not bound by a DARAB Decision which injuriously affects his/her interest, may vindicate his/her right through an action to quiet title."
+
+FALLO
+"WHEREFORE, premises considered, the March 7, 2016 Decision and September 30, 2016 Resolution of the Court of Appeals in CA-G.R. SP No. 137591 are REVERSED and SET ASIDE. The case is REMANDED to the Regional Trial Court for a full resolution of the issues.
+SO ORDERED."
+
+REVIEW NOTES: ART. 476
+(Study notes, not the Court's words)
+1. A cloud has four elements: an instrument, record, claim, encumbrance or proceeding; apparently valid; actually invalid or unenforceable; and prejudicial to the title.
+2. A final decision can be a cloud against a person it does not bind.
+3. The SC ruled only on jurisdiction, not on whether the cloud was proven.
