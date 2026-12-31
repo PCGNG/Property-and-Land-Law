@@ -1,0 +1,31 @@
+FACTS
+Rodolfo bought a parcel of former public land from the Land Authority and obtained a title. His uncle and aunt, Brigido and Felicidad, sought reconveyance, claiming that he held it in trust for them. On appeal, they also claimed it as part of an abandoned river bed automatically belonging to them as adjoining owners.
+
+ISSUE
+Do adjoining owners automatically acquire an abandoned river bed by accession?
+
+RULING
+No. In the SC's words:
+
+"Had the petitioners proceeded to read the succeeding provisions of the Civil Code, they would not have missed Article 461 thereof which provides that 'river beds which are abandoned through the natural change in the course of the waters ipso facto belong to the owners of the land occupied by the new course' with the owners of the adjoining lots having the right to acquire them only after paying their value."
+
+The SC also noted that this theory could not be raised for the first time on appeal.
+
+LEGAL BASIS
+- Civil Code, Arts. 440 and 461
+- Rule that new issues cannot be raised on appeal
+- Ten-year prescription of reconveyance based on implied trust
+
+RATIO DECIDENDI
+"[R]iver beds which are abandoned through the natural change in the course of the waters ipso facto belong to the owners of the land occupied by the new course"
+
+FALLO
+"WHEREFORE, the decision of respondent court is AFFIRMED.
+SO ORDERED."
+
+REVIEW NOTES: CHANGE OF COURSE
+(Study notes, not the Court's words)
+1. Adjoining owners do not get the old bed automatically.
+2. It goes to those whose land the new course occupies.
+3. Adjoining owners may acquire it only by paying its value.
+4. The remark on Art. 461 is secondary to the reconveyance ruling.
