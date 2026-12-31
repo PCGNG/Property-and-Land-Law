@@ -1,0 +1,32 @@
+FACTS
+NRSI claimed two parcels by right of accretion, as adjoining its titled lands. It alleged that it authorized its officer, Cuevas, to apply for them, but Cuevas applied in his own name and assigned his rights to Tanjuatco, who obtained titles. The parcels formed part of the dried San Juan River bed. NRSI sought reconveyance.
+
+ISSUE
+May an adjoining owner claim land by accretion without proving its requisites, where the land formed part of a dried river bed?
+
+RULING
+No. In the SC's words:
+
+"[I]t is not enough to be a riparian owner in order to enjoy the benefits of accretion. One who claims the right of accretion must show by preponderant evidence that he has met all the conditions provided by law."
+
+"Said parcels of land formed part of the Dried San Juan River Bed, which under Article 502 (1) of the Civil Code rightly pertains to the public dominion."
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- Civil Code, Art. 502(1): rivers and their natural beds are of public dominion
+- Meneses v. CA, on the requisites of accretion
+- Doctrine on reconveyance and innocent purchasers for value
+
+RATIO DECIDENDI
+"[A]ccretion as a mode of acquiring property under Article 457 of the Civil Code requires the concurrence of the following requisites: (1) that the deposition of soil or sediment be gradual and imperceptible; (2) that it be the result of the action of the waters of the river; and (3) that the land where accretion takes place is adjacent to the banks of rivers."
+
+FALLO
+"WHEREFORE, the petition is DENIED. The Orders dated February 12, 2005 and July 1, 2005 of the Regional Trial Court of Calamba City, Branch 37, in Civil Case No. 2662-98-C are AFFIRMED. Costs against petitioner.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION AND RIVER BEDS
+(Study notes, not the Court's words)
+1. Being a riparian owner is not enough; all requisites must be proven.
+2. A dried river bed is not automatically alluvion.
+3. The SC also held that NRSI did not prove fraud or Cuevas's authority, and that Tanjuatco was an innocent purchaser for value.
+4. Bar tip: check whether the land was deposited gradually, or is simply a river bed that dried up.
