@@ -1,0 +1,35 @@
+FACTS
+A lot awarded to Pena's predecessor grew from 1,500 to 3,616.93 square meters by accretion. In an earlier case against another claimant, Mendoza, the SC upheld Pena's ownership of the whole area, including Lot 107, an accretion. Pena's heirs later obtained a patent and title over Lot 107 and sold it to Khemani.
+
+The Trinidads, claiming possession of 340 square meters since 1950, sued for review of the decree and reconveyance. Khemani contends that the earlier ruling bars the suit.
+
+ISSUE
+Does a prior ruling that an accretion belongs to the adjoining owner bar non-parties from claiming a portion of it based on their own long possession?
+
+RULING
+No. In the SC's words:
+
+"Thus, res judicata does not apply in the instant case there being no identity of parties and causes of action."
+
+"As a result, while Lot No. 107 may no longer be acquired under the provisions of the Public Land Act, it does not absolutely foreclose the possibility that, as a private property, a portion thereof (the Disputed Property) may have been acquired by respondents through acquisitive prescription under the Civil Code."
+
+LEGAL BASIS
+- Doctrine of res judicata
+- P.D. No. 1529, Sec. 32: review of decree of registration for actual fraud
+- Reconveyance based on implied trust
+- Assistant Executive Secretary v. CA (1989): the accretion no longer belonged to the Government
+
+The decision does not discuss Art. 457 in its ruling.
+
+RATIO DECIDENDI
+"[T]here is - between the first and the second actions" no identity of parties and causes of action sufficient for res judicata. In substance, the Trinidads rely on their own rights, not Mendoza's. (The second sentence is a summary, not the Court's words.)
+
+FALLO
+"WHEREFORE, the petition is DENIED. The July 31, 2000 Decision, and the January 8, 2001 Resolution of the Court of Appeals in CA-G.R. SP No. 55581 are AFFIRMED. The trial court is ORDERED to resume trial in Civil Case No. 1122 and to resolve the same with dispatch.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION
+(Study notes, not the Court's words)
+1. Accretion belonging to a private owner is private property, not public land.
+2. Unregistered or private accretion may be open to a prescription claim; the SC only recognized the possibility.
+3. The SC did not decide that the Trinidads own the portion.
