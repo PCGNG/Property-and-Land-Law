@@ -1,0 +1,34 @@
+FACTS
+Bagaipo owns a titled lot along the Davao River, and Lozano owns land on the opposite bank. Bagaipo claims that a flood changed the river's course, so she owns the old river bed and the portion now on Lozano's side. Lozano claims that Bagaipo's bank gradually eroded while soil was gradually deposited on his own.
+
+The banks on Bagaipo's side were high and sharp, while Lozano's bank was low and gently sloping.
+
+ISSUE
+Does land gradually removed from one bank and added to the opposite bank belong to the owner of the bank receiving it, instead of being governed by the rule on change of river course?
+
+RULING
+Yes. In the SC's words:
+
+"The decrease in petitioner's land area and the corresponding expansion of respondent's property were the combined effect of erosion and accretion respectively. Art. 461 of the Civil Code is inapplicable. Petitioner cannot claim ownership over the old abandoned riverbed because the same is inexistent."
+
+"In the absence of evidence that the change in the course of the river was sudden or that it occurred through avulsion, the presumption is that the change was gradual and was caused by alluvium and erosion."
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- Civil Code, Art. 461 (abandoned river beds), held inapplicable
+- Agustin v. IAC and C.N. Hodges v. Garcia
+
+RATIO DECIDENDI
+"Registration does not protect the riparian owner against the diminution of the area of his land through gradual changes in the course of the adjoining stream." (C.N. Hodges v. Garcia, as quoted by the SC)
+
+FALLO
+"WHEREFORE, the assailed decision dated June 30, 1994, of the Court of Appeals in C.A.-G. R. CV No. 37615, sustaining the judgment of the court a quo, is AFFIRMED. Costs against petitioner.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION, AVULSION, CHANGE OF COURSE
+(Study notes, not the Court's words)
+1. Gradual movement is alluvion and erosion; the receiving owner gains.
+2. Sudden movement must be proven; it is not presumed.
+3. Art. 461 needs a real abandoned bed caused by a natural change of course.
+4. A title does not protect against gradual loss.
+5. The unapproved private survey was given no probative value.
