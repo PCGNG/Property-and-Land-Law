@@ -1,1 +1,39 @@
+FACTS
+Rodolfo Sr. held a free patent title over a lot occupied by Napoleon. He donated the lot to Rodolfo Jr., who obtained a new title and subdivided it. Rodolfo Sr. then sued Napoleon to quiet title and recover possession, without sufficient proof of authority from his son.
 
+Napoleon counterclaimed to annul the patent and title for fraud and to recover the lot, although he had himself applied for a free patent over it.
+
+ISSUES
+1. May a donor who has transferred the property maintain an action to quiet title in place of the donee?
+2. May an occupant who admits that the land was public seek to annul another's free patent title?
+
+RULING
+No to both. In the SC's words:
+
+"An action for quieting of title is essentially a common law remedy grounded on equity."
+
+"In the absence of such legal or equitable title, or interest, there is no cloud to be prevented or removed."
+
+"[T]he party with the material interest in prosecuting the action for quieting of title and recovery of possession against Napoleon, et al. was Rodolfo, Jr., and not his father Rodolfo, Sr."
+
+"[O]nly the State, through the OSG, may properly sue for the cancellation of Rodolfo, Sr.'s free patent and OCT and seek the reversion of Lot 15326 to the public domain."
+
+LEGAL BASIS
+- Rules of Court, Rule 3, Secs. 2 and 3: real party in interest
+- C.A. No. 141, Sec. 101: reversion is brought by the Solicitor General
+- Jurisprudence on quieting of title, and Heirs of Kionisala v. Heirs of Dacut on reversion, nullity and reconveyance
+
+The decision does not quote Art. 476.
+
+RATIO DECIDENDI
+"In the absence of such legal or equitable title, or interest, there is no cloud to be prevented or removed."
+
+FALLO
+"ACCORDINGLY, the petitions in G.R. No. 248739 and G.R. No. 248505 are DENIED. The Decision dated October 18, 2018 and the Resolution dated July 5, 2019 of the Court of Appeals in CA-G.R. SP No. 149380 are hereby AFFIRMED with MODIFICATION, in that the counterclaim of Napoleon Ambagan and Philip Ambagan for the annulment of Free Patent No. (IV-1) 009894 and Original Certificate of Title No. M-4863 issued in the name of Rodolfo Serapion, Sr. is DISMISSED, without prejudice to the right of the State to file the appropriate action for reversion.
+SO ORDERED."
+
+REVIEW NOTES: ART. 476
+(Study notes, not the Court's words)
+1. The plaintiff must be the holder of the title or interest.
+2. Reversion, declaration of nullity and reconveyance are different from one another.
+3. The dismissal did not declare Rodolfo Sr.'s patent valid; the State may still sue.
