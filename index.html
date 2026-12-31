@@ -92,9 +92,14 @@
       transition: all 0.15s ease;
     }
 
-    button:hover {
+    button:hover:not(:disabled) {
       background: #eef4fb;
       border-color: var(--primary);
+    }
+
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
     }
 
     button.active {
@@ -110,7 +115,7 @@
       border-color: rgba(255, 255, 255, 0.35);
     }
 
-    .header-controls button:hover,
+    .header-controls button:hover:not(:disabled),
     .header-controls button.active {
       background: var(--accent);
       color: #1b2a41;
@@ -639,7 +644,11 @@
   <div class="pane pane-left">
     <div class="pane-header">
       <span>Syllabus</span>
-      <span id="repoLabel" style="font-size:0.75rem;color:#5c6f82;">Property-and-Land-Law</span>
+      <div class="meta-bar">
+        <button id="jumpBookmarkBtn" title="No bookmark saved yet" disabled>🔖 Bookmark</button>
+        <button id="jumpLastReadBtn" title="No read case saved yet" disabled>✓ Last Read</button>
+        <span id="repoLabel" style="font-size:0.75rem;color:#5c6f82;">Property-and-Land-Law</span>
+      </div>
     </div>
     <div class="pane-body">
       <input type="text" id="searchInput" class="search-box" placeholder="Search topic or case..." />
@@ -699,10 +708,102 @@
   state.notes = state.notes || {};
   state.richDigests = state.richDigests || {};
   state.highlights = state.highlights || {};
+  state.lastBookmarkId = state.lastBookmarkId || null;
+  state.lastReadId = state.lastReadId || null;
 
   function saveState() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     updateProgress();
+    updateJumpBookmarkButton();
+    updateJumpLastReadButton();
+  }
+
+  function getActiveBookmarkCase() {
+    if (state.lastBookmarkId && state.bookmarked[state.lastBookmarkId]) {
+      const found = allCases.find(c => c.id === state.lastBookmarkId);
+      if (found) return found;
+    }
+    const fallback = allCases.find(c => state.bookmarked[c.id]);
+    if (fallback) {
+      state.lastBookmarkId = fallback.id;
+      return fallback;
+    }
+    state.lastBookmarkId = null;
+    return null;
+  }
+
+  function updateJumpBookmarkButton() {
+    const btn = document.getElementById("jumpBookmarkBtn");
+    if (!btn) return;
+    const target = getActiveBookmarkCase();
+    if (target) {
+      btn.disabled = false;
+      btn.title = `Jump to last bookmark: #${target.num} ${target.title}`;
+    } else {
+      btn.disabled = true;
+      btn.title = "No bookmark saved yet";
+    }
+  }
+
+  function getActiveLastReadCase() {
+    if (state.lastReadId && state.read[state.lastReadId]) {
+      const found = allCases.find(c => c.id === state.lastReadId);
+      if (found) return found;
+    }
+    const readCases = allCases.filter(c => state.read[c.id]);
+    if (readCases.length) {
+      const fallback = readCases[readCases.length - 1];
+      state.lastReadId = fallback.id;
+      return fallback;
+    }
+    state.lastReadId = null;
+    return null;
+  }
+
+  function updateJumpLastReadButton() {
+    const btn = document.getElementById("jumpLastReadBtn");
+    if (!btn) return;
+    const target = getActiveLastReadCase();
+    if (target) {
+      btn.disabled = false;
+      btn.title = `Jump to last read: #${target.num} ${target.title}`;
+    } else {
+      btn.disabled = true;
+      btn.title = "No read case saved yet";
+    }
+  }
+
+  function jumpToCase(target) {
+    if (!target) return;
+
+    const searchInput = document.getElementById("searchInput");
+    if (searchInput && searchInput.value.trim()) {
+      searchInput.value = "";
+      renderSyllabus("");
+    }
+
+    const li = document.querySelector(`.case-item[data-id="${CSS.escape(target.id)}"]`);
+    if (li) {
+      let parent = li.parentElement;
+      while (parent && parent.id !== "syllabusContainer") {
+        if (parent.classList.contains("collapsed")) {
+          parent.classList.remove("collapsed");
+        }
+        parent = parent.parentElement;
+      }
+      li.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    loadOverview(target.subtopicObj);
+    loadCaseDigest(target);
+  }
+
+  function jumpToBookmark() {
+    jumpToCase(getActiveBookmarkCase());
+  }
+
+  function jumpToLastRead() {
+    jumpToCase(getActiveLastReadCase());
   }
 
   function sanitizeFilename(name) {
@@ -1326,9 +1427,16 @@
     bmBtn.title = state.bookmarked[caseObj.id] ? "Remove bookmark" : "Bookmark case";
     bmBtn.onclick = (e) => {
       e.stopPropagation();
-      state.bookmarked[caseObj.id] = !state.bookmarked[caseObj.id];
-      bmBtn.classList.toggle("bookmarked", state.bookmarked[caseObj.id]);
-      bmBtn.title = state.bookmarked[caseObj.id] ? "Remove bookmark" : "Bookmark case";
+      const nextState = !state.bookmarked[caseObj.id];
+      state.bookmarked[caseObj.id] = nextState;
+      if (nextState) {
+        state.lastBookmarkId = caseObj.id;
+      } else if (state.lastBookmarkId === caseObj.id) {
+        const remaining = allCases.find(c => state.bookmarked[c.id]);
+        state.lastBookmarkId = remaining ? remaining.id : null;
+      }
+      bmBtn.classList.toggle("bookmarked", nextState);
+      bmBtn.title = nextState ? "Remove bookmark" : "Bookmark case";
       saveState();
     };
 
@@ -1432,9 +1540,14 @@
     });
 
     updateProgress();
+    updateJumpBookmarkButton();
+    updateJumpLastReadButton();
   }
 
   // Event listeners
+  document.getElementById("jumpBookmarkBtn").onclick = jumpToBookmark;
+  document.getElementById("jumpLastReadBtn").onclick = jumpToLastRead;
+
   document.getElementById("searchInput").addEventListener("input", (e) => {
     renderSyllabus(e.target.value);
   });
@@ -1494,11 +1607,18 @@
 
   document.getElementById("markReadBtn").onclick = () => {
     if (!currentCase) return;
-    state.read[currentCase.id] = !state.read[currentCase.id];
+    const nextRead = !state.read[currentCase.id];
+    state.read[currentCase.id] = nextRead;
+    if (nextRead) {
+      state.lastReadId = currentCase.id;
+    } else if (state.lastReadId === currentCase.id) {
+      const readCases = allCases.filter(c => state.read[c.id]);
+      state.lastReadId = readCases.length ? readCases[readCases.length - 1].id : null;
+    }
     saveState();
     updateReadButton();
     const el = document.querySelector(`.case-item[data-id="${CSS.escape(currentCase.id)}"]`);
-    if (el) el.classList.toggle("read", state.read[currentCase.id]);
+    if (el) el.classList.toggle("read", nextRead);
   };
 
   document.getElementById("nextCaseBtn").onclick = () => {
