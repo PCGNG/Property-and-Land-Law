@@ -1,1 +1,31 @@
+FACTS
+The Grandes inherited titled land bounded by the Cagayan River. The current gradually added 19,964 square meters to it. They never registered the addition. The Calalungs had possessed it openly and adversely, under claim of ownership, since 1933 or 1934. The Grandes sued to quiet title and recover it in 1958.
 
+ISSUE
+Does an accretion to registered land automatically become registered land, so that others cannot acquire it by prescription?
+
+RULING
+No. In the SC's words:
+
+"We agree with the Court of Appeals that it does not, just as an unregistered land purchased by the registered owner of the adjoining land does not, by extension, become ipso facto registered land. Ownership of a piece of land is one thing, and registration under the Torrens system of that ownership is quite another."
+
+"The increment, therefore, never became registered property, and hence is not entitled or subject to the protection of imprescriptibility enjoyed by registered property under the Torrens system. Consequently, it was subject to acquisition through prescription by third persons."
+
+LEGAL BASIS
+- Civil Code, Art. 457 and old Civil Code, Art. 366 (accretion)
+- Land Registration Act (Act No. 496) and Cadastral Act
+- Act No. 190: law on prescription applied
+- Galindez v. Baguisa (CA), cited in the CA ruling quoted by the SC
+
+RATIO DECIDENDI
+"Ownership over the accretion received by the land adjoining a river is governed by the Civil Code. Imprescriptibility of registered land is provided in the registration law."
+
+FALLO
+"The decision of the Court of Appeals under review is hereby affirmed, with costs against the petitioners. So ordered."
+
+REVIEW NOTES: ALLUVION
+(Study notes, not the Court's words)
+1. The riparian owner becomes owner of the accretion by law.
+2. He must still register it to get Torrens protection against prescription.
+3. The Grandes first owned the accretion but lost it to the Calalungs by prescription.
+4. Compare: Reynante applied this rule. Nazareno and Republic v. CA involved man-made additions, which never became the adjoining owner's property.
