@@ -1,0 +1,33 @@
+FACTS
+The Carniyans' predecessor held a title over a lot bounded on the north by the Cagayan River. Apostol and others claimed that their own "motherland" lay between that lot and the river, and that an accretion of about 3.5 hectares attached to it. They relied mainly on tax declarations.
+
+ISSUE
+Who owns an accretion along a river: the registered owner of the lot bounded by the river, or one who claims an unproven intervening parcel?
+
+RULING
+The registered riparian owners, the Carniyans. In the SC's words:
+
+"The foregoing considerations indubitably show that the alleged 'motherland' claimed by private respondents is non-existent. The 'subject land' is an alluvial deposit left by the northward movement of the Cagayan River"
+
+"The increase in the area of petitioners' land, being an accretion left by the change of course or the northward movement of the Cagayan River does not automatically become registered land just because the lot which receives such accretion is covered by a Torrens title."
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- Ferrer-Lopez v. CA: a title prevails over tax declarations
+- Act No. 496 and P.D. No. 1529: effect of a decree of registration
+- Grande v. CA: accretion is not automatically registered
+
+RATIO DECIDENDI
+"[A]n accretion [...] does not automatically become registered land just because the lot which receives such accretion is covered by a Torrens title."
+
+FALLO
+"ACCORDINGLY, the petition is hereby GRANTED. The decision appealed from is REVERSED and SET ASIDE and judgment is hereby rendered DISMISSING Civil Case No. Br. III-373 for quieting of title and damages.
+Costs against private respondents.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION
+(Study notes, not the Court's words)
+1. Only the owner of land actually adjoining the bank gets the accretion.
+2. The claimant must prove that his land exists and adjoins the river.
+3. Tax declarations are weak against a title.
+4. The accretion must still be registered.
