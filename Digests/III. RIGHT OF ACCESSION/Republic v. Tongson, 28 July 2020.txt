@@ -1,0 +1,34 @@
+FACTS
+The Tongsons own two adjoining titled lots along the Aguisan River. They applied to register an adjacent 10,142-square-meter area, claiming that it was formed by accretion. They relied mainly on CENRO and DENR certifications. Ernesto Sr. testified that they had cultivated the area for years but could not say how or when it was formed.
+
+ISSUE
+Are government certifications and long cultivation sufficient to prove that the land sought to be registered was formed by alluvion?
+
+RULING
+No. In the SC's words:
+
+"[A]ccretion benefits a riparian owner when the following requisites are present: 1) That the deposit be gradual and imperceptible; 2) That it resulted from the effects of the current of the water; and 3) That the land where accretion takes place is adjacent to the bank of the river."
+
+"[A]n accretion does not automatically become registered land just because the lot that receives such accretion is covered by a Torrens Title. Ownership of a piece of land is one thing; registration under the Torrens system of that ownership is another."
+
+"The appropriate officer must testify on the facts stated, or other competent evidence must be adduced by the party relying on the certification, even if the application is unopposed by other possible claimants during trial."
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- Bagaipo v. CA, on the requisites of accretion
+- Republic v. De Tensuan, on the evidentiary value of government certifications
+- Delos Reyes v. Municipality of Kalibo, on ownership versus registration
+
+RATIO DECIDENDI
+"[I]t is incumbent upon respondents seeking judicial confirmation under land registration laws on a claim that the subject land is a product of accretion to establish the presence of the three cited requisites."
+
+FALLO
+"WHEREFORE, the petition is GRANTED. Accordingly, the September 30, 2016 Decision and July 20, 2017 Resolution of the Court of Appeals - Cebu City in CA-G.R. CV No. 04457 are SET ASIDE. Respondents' application for land registration is DENIED for failure to adequately substantiate their claim of accretion.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION
+(Study notes, not the Court's words)
+1. Elements: gradual and imperceptible deposit, caused by the current, on land adjoining the bank.
+2. Ownership arises by accretion, but a Torrens title over the old lot does not automatically register the addition.
+3. Size alone does not disprove accretion.
+4. Bar tip: distinguish ownership of the alluvion from proof needed to register it.
