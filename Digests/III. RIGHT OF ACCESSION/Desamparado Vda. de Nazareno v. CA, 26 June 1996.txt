@@ -1,1 +1,33 @@
+FACTS
+Land was formed from sawdust dumped by a lumber company into a dried-up creek and along the banks of the Cagayan River. Nazareno claimed it as accretion to his titled property, stating that it resulted from the dumping of boulders, soil and other filling materials. He had also filed a sales application for it with the Bureau of Lands, which treated it as public land.
 
+ISSUE
+Does land formed by the dumping of sawdust and filling materials belong to the adjoining owner as alluvion?
+
+RULING
+No. It is public land. In the SC's words:
+
+"It cannot be claimed, therefore, that the accumulation of such boulders, soil and other filling materials was gradual and imperceptible, resulting from the action of the waters or the current of the Balacanas Creek and the Cagayan River."
+
+"This excludes from Art. 457 of the Civil Code all deposits caused by human intervention. Putting it differently, alluvion must be the exclusive work of nature."
+
+"The mere filing of said Application constituted an admission that the land being applied for was public land"
+
+LEGAL BASIS
+- Civil Code, Art. 457 (accretion)
+- C.A. No. 141, Secs. 3 and 4: authority of the Director of Lands
+- Meneses v. CA, Republic v. CA (132 SCRA 514) and Hilario v. City of Manila
+
+RATIO DECIDENDI
+"[A]lluvion must be the exclusive work of nature."
+
+FALLO
+"WHEREFORE, the petition is DISMISSED for lack of merit.
+SO ORDERED."
+
+REVIEW NOTES: ALLUVION
+(Study notes, not the Court's words)
+1. Man-made accretion does not fall under Art. 457.
+2. It made no difference whether the company or Nazareno did the filling.
+3. Applying to buy land from the government admits that it is public.
+4. The SC agreed that administrative remedies had been exhausted, but still dismissed the petition.
