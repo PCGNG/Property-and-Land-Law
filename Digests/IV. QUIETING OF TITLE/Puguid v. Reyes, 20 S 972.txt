@@ -1,1 +1,25 @@
+FACTS
+Puguid claimed six hectares under an old cadastral court order covering land titled to Reyes. She filed a summary petition under Sec. 112 of the Land Registration Act for surrender of Reyes' duplicate title and registration of the order. Reyes opposed, asserting prescription, invalidity of the order and sales to innocent purchasers.
 
+ISSUE
+May a serious dispute over title be resolved through a summary petition under Sec. 112 instead of an ordinary action?
+
+RULING
+No. In the SC's words:
+
+"The proceedings provided in the Land Registration Act being summary in nature, they are inadequate for the litigation of issues properly pertaining to ordinary civil actions, thus, questions involving ownership of or title to a real property [...] should properly be ventilated in an ordinary proceeding." (Rehabilitation Finance Corp. v. Alto Surety, as quoted by the SC)
+
+LEGAL BASIS
+- Act No. 496, Sec. 112
+- Tangunan v. Republic: relief requires unanimity or no serious adverse claim
+
+RATIO DECIDENDI
+Where there is a serious adverse claim, the matter must be threshed out in an ordinary case. (Summary; quote the Ruling above.)
+
+FALLO
+"WHEREFORE, the appealed order of dismissal of October 19, 1962 is hereby affirmed. With costs."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. The decision does not rule on Arts. 476 to 479, prescription of quieting of title, or its requisites.
+2. By contrast, a contested title belongs in an ordinary action.
