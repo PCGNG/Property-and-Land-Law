@@ -1,1 +1,33 @@
+FACTS
+The Portics sold a lot with an apartment to Cristobal under an agreement that they would retain ownership until the balance of P155,000 was fully paid. A title was nevertheless issued to Cristobal. P55,000 remained unpaid. The Portics, who stayed in continuous possession, sued to remove the cloud created by Cristobal's title.
 
+ISSUE
+May sellers who retained ownership and remained in possession still sue to quiet title against a buyer holding a registered title?
+
+RULING
+Yes. In the SC's words:
+
+"Thus, lack of an actual certificate of title to a property does not necessarily bar an action to quiet title."
+
+"The mere issuance of the Certificate of Title in favor of Cristobal did not vest ownership in her."
+
+"[P]etitioners had been in continuous possession of the premises. For this reason, the action to quiet title has not prescribed."
+
+LEGAL BASIS
+- Civil Code, Art. 476
+- Civil Code, Art. 1544: registration without good faith does not give new title
+- Doctrine on contracts to sell
+- Chacon Enterprises v. CA: "title" does not necessarily mean a certificate of title
+
+RATIO DECIDENDI
+"[P]etitioners had been in continuous possession of the premises. For this reason, the action to quiet title has not prescribed."
+
+FALLO
+"WHEREFORE, the Petition is GRANTED. The challenged Decision and Resolution of the Court of Appeals are REVERSED and SET ASIDE. The Decision of the RTC of Valenzuela City in Civil Case No. 4935-V-96, dated September 23, 1999, is hereby REINSTATED. No pronouncement as to costs.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Parties: a person without a certificate of title may sue if he retains title.
+2. Prescription: no bar while the plaintiff is in possession.
+3. The reinstated RTC decision ordered reconveyance after the Portics reimburse what Cristobal had paid, which illustrates the idea in Art. 479.
