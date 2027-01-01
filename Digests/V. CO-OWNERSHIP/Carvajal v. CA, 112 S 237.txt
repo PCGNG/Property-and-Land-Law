@@ -1,1 +1,28 @@
+FACTS
+Five children inherited a lot. While partition proceedings were pending, Evaristo sold a specific portion to the Camarillos, and Estefanio sold the same portion to Carvajal. The Camarillos sued to eject Carvajal and collect rent.
 
+ISSUE
+May a buyer from one co-heir claim a specific portion of undivided inherited land before partition?
+
+RULING
+No. In the SC's words:
+
+"Unless a project of partition is effected, each heir cannot claim ownership over a definite portion of the inheritance."
+
+"He has no right to sell or alienate a concrete, specific, or determinate part of the thing in common to the exclusion of the other co-owners because his right over the thing is represented by an abstract or Ideal portion without any physical adjudication."
+
+LEGAL BASIS
+- Civil Code, Art. 493
+- Arts. 1078 and 1088
+- Santos v. Buenconsejo and Diversified Credit v. Rosado
+
+RATIO DECIDENDI
+"What a co owner may dispose of is only his undivided aliquot share, which shall be limited to the portion that may be allotted to him upon partition."
+
+FALLO
+"Accordingly, respondent court's judgment is set aside and judgment is hereby rendered dismissing the complaint of respondents-plaintiffs in the court below. No pronouncement as to costs."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Both sales were valid, but only as to whatever is allotted to each seller.
+2. Ejectment was premature; partition comes first.
