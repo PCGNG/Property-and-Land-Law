@@ -1,1 +1,30 @@
+FACTS
+Directo, her nephew Noceda and Maria, as heirs, extrajudicially partitioned a lot. Directo donated part of her share to Noceda. He later removed her fence and occupied her entire portion. Directo sued to recover it and revoke the donation. Noceda contends that they remain co-owners because the metes and bounds were never finally determined.
 
+ISSUE
+Does co-ownership remain where each heir's portion is concretely determined and identifiable, though not technically described?
+
+RULING
+No. In the SC's words:
+
+"In this case the source of co-ownership among the heirs was intestate succession. Where there are two or more heirs, the whole estate of the decedent is, before its partition, owned in common by such heirs subject to the payment of debts of the deceased."
+
+"There is no co-ownership where portion owned is concretely determined and identifiable, though not technically described, or that said portions are still embraced in one and the same certificate of title does not make said portions less determinable or identifiable, or distinguishable, one from the other, nor that dominion over each portion less exclusive, in their respective owners."
+
+LEGAL BASIS
+- Civil Code, Arts. 1078, 1079 and 1091
+- Art. 765: revocation of donation for ingratitude
+- Dela Cruz v. Cruz, 32 SCRA 307
+
+RATIO DECIDENDI
+"A partition legally made confers upon each heir the exclusive ownership of the property adjudicated to him."
+
+FALLO
+"WHEREFORE, the petition for review is hereby DENIED. Costs against appellant.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Succession is a source of co-ownership.
+2. Partition ends it and gives each heir a sole estate.
+3. Occupying the other's portion was usurpation and ingratitude.
