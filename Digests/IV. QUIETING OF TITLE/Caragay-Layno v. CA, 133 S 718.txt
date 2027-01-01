@@ -1,1 +1,31 @@
+FACTS
+Juliana and her father before her possessed a 3,732-square-meter portion for about 45 years. It was included in a title issued in 1947 to her cousin De Vera. She learned of this only in 1966, when De Vera's administrator demanded the land. Sued for recovery, she counterclaimed for reconveyance.
 
+ISSUE
+Is a possessor's claim for reconveyance, which in effect quiets title, barred because more than ten years have passed since the title was issued?
+
+RULING
+No. In the SC's words:
+
+"Prescription cannot be invoked against JULIANA for the reason that as lawful possessor and owner of the Disputed Portion, her cause of action for reconveyance which, in effect, seeks to quiet title to the property, falls within settled jurisprudence that an action to quiet title to property in one's possession is imprescriptible."
+
+"[M]ere possession of a certificate of title under the Torrens System is not conclusive as to the holder's true ownership of all the property described therein"
+
+LEGAL BASIS
+- Sapto v. Fabiana and Faja v. CA
+- Act No. 496 (Land Registration Act)
+- Reconveyance of wrongfully registered land
+- Laches
+
+RATIO DECIDENDI
+"[A]n action to quiet title to property in one's possession is imprescriptible."
+
+FALLO
+"WHEREFORE, the judgment under review is hereby REVERSED and SET ASIDE, and another one entered ordering private respondent Salvador Estrada, as Administrator of the Estate of the Deceased, Mariano de Vera, to cause the segregation of the disputed portion of 3,732 square meters forming part of Lot No. 1, Psu-24206, Case No. 44, GLRO Rec. No. 117, presently occupied by petitioner Juliana Caragay-Layno, and to reconvey the same to said petitioner. [...]
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. The period began, if at all, only when she learned of the adverse claim.
+2. Registration did not cover land wrongly included.
+3. Reconveyance was possible because no innocent purchaser had acquired the land.
