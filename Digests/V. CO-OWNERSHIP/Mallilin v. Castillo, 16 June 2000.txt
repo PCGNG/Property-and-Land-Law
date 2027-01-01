@@ -1,1 +1,34 @@
+FACTS
+Mallilin and Castillo, each married to another, allegedly cohabited and built a business, acquiring properties registered in Castillo's name. Mallilin sued for partition. Castillo contends that no co-ownership can exist because they could not marry each other, and that the suit attacks her titles.
 
+ISSUE
+May co-ownership exist between cohabiting parties who are incapacitated to marry each other?
+
+RULING
+Yes, as to properties acquired through actual joint contribution. In the SC's words:
+
+"There is thus co-ownership eventhough the couple are not capacitated to marry each other."
+
+"Co-ownership is a form of trust and every co-owner is a trustee for the other."
+
+On the titles:
+
+"On the premise that he is a co-owner, he can validly seek the partition of the properties in co-ownership and the conveyance to him of his share."
+
+LEGAL BASIS
+- Family Code, Art. 148
+- Civil Code, Art. 144 and Arts. 1452 and 1453
+- P.D. No. 1529, Sec. 48: no collateral attack on title
+
+RATIO DECIDENDI
+Under Art. 148, "properties acquired by them through their joint contribution of money, property or industry shall be owned by them in common in proportion to their contributions".
+
+FALLO
+"WHEREFORE, the amended decision of the Court of Appeals, dated May 7, 1998, is REVERSED and the case is REMANDED to the Regional Trial Court, Branch 59, Makati City for further proceedings on the merits.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Law is a source of co-ownership.
+2. Contributions are presumed equal absent contrary proof.
+3. The SC did not yet find that co-ownership existed; it must be proven.
