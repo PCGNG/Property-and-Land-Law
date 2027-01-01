@@ -1,1 +1,30 @@
+FACTS
+Brothers Eduardo, Anastacio and Camilo partitioned their parents' land. Eduardo's heirs later claimed that Camilo had moved the dikes and built a bamboo fence into about 1,200 square meters of their share. They sued to quiet title. Camilo claimed that the portion fell within his own share.
 
+ISSUE
+Is quieting of title the proper remedy for a boundary dispute?
+
+RULING
+No. In the SC's words:
+
+"[T]o avail the remedy of quieting of title, a plaintiff must show that there is an instrument, record, claim, encumbrance or proceeding which constitutes or casts a cloud, doubt, question or shadow upon the owner's title to or interest in real property."
+
+"[T]he construction of the bamboo fence enclosing the disputed property and the moving of earthen dikes are not the 'clouds' or 'doubts' which can be removed in an action for quieting of title."
+
+"An action to quiet title or to remove cloud may not be brought for the purpose of settling a boundary dispute."
+
+LEGAL BASIS
+- Civil Code, Art. 476
+- Old Rules of Court, Rule 64 (declaratory relief)
+- Ashurst v. McKenzie and Kilgannon v. Jenkinson (American cases)
+
+RATIO DECIDENDI
+"An action to quiet title or to remove cloud may not be brought for the purpose of settling a boundary dispute."
+
+FALLO
+"WHEREFORE, in view of the foregoing considerations, the instant petition is hereby DENIED and the Decision appealed from is AFFIRMED. Costs against petitioners."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. The partition agreement was not a cloud because both sides accepted it.
+2. The remedy is an adversarial action where outside evidence can fix the boundary.
