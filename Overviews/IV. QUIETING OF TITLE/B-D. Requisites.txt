@@ -1,0 +1,36 @@
+SYLLABUS
+
+---
+CODAL PROVISIONS
+
+---
+STUDY NOTES
+QUIETING OF TITLE
+(Study notes, not rulings)
+
+ART. 476
+Remove an existing cloud or quiet title; also prevent a cloud from being cast. The cloud is an instrument, record, claim, encumbrance or proceeding that looks valid but is invalid, ineffective, voidable or unenforceable, and may prejudice the title.
+
+ART. 477 (PARTIES)
+The plaintiff needs legal or equitable title to, or an interest in, the property. He need not be in possession.
+
+ART. 478
+The action may also be brought when a contract or other obligation affecting the property has been extinguished or has terminated, or has been barred by extinctive prescription.
+
+ART. 479
+The plaintiff must return the benefits received from the defendant, or reimburse expenses that redounded to the plaintiff's benefit.
+
+PRESCRIPTION
+Plaintiff in possession: does not prescribe.
+Plaintiff not in possession: generally treated as a real action over immovables with a 30-year period (Art. 1141). Check also prescription, repudiation of trust and laches on the facts.
+
+REQUISITES
+1. Legal or equitable title or interest.
+2. A cloud that appears valid but is actually invalid or inoperative.
+
+WHICH CASE FOR WHICH POINT
+Who may sue: Portic, Maestrado, Robles
+Lack of title: Secuya
+Possession and prescription: Portic, Maestrado, Caragay-Layno
+Co-ownership: Robles
+Wrong remedy: Aviles, and Puguid by contrast
