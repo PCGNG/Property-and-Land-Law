@@ -1,1 +1,30 @@
+FACTS
+Escolastica conveyed described portions of her lot to her three sons by separate deeds, but one title was issued in their three names. Each portion was declared separately for tax. Crisostomo sold his portion to the Sis. His brother Jose, who knew of the intended sale, sought to redeem it as co-owner.
 
+ISSUE
+Is there co-ownership where each owner's portion is already determined, although all are covered by one title?
+
+RULING
+No. In the SC's words:
+
+"There is no co-ownership when the different portions owned by different people are already concretely determined and separately identifiable, even if not yet technically described."
+
+"This situation makes inapplicable the provision on the right of redemption of a co-owner in the Civil Code"
+
+LEGAL BASIS
+- Civil Code, Art. 484
+- Art. 1623
+- De la Cruz v. Cruz
+- Doctrine that actual notice makes written notice superfluous
+
+RATIO DECIDENDI
+"After the physical division of the lot among the brothers, the community ownership terminated, and the right of preemption or redemption for each brother was no longer available."
+
+FALLO
+"WHEREFORE, the petition is GRANTED, the Decision of the Court of Appeals dated March 25, 1994 and its Resolutions dated March 24, 1995 and September 6, 1995 in CA-G.R. CV No. 30727 are ANNULLED and SET ASIDE. Civil Case No. 8023-P is DISMISSED for lack of merit. The decision of the Regional Trial Court of Pasay City, Branch 113, promulgated on August 29, 1989, is REINSTATED.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. One title does not by itself prove co-ownership.
+2. Co-ownership needs an undivided thing.
