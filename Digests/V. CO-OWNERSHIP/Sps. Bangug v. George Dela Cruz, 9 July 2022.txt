@@ -1,1 +1,30 @@
+FACTS
+Cayetana left land and seven children. One son, Severino, executed an affidavit claiming to be the sole heir and conveyed a titled portion to his son George. Descendants of two other children occupied parts of the land. George sued to recover possession. They claim co-ownership by inheritance.
 
+ISSUE
+May an heir holding a title eject other heirs from inherited land that has not been validly partitioned?
+
+RULING
+No. In the SC's words:
+
+"[F]rom the moment of the death of the decedent, and pending actual partition of the estate, the heirs become co-owners of such estate, each one having an undivided interest in the property to the extent of his or her share therein." (as explained by a civilist, adopted by the SC)
+
+"Petitioners, being recognized provisionally as co-owners, cannot be ejected from the subject property by respondent George, who is himself a co-owner."
+
+LEGAL BASIS
+- Civil Code, Art. 1078
+- Arts. 484, 485, 486 and 493
+- Anzures v. Spouses Ventanilla
+- Heirs of Cullado v. Gutierrez: provisional ruling on ownership
+
+RATIO DECIDENDI
+"[P]etitioners, as co-owners, should be allowed to use the thing owned in common to the extent that they do not injure the interest of the co-ownership or prevent the other co-owners from using it according to their rights."
+
+FALLO
+"WHEREFORE, the Petition is hereby GRANTED. Accordingly, the Decision dated November 5, 2020 and Resolution dated February 10, 2022 of the Court of Appeals in CA-G.R. SP No. 164563 are REVERSED and SET ASIDE. The Complaint filed by respondent George dela Cruz against petitioners [...] before the Municipal Trial Court in Cities, Ilagan City, Isabela is hereby DISMISSED for lack of cause of action.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Shares are presumed equal absent contrary proof.
+2. The finding of co-ownership was only provisional.
