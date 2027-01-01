@@ -1,1 +1,32 @@
+FACTS
+The Secuyas claimed a 3,000-square-meter portion of land through an old agreement in favor of Paciencia and a lost private deed of sale to their predecessor. The land was later sold to others and is now covered by Selma's title. The Secuyas, who had occupied the portion, sued to quiet title.
 
+ISSUE
+May occupants who cannot prove their title maintain an action to quiet title against a registered owner?
+
+RULING
+No. In the SC's words:
+
+"In an action to quiet title, the plaintiffs or complainants must demonstrate a legal or an equitable title to, or an interest in, the subject real property. Likewise, they must show that the deed, claim, encumbrance or proceeding that purportedly casts a cloud on their title is in fact invalid or inoperative despite its prima facie appearance of validity or legal efficacy."
+
+"While no time limit is imposed for the enforcement of rights under express trusts, prescription may, however, bar a beneficiary's action for recovery, if a repudiation of the trust is proven by clear and convincing evidence and made known to the beneficiary."
+
+"Clearly, petitioners do not have the requisite title to pursue an action for quieting of title."
+
+LEGAL BASIS
+- Civil Code, Arts. 476 and 477
+- Art. 1444 and the law on express trusts
+- Art. 709: effect of unregistered instruments on third persons
+
+RATIO DECIDENDI
+"[P]etitioners do not have the requisite title to pursue an action for quieting of title."
+
+FALLO
+"WHEREFORE, the Petition is hereby DENIED and the assailed Decision AFFIRMED. Costs against petitioners.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Two requisites: title or interest, and an invalid cloud.
+2. Long occupation without proof of ownership was not enough.
+3. The express trust had been repudiated by sale to a third person.
