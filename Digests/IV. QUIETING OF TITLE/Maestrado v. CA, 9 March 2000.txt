@@ -1,1 +1,31 @@
+FACTS
+The heirs of the Chaves spouses divided the estate, and Josefa and Carmen received and possessed Lot 5872. The lot was omitted from the court partition papers and stayed titled in the parents' names. The other heirs later signed quitclaims. Years afterwards, some demanded that the lot be distributed again. Josefa and Carmen sued to quiet title.
 
+ISSUES
+1. May possessors who are not the registered owners sue to quiet title?
+2. Is their action barred by prescription or laches?
+
+RULING
+They may sue, and the action is not barred. In the SC's words:
+
+"Persons having legal as well as equitable title to or interest in a real property may bring such action and 'title' here does not necessarily denote a certificate of title issued in favor of the person filing the suit. Moreover, if the plaintiff in an action for quieting of title is in possession of the property being litigated, such action is imprescriptible."
+
+"[L]aches does not apply in this case because petitioners' possession of the subject lot has rendered their right to bring an action for quieting of title imprescriptible"
+
+LEGAL BASIS
+- Civil Code, Art. 477
+- Faja v. CA: continuing right of a possessor
+- Doctrine on validity of oral partition
+- Quitclaims as valid waivers; fraud is never presumed
+
+RATIO DECIDENDI
+"[I]f the plaintiff in an action for quieting of title is in possession of the property being litigated, such action is imprescriptible."
+
+FALLO
+"WHEREFORE, the instant consolidated petitions are GRANTED. The Decision of the Court of Appeals, dated November 28, 1997, is hereby REVERSED and SET ASIDE. The petitioners' action praying for the quieting of their title of ownership over Lot No. 5872, located in Kauswagan, Cagayan de Oro, is granted. Cost against respondents.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. An oral partition can give sufficient title.
+2. The cloud arose when the demand letters were relayed, and suit followed promptly.
