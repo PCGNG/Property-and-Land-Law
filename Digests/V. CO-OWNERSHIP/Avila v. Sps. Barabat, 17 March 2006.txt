@@ -1,1 +1,30 @@
+FACTS
+Avila and her siblings inherited a lot, built their own houses on it and took possession of separate portions. Avila sold her house and share to the Barabats by a private document. She later sold them to her relatives, the Adlawans. Avila and her co-heirs claim a right to redeem as co-owners.
 
+ISSUE
+Does co-ownership still exist, giving a right of redemption, after the heirs have segregated and taken possession of their respective shares without a formal partition?
+
+RULING
+No. In the SC's words:
+
+"The regime of co-ownership exists when the ownership of an undivided thing or right belongs to different persons. By the nature of co-ownership, a co-owner cannot point to any specific portion of the property owned in common as his own because his share in it remains intangible and ideal."
+
+"Their respective shares were therefore physically determined, clearly identifiable and no longer ideal. Thus, the co-ownership had been legally dissolved."
+
+LEGAL BASIS
+- Civil Code, Art. 1082: an act ending indivision among co-heirs is partition
+- Art. 1079: purpose of partition
+- Arts. 1620 and 1623: legal redemption by a co-owner
+
+RATIO DECIDENDI
+"[O]nce a property is subdivided and distributed among the co-owners, the community ceases to exist and there is no more reason to sustain any right of legal redemption."
+
+FALLO
+"WHEREFORE, the petition is hereby DENIED. The July 30, 1999 decision and January 19, 2000 resolution of the Court of Appeals in CA-G.R. CV No. 50899 are AFFIRMED.
+Costs against petitioners.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Characteristic shown: shares are ideal, not physical.
+2. Actual segregation and possession can end co-ownership even without a formal deed.
