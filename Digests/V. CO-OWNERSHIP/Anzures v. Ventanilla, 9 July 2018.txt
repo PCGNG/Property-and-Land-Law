@@ -1,1 +1,30 @@
+FACTS
+Sisters Carolina and Erlinda acquired a lot with improvements, later titled in Carolina's name by agreement. Erlinda and her husband sued Fortunato, Carolina's widower, for unlawful detainer, claiming that the house was theirs and that he stayed by tolerance. Fortunato claimed sole ownership.
 
+ISSUE
+May a co-owner be ejected from the co-owned property on the theory that he stays by mere tolerance?
+
+RULING
+No. In the SC's words:
+
+"In a co-ownership, the undivided thing or right belong to different persons, with each of them holding the property pro indiviso and exercising [his] rights over the whole property. Each co-owner may use and enjoy the property with no other limitation than that he shall not injure the interests of his co-owners."
+
+"Corollarily, neither of the parties can assert exclusive ownership and possession of the same prior to any partition."
+
+LEGAL BASIS
+- Civil Code, Art. 494: right to demand partition
+- Nemo dat quod non habet
+- Quijano v. Amante
+
+RATIO DECIDENDI
+"Being a co-owner of the property as heir of Carolina, petitioner cannot be ejected from the subject property."
+
+FALLO
+"WHEREFORE, the petition is GRANTED. The July 24, 2015 Decision and the December 18, 2015 Resolution of the Court of Appeals, in CA-G.R. SP No. 136514, are REVERSED and SET ASIDE. The complaint for unlawful detainer is DISMISSED, without prejudice to the filing of the appropriate action.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Each co-owner has rights over the whole.
+2. The proper remedy is partition.
+3. Title in one name did not defeat the agreed co-ownership.
