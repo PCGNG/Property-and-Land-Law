@@ -1,1 +1,33 @@
+FACTS
+Lucio and his siblings inherited and possessed unregistered land. They entrusted tax payments to their half-brother Hilario. The land was mortgaged as though owned solely by Hilario and his wife, foreclosed by a rural bank, and sold to the Santos spouses, who obtained a free patent. The siblings sued to quiet title.
 
+ISSUE
+Do co-owners who remain in possession keep sufficient title to quiet title despite a co-owner's mortgage of the whole property?
+
+RULING
+Yes. In the SC's words:
+
+"It is essential for the plaintiff or complainant to have a legal or an equitable title to or interest in the real property which is the subject matter of the action. Also, the deed, claim, encumbrance or proceeding that is being alleged as a cloud on plaintiff's title must be shown to be in fact invalid or inoperative despite its prima facie appearance of validity or legal efficacy."
+
+"It is a fundamental principle that a co-owner cannot acquire by prescription the share of the other co-owners, absent any clear repudiation of the co-ownership."
+
+LEGAL BASIS
+- Civil Code, Arts. 476 and 477
+- Art. 493: a co-owner may alienate only his share
+- Art. 2085: mortgagor must be absolute owner
+- Art. 1137: 30-year prescription
+- Heirs of Nagano v. CA: a free patent over private land is void
+
+RATIO DECIDENDI
+"[A] co-owner cannot acquire by prescription the share of the other co-owners, absent any clear repudiation of the co-ownership."
+
+FALLO
+"WHEREFORE, the Petition is hereby GRANTED. The assailed Decision is REVERSED and SET ASIDE. Except as modified by the last paragraph of this Decision, the trial court's Decision is REINSTATED. No costs.
+SO ORDERED."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Repudiation needs unequivocal acts, knowledge by the other co-owners, and clear evidence.
+2. The mortgage and sale remained valid only as to Hilario's share.
+3. The free patent was void.
+4. The siblings were not guilty of laches.
