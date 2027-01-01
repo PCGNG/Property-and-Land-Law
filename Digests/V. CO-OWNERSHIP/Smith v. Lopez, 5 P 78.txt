@@ -1,1 +1,29 @@
+FACTS
+Smith and Reyes, co-owners of a gas business, did sanitary works on a house at the request of the father of the Lopez sisters, who cared for it. The sisters owned only half; the other half belonged to the heirs of Cruz, who were not sued.
 
+ISSUES
+1. May co-owners of a business sue in their own names to enforce their rights?
+2. Are co-owners of half a house liable for the whole cost of work on it in a suit where the other owners are not parties?
+
+RULING
+They may sue. The sisters are liable only for one-half. In the SC's words:
+
+"They acted as co-owners of the Philippine Gas Light Company. In their complaint they sought to enforce a legitimate right which they had as such coowners."
+
+"It would not be just or proper that the defendants should pay the whole amount of the claim but only one-half thereof, since they only owned half of the house wherein the work was done"
+
+LEGAL BASIS
+- Civil Code of 1889, Arts. 392 and following (co-ownership) and 1669
+- Arts. 1887, 1888, 1892 and 1893 (quasi-contract and agency)
+- Code of Civil Procedure, Secs. 114 and 277
+
+RATIO DECIDENDI
+A co-owner's liability here followed the extent of ownership, and a judgment could not bind co-owners who were not parties. (Summary; quote the Ruling above.)
+
+FALLO
+"[I]t is hereby adjudged and decreed that the defendants [...] pay to the plaintiffs in this case the sum of 1,358 pesos and 70 cents [...] The judgment appealed from, thus modified, is in all other respects hereby affirmed, without prejudice to the right of the plaintiffs to institute a separate action against the heirs and successors of the deceased Vicente F. Cruz"
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Co-ownership of a business did not create a separate juridical person here.
+2. Burdens follow shares (compare Art. 485).
