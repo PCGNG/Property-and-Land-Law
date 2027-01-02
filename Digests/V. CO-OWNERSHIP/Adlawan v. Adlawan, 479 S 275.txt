@@ -1,1 +1,29 @@
+FACTS
+Arnelito, claiming to be the illegitimate son and sole heir of Dominador, adjudicated to himself a titled house and lot. Dominador's wife had survived him, so her heirs also had a share. Arnelito sued Dominador's siblings, who had lived there since birth, for unlawful detainer.
 
+ISSUE
+May a co-owner who claims sole ownership invoke Art. 487 to eject occupants?
+
+RULING
+No. In the SC's words:
+
+"[P]etitioner cannot validly maintain the instant action considering that he does not recognize the co-ownership that necessarily flows from his theory of succession to the property of his father, Dominador."
+
+"[P]etitioner's action operates as a complete repudiation of the existence of co-ownership and not in representation or recognition thereof."
+
+LEGAL BASIS
+- Civil Code, Arts. 487, 998 and 1078
+- Baloloy v. Hular
+- Tolentino and Paras on Art. 487
+
+RATIO DECIDENDI
+"[W]here the suit is for the benefit of the plaintiff alone who claims to be the sole owner and entitled to the possession of the litigated property, the action should be dismissed."
+
+FALLO
+"WHEREFORE, the petition is DENIED. The September 23, 2003 Decision of the Court of Appeals in CA-G.R. SP No. 74921 which reinstated the February 12, 2002 Judgment of the Municipal Trial Court of Minglanilla, Metro Cebu, dismissing petitioner's complaint in Civil Case No. 392, and its January 8, 2004 Resolution, are AFFIRMED.
+SO ORDERED."
+
+REVIEW NOTES: RIGHTS OF A CO-OWNER
+(Study notes, not the Court's words)
+1. Art. 487 does not help one who denies the co-ownership.
+2. Compare Resuena, where the plaintiff did not claim to be sole owner.
