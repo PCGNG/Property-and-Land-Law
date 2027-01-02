@@ -1,1 +1,30 @@
+FACTS
+Borromeo co-owned two undivided lots with others. Resuena and others lived on portions, claiming permission from other co-owners that they did not prove. Borromeo demanded that they leave so he could expand his resort.
 
+ISSUE
+May one co-owner alone eject occupants from undivided property?
+
+RULING
+Yes. In the SC's words:
+
+"Article 487 of the Civil Code, which provides simply that '[a]ny one of the co-owners may bring an action in ejectment,' is a categorical and an unqualified authority in favor of respondent to evict petitioners"
+
+"When the action is brought by one co-owner for the benefit of all, a favorable decision will benefit them; but an adverse decision cannot prejudice their rights."
+
+LEGAL BASIS
+- Civil Code, Art. 487
+- Art. 1358: form of real rights over immovables
+- Art. 546: reimbursement, unavailable to tolerated occupants
+- Palarca v. Baguisi, departed from
+
+RATIO DECIDENDI
+"[A] co-owner may bring an action to exercise and protect the rights of all."
+
+FALLO
+"WHEREFORE, premises considered, the Petition is DENIED and the Decision of the Court of Appeals AFFIRMED. Costs against petitioners.
+SO ORDERED."
+
+REVIEW NOTES: RIGHTS OF A CO-OWNER
+(Study notes, not the Court's words)
+1. Tolerance by one co-owner did not establish a right to stay.
+2. Occupants by tolerance get no reimbursement as possessors in good faith.
