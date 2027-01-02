@@ -1,1 +1,27 @@
+FACTS
+Hular sued the Baloloys to quiet title, recover possession and annul their free patent title, asking to be declared sole owner. The land he claimed had come from his deceased father, and he had several siblings who were not joined.
 
+ISSUE
+May a co-owner sue to recover property for himself alone as sole owner without joining the other co-owners?
+
+RULING
+No. In the SC's words:
+
+"If the action is for the benefit of the plaintiff alone who claims to be the sole owner and entitled to the possession thereof, the action will not prosper unless he impleads the other co-owners who are indispensable parties."
+
+LEGAL BASIS
+- Civil Code, Arts. 487 and 1078
+- Rules of Court, Rule 3, Sec. 7: indispensable parties
+
+RATIO DECIDENDI
+"The absence of the respondent's siblings, as parties, rendered all proceedings subsequent to the filing thereof, including the judgment of the court, ineffective"
+
+FALLO
+"IN LIGHT OF ALL THE FOREGOING, the petition is GRANTED. The decisions of the Regional Trial Court and the Court of Appeals are REVERSED and SET ASIDE. The complaint of the respondent is DISMISSED. No costs.
+SO ORDERED."
+
+REVIEW NOTES: RIGHTS OF A CO-OWNER
+(Study notes, not the Court's words)
+1. The right to sue alone exists for the benefit of all.
+2. The Republic was also indispensable because a patent title was attacked.
+3. The SC also found that Hular failed to prove his claim.
