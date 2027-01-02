@@ -1,1 +1,35 @@
+FACTS
+While Alberto was working abroad, his wife Evelyn sold their conjugal house and lot to Bascuguin with a right to repurchase. Alberto's signature was forged. He sought to nullify the sale but had offered to return the price.
+
+ISSUE
+May one spouse alone dispose of conjugal property without the other's written consent?
+
+RULING
+No. The sale is void. In the SC's words:
+
+"The Family Code clearly states that dispositions or encumbrances of community or conjugal properties without the other spouse's written consent are void."
+
+"Therefore, for lack of written consent, the pacto de retro sale is void and it produces no legal effect."
+
+LEGAL BASIS
+- Family Code, Arts. 96 and 124
+- Civil Code, Arts. 166 and 173 (former rule, discussed for contrast)
+- Civil Code, Art. 1398 (mutual restitution)
+- Jader-Manalo v. Camaisa, Aggabao v. Parulan and PNB v. Reyes
+- Nacar v. Gallery Frames (interest)
+
+RATIO DECIDENDI
+"[D]ispositions or encumbrances of community or conjugal properties without the other spouse's written consent are void."
+
+FALLO
+"WHEREFORE, the Petition is DENIED for having shown no reversible error in the assailed decision. The Decision of the Court of Appeals in CA-G.R. CV No. 98529 is AFFIRMED.
+SO ORDERED."
+
+This kept the order that the price be returned with interest and the title restored.
+
+REVIEW NOTES: DISTINCTIONS
+(Study notes, not the Court's words)
+1. A co-owner may dispose of his ideal share without the others' consent (Art. 493).
+2. A spouse cannot do the same with conjugal property without written consent.
+3. This contrast is not discussed in the decision.
 
