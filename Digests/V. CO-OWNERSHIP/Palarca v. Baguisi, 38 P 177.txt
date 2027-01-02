@@ -1,1 +1,25 @@
+FACTS
+Palarca sued to eject Baguisi and others, claiming sole ownership. His deed did not validly convey the shares of several minors, so he was at most a co-owner with them.
 
+ISSUE
+Under the law then in force, may one co-owner sue in ejectment without joining the others?
+
+RULING
+No. In the SC's words:
+
+"We hold that a co-owner cannot maintain an action in ejectment without joining all other persons interested."
+
+LEGAL BASIS
+- Code of Civil Procedure, Sec. 114: real parties in interest and necessary parties
+
+RATIO DECIDENDI
+"[A] judgment in favor of the defendant would not be conclusive as against the other co-owners not parties to the suit, and thus the defendant in possession of the property might be harassed by as many succeeding actions of ejectment"
+
+FALLO
+"The judgment of the court below is aside, and the case is remanded for further proceedings in accordance with this opinion. No costs will be allowed on this appeal. So ordered."
+
+REVIEW NOTES
+(Study notes, not the Court's words)
+1. Historical rule only.
+2. Art. 487 now allows any co-owner to sue.
+3. The remand was mainly because the deciding judge had not heard or read all the testimony.
