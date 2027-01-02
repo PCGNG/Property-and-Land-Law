@@ -1,1 +1,32 @@
+FACTS
+Roman's heirs possessed his undivided lot. Segundina, another heir, sold a specific 364-square-meter portion to Mabalo. Mabalo entered it, demolished two houses and fenced it off. The heirs sued for forcible entry.
 
+ISSUE
+May a co-owner be ejected by other co-owners after forcibly taking exclusive possession of a specific portion of the common property?
+
+RULING
+Yes. In the SC's words:
+
+"[P]etitioner's right of possession as a co-owner does not automatically entitle her to immediately wrest possession of the common property or a portion thereof from its current occupants"
+
+"If a co-owner takes exclusive possession of a specific portion of the common property, which results in the exclusion or deprivation of another co-owner in prior possession, any co-owner may file an action for ejectment to evict the co-owner who wrested its possession by force."
+
+LEGAL BASIS
+- Civil Code, Arts. 486, 487 and 493
+- Art. 536: possession may not be acquired through force
+- Art. 539: respect for possession
+- Rules of Court, Rule 70, Sec. 1
+
+RATIO DECIDENDI
+"To evict a co-owner from the common property, the burden is on the plaintiff co-owner to prove that the defendant co-owner employed force, intimidation, threat, strategy, or stealth when they came into possession of the common property."
+
+FALLO
+"ACCORDINGLY, the Petition is DENIED. The Decision dated March 15, 2018 of the Court of Appeals in CA-G.R. SP No. 07450-MIN, is AFFIRMED with MODIFICATION. Petitioner Perlita Mabalo and all persons claiming rights under her are ordered to immediately VACATE the portion of land owned by the Heirs of Roman Babuyo [...] and to remove the improvements she introduced thereon. Meanwhile, the award of rent and attorney's fees are hereby DELETED.
+SO ORDERED."
+
+REVIEW NOTES: RIGHTS OF A CO-OWNER
+(Study notes, not the Court's words)
+1. A buyer of a co-owner's share becomes a co-owner.
+2. A sale of a specific portion before partition affects only the seller's ideal share.
+3. Use of the whole carries a duty to respect the others' equal use.
+4. A co-owner who peacefully occupies a portion and recognizes the co-ownership cannot be ejected.
