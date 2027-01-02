@@ -1,1 +1,17 @@
+GEMINI
+
+FACTS:
+Rosalia and five siblings, including Delia, co-owned a parcel of land registered in their names as co-owners. Without the knowledge or consent of the others, Rosalia sold the entire parcel to Celestino, who obtained the original certificate of title showing multiple co-owners and even sought court authority to cancel the title and transfer it solely to him. Years later, Delia and the other co-owners sued for recovery of their shares and partition. Celestino invoked prescription and laches.
+
+ISSUE:
+Does the sale of an entire co-owned property by one co-owner without the consent of the others divest the non-consenting co-owners of their shares, or bar their action for partition by prescription or laches?
+
+RULING & LEGAL BASIS:
+No. Applying Article 493 of the Civil Code and the maxim nemo dat quod non habet (no one can give what he does not have), the SC ruled that a co-owner may alienate only his undivided share. Under Article 494, no co-owner is obliged to remain in the co-ownership, and an action for partition is imprescriptible as long as co-ownership is recognized.
+
+RATIO DECIDENDI:
+A sale of the entire property by one co-owner without the others' consent is not null and void; it transfers only the seller's undivided interest, making the buyer a co-owner of the property. Neither prescription nor laches can bar the non-consenting co-owners' action for partition because they had no notice of the sale, and Celestino did not come to court with clean hands since he knew from the title that other co-owners existed.
+
+FALLO:
+Petition GRANTED; CA decision SET ASIDE; trial court decision ordering segregation/partition and restoration of shares REINSTATED.
 
