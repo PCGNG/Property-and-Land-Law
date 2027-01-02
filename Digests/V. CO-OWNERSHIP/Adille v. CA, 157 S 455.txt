@@ -1,1 +1,17 @@
+GEMINI DIGEST
+
+FACTS:
+Felisa sold her land under a pacto de retro sale but died before the redemption period expired, leaving children from two marriages—Rustico from the first marriage, and Emeteria, Teodorica, Domingo, Josefa, and Santiago (the Asejos) from the second. Rustico alone repurchased the land within the redemption period, executed a deed of extrajudicial partition falsely claiming to be the sole heir, and registered the title exclusively in his name in 1955. In 1974, the Asejos filed an action for partition and accounting, having discovered the registration only during the litigation.
+
+ISSUE:
+May a co-owner acquire exclusive ownership over co-owned property by redeeming it alone and registering it solely in his name?
+
+RULING & LEGAL BASIS:
+No. The SC held that Rustico's redemption did not terminate the existing co-ownership; it merely entitled him to collect reimbursement from the other co-owners for a necessary expense. Relying on Article 488 (right to compel co-owners to contribute to expenses of preservation) and Article 1456 (implied trust where property is acquired through mistake or fraud) of the Civil Code, the Court explained that registration is not a mode of acquiring ownership and that Rustico became a trustee of the property for the benefit of his co-heirs.
+
+RATIO DECIDENDI:
+A co-owner who redeems co-owned property inures to the benefit of all co-owners, subject to his right of reimbursement for necessary expenses under Article 488. Because fraud attended the registration, an implied trust arose under Article 1456. Moreover, prescription cannot terminate a co-ownership unless preceded by an unambiguous repudiation communicated to the other co-owners, which was absent here because the Asejos learned of the adverse title only during litigation.
+
+FALLO:
+Petition DENIED; CA decision AFFIRMED in toto. No pronouncement as to costs.
 
