@@ -1,1 +1,30 @@
+FACTS
+The Clemente siblings donated land on condition that a government hospital be built and the land be used only for it. Only a foundation was built. Socorro, widow and heir of one donor, sued to revoke the donation and recover the land for all the heirs. The estate had not been settled.
 
+ISSUE
+May one co-heir sue to recover common property without settling the estate or joining the other co-owners?
+
+RULING
+Yes. In the SC's words:
+
+"It has been settled that a co-heir or co-owner may bring suit without impleading all the other co-owners if the suit is for the benefit of all."
+
+"[E]ven before the settlement of the estate, an heir may file an action for reconveyance of possession as a co-owner thereof, provided that such heir recognizes and acknowledges the other co-heirs as co-owners of the property"
+
+LEGAL BASIS
+- Civil Code, Arts. 487 and 493
+- Arts. 764 and 1197 (revocation and period)
+- Spouses Mendoza v. Coronel and Catedrilla v. Lauron
+
+RATIO DECIDENDI
+A suit by one co-heir who recognizes the others and sues for their benefit may proceed without them. (Summary; quote the Ruling above.)
+
+FALLO
+"WHEREFORE, the petition is GRANTED. The 17 October 2014 Decision and the 14 August 2015 Resolution of the Court of Appeals in CA-G.R. CV No. 91522 are hereby REVERSED and SET ASIDE. The Regional Trial Court of Mauban, Quezon, Branch 64, is ORDERED to cause the cancellation by the Register of Deeds of Quezon of TCT No. T-51745 and the issuance, in lieu thereof, of the corresponding certificate of title in the name of the heirs [...]
+SO ORDERED."
+
+REVIEW NOTES: RIGHTS OF A CO-OWNER
+(Study notes, not the Court's words)
+1. Art. 487 covers all actions to recover possession.
+2. An heir may exercise acts of ownership before partition.
+3. The action was not barred by prescription or laches.
