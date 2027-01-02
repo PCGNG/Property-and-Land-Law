@@ -1,1 +1,17 @@
+GEMINI
+
+FACTS:
+Adalia and her three sisters co-owned four registered parcels of land in Caloocan City. They sold a 1/5 undivided share to their mother, Adela. Without informing her co-owners, Adela later sold that 1/5 share to Zenaida. Zenaida sent Adalia a letter enclosing a copy of the deed of sale. Subsequently, Zenaida sued Adalia for her share of building rentals. Within 30 days from receiving the summons and complaint (though more than 30 days after Zenaida's letter), Adalia sought to redeem the 1/5 share and consigned P10,000 in court.
+
+ISSUE:
+Does a written notice of sale sent by the vendee (buyer), enclosing a copy of the deed of sale, start the running of the 30-day period for legal redemption under Article 1623 of the Civil Code?
+
+RULING & LEGAL BASIS:
+No. The SC held that Article 1623 of the Civil Code expressly requires written notice from the vendor or prospective vendor, not from the vendee or any other person.
+
+RATIO DECIDENDI:
+Unlike Article 1524 of the old Civil Code, Article 1623 deliberately specifies that the written notice must come from the vendor or prospective vendor. The seller is in the best position to know who the co-owners are and to confirm the perfection and validity of the sale. Thus, Zenaida's letter as vendee did not trigger the 30-day period. However, because Adalia acquired actual knowledge upon receipt of the summons and promptly consigned the redemption price within 30 days, her exercise of legal redemption was valid and timely.
+
+FALLO:
+Petition GRANTED; CA decision REVERSED; RTC Branch 122 of Caloocan City ordered to give effect to Adalia's exercise of her right of legal redemption.
 
