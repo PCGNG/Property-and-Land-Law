@@ -1,1 +1,16 @@
+GEMINI
 
+FACTS:
+Mariano and his siblings (Crisanta, Elpidia, Efrina, Ireneo, and Artemio) inherited a parcel of land in Morong, Rizal as co-owners. Representing himself as the sole heir, Mariano sold the entire parcel to Tomas Claudio Memorial College (TCMC) without his siblings' knowledge or consent. The siblings filed an action for partition, claiming the sale affected only Mariano's undivided share. TCMC countered that the action was barred by prescription and res judicata.
+
+ISSUE:
+Does the sale of co-owned land by a co-heir posing as sole heir bar the remaining co-heirs from demanding partition through prescription?
+
+RULING & LEGAL BASIS:
+No. Citing Article 494 of the Civil Code, the SC reiterated that no prescription lies in favor of a co-owner or co-heir as long as he expressly or impliedly recognizes the co-ownership.
+
+RATIO DECIDENDI:
+A co-owner can only alienate his own undivided share in the property. Even if Mariano sold the entire lot to TCMC by misrepresenting himself as sole heir, the conveyance transferred only his share, leaving the co-ownership intact as to the other heirs. Consequently, the non-consenting heirs retain the imprescriptible right to demand partition under Article 494.
+
+FALLO:
+Petition DENIED; CA decision AFFIRMED, with costs against TCMC.
