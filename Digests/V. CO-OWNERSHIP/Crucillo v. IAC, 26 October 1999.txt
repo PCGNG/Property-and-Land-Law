@@ -1,1 +1,17 @@
+GEMINI
+
+FACTS:
+Balbino died leaving several heirs as co-owners of parcels of land. Over decades, the heirs separately possessed, improved, and declared distinct portions for tax purposes, reflecting an oral partition. Rafael, who occupied the ancestral house and its lot, sold his portion to the Noceda spouses, who took possession and had a new tax declaration issued in their name. The other heirs sued to annul the sale and tax declarations, asserting co-ownership and seeking legal redemption under Article 1623 of the Civil Code.
+
+ISSUE:
+May co-heirs exercise the right of legal redemption under Article 1623 over a portion sold by a fellow heir after an oral partition has already taken place?
+
+RULING & LEGAL BASIS:
+No. The SC upheld the existence of an oral partition among the heirs and validated Rafael's conveyance to the Noceda spouses. Because the co-ownership had already been terminated by partition, legal redemption under Articles 1620 and 1623 no longer applied.
+
+RATIO DECIDENDI:
+An oral partition among heirs is valid and binding when confirmed by long, separate, and exclusive possession of specific portions and independent acts of ownership (such as individual tax declarations). Once co-ownership is extinguished by partition, each heir becomes the sole owner of his allotted portion and may freely alienate it without triggering legal redemption rights in favor of former co-owners.
+
+FALLO:
+Petition DENIED; IAC decision upholding the validity of the sale to the Noceda spouses and denying legal redemption rights AFFIRMED.
 
