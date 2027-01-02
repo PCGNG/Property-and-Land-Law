@@ -1,1 +1,20 @@
+GEMINI
+
+NOTE ON SYLLABUS / TOPIC:
+This case does NOT involve co-ownership or Articles 485–494, 1620, or 1623 of the Civil Code. It is an election contest / remedial law case involving forum shopping (often mislisted in some property syllabi).
+
+FACTS:
+Barroso and Escobillo ran for mayor of Tampakan, Cotabato, and Barroso was proclaimed winner. Escobillo filed pre-proclamation cases before the Comelec and subsequently filed an election contest before the RTC. In his certification against forum shopping, Escobillo did not disclose the pending pre-proclamation cases. Barroso moved to dismiss the election contest for forum shopping, which the RTC denied.
+
+ISSUE:
+Should an election contest be dismissed for failure to disclose pending pre-proclamation cases in the certification against forum shopping?
+
+RULING & LEGAL BASIS:
+No. Applying Section 5, Rule 7 of the 1997 Rules of Civil Procedure with liberality, the SC held that an election contest is imbued with public interest, and technical rules of procedure should not defeat the determination of the electorate's true will.
+
+RATIO DECIDENDI:
+Unlike ordinary civil actions, election contests exist primarily to ascertain the lawful choice of the people. Where technical compliance with the forum shopping rule would frustrate this paramount public interest, courts may relax the rule.
+
+FALLO:
+Petition DISMISSED; RTC orders denying the motion to dismiss AFFIRMED.
 
