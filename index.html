@@ -205,6 +205,31 @@
       font-style: normal;
     }
 
+    .topic-pdf-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 8px 10px;
+      background: #f4f8fc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.82rem;
+      text-align: left;
+    }
+
+    .topic-pdf-bar input {
+      flex: 1 1 180px;
+      min-width: 140px;
+      padding: 4px 8px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      background: #ffffff;
+    }
+
     .doc-heading {
       margin: 14px 0 8px;
       color: var(--primary);
@@ -583,9 +608,9 @@
 
     iframe.pdf-viewer {
       width: 100%;
-      height: calc(100% - 8px);
+      height: calc(100% - 54px);
       border: none;
-      min-height: 450px;
+      min-height: 430px;
       background: #ffffff;
     }
 
@@ -661,6 +686,7 @@
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
       <div class="meta-bar">
+        <button id="toggleTopicPdfPathBtn" type="button" title="Link a repo PDF path for this subtopic">🔗 Repo PDF</button>
         <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic PDF in a new tab">↗ Open in New Tab</a>
       </div>
     </div>
@@ -698,6 +724,7 @@
   let currentSubtopic = null;
   let pdfMode = false;
   let casePdfMode = false;
+  let showTopicPdfBar = false;
   let fontScale = 1.5;
   let pendingSelection = null;
 
@@ -708,6 +735,7 @@
   state.notes = state.notes || {};
   state.richDigests = state.richDigests || {};
   state.highlights = state.highlights || {};
+  state.topicPdfOverrides = state.topicPdfOverrides || {};
   state.lastBookmarkId = state.lastBookmarkId || null;
   state.lastReadId = state.lastReadId || null;
 
@@ -716,6 +744,10 @@
     updateProgress();
     updateJumpBookmarkButton();
     updateJumpLastReadButton();
+  }
+
+  function getSubtopicKey(subtopicObj) {
+    return subtopicObj.subtopic_id || subtopicObj.overview_file || subtopicObj.subtopic_title || "default";
   }
 
   function getActiveBookmarkCase() {
@@ -798,13 +830,8 @@
     loadCaseDigest(target);
   }
 
-  function jumpToBookmark() {
-    jumpToCase(getActiveBookmarkCase());
-  }
-
-  function jumpToLastRead() {
-    jumpToCase(getActiveLastReadCase());
-  }
+  function jumpToBookmark() { jumpToCase(getActiveBookmarkCase()); }
+  function jumpToLastRead() { jumpToCase(getActiveLastReadCase()); }
 
   function sanitizeFilename(name) {
     return (name || "")
@@ -834,15 +861,11 @@
     const [head, ...body] = rows;
 
     let html = `<div class="md-table-wrap"><table class="md-table"><thead><tr>`;
-    head.forEach(cell => {
-      html += `<th>${parseInlineMarkdown(cell)}</th>`;
-    });
+    head.forEach(cell => { html += `<th>${parseInlineMarkdown(cell)}</th>`; });
     html += `</tr></thead><tbody>`;
     body.forEach(row => {
       html += `<tr>`;
-      head.forEach((_, idx) => {
-        html += `<td>${parseInlineMarkdown(row[idx] || "")}</td>`;
-      });
+      head.forEach((_, idx) => { html += `<td>${parseInlineMarkdown(row[idx] || "")}</td>`; });
       html += `</tr>`;
     });
     html += `</tbody></table></div>`;
@@ -931,7 +954,6 @@
 
   function renderDigestHtml(rawText, caseObj) {
     const lines = rawText.replace(/\r\n/g, "\n").split("\n");
-
     const sectionRegex = /^(?:#+\s*)?(?:\*\*)?(?:relevant\s+facts|facts|issue(?:\s*\/\s*issues?)?|issues|held\s*\/?\s*ruling(?:\s*&\s*doctrine)?|ruling(?:\s*&\s*doctrine)?|held|doctrine|ratio(?:\s+decidendi)?|fallo(?:\s*\/?\s*dispositive)?|dispositive(?:\s+portion)?|review\s+notes?|notes?)(?:\*\*)?\s*[:\-]?\s*(.*)$/i;
 
     const headerLines = [];
@@ -1157,6 +1179,8 @@
 
   function getOverviewPdfCandidates(subtopicObj) {
     const list = [];
+    const subKey = getSubtopicKey(subtopicObj);
+    if (state.topicPdfOverrides[subKey]) list.push(state.topicPdfOverrides[subKey]);
     if (subtopicObj.pdf_file) list.push(subtopicObj.pdf_file);
     const title = subtopicObj.subtopic_title || "";
     const clean = sanitizeFilename(title);
@@ -1180,6 +1204,48 @@
     return [...new Set(list)];
   }
 
+  function renderTopicPdfManagerBar(subtopicObj) {
+    if (!showTopicPdfBar) return "";
+    const subKey = getSubtopicKey(subtopicObj);
+    const savedPath = state.topicPdfOverrides[subKey] || "";
+    return `
+      <div class="topic-pdf-bar" id="topicPdfBar">
+        <span style="font-weight:700;color:var(--primary);">Repo PDF path:</span>
+        <input type="text" id="topicPdfPathInput" value="${escapeHtml(savedPath)}" placeholder="PDFs/My Study Notes.pdf" />
+        <button type="button" id="saveTopicPdfPathBtn">Save</button>
+        <button type="button" id="clearTopicPdfBtn">Clear</button>
+      </div>
+    `;
+  }
+
+  function wireTopicPdfManagerBar(subtopicObj) {
+    if (!showTopicPdfBar) return;
+    const subKey = getSubtopicKey(subtopicObj);
+    const saveBtn = document.getElementById("saveTopicPdfPathBtn");
+    const clearBtn = document.getElementById("clearTopicPdfBtn");
+    const input = document.getElementById("topicPdfPathInput");
+
+    if (saveBtn && input) {
+      saveBtn.onclick = () => {
+        const val = input.value.trim();
+        if (val) state.topicPdfOverrides[subKey] = val;
+        else delete state.topicPdfOverrides[subKey];
+        saveState();
+        pdfMode = true;
+        document.getElementById("pdfToggleBtn").classList.add("active");
+        loadOverview(subtopicObj);
+      };
+    }
+
+    if (clearBtn) {
+      clearBtn.onclick = () => {
+        delete state.topicPdfOverrides[subKey];
+        saveState();
+        loadOverview(subtopicObj);
+      };
+    }
+  }
+
   async function loadOverview(subtopicObj) {
     currentSubtopic = subtopicObj;
     const titleEl = document.getElementById("overviewTitle");
@@ -1193,31 +1259,37 @@
 
     if (pdfMode) {
       titleEl.textContent = `PDF: ${title}`;
+      const barHtml = renderTopicPdfManagerBar(subtopicObj);
       const candidates = getOverviewPdfCandidates(subtopicObj);
       const foundUrl = await findFirstExistingUrl(candidates);
       if (foundUrl) {
         openTabBtn.href = foundUrl;
         openTabBtn.style.display = "inline-flex";
-        container.innerHTML = `<iframe class="pdf-viewer" src="${foundUrl}"></iframe>`;
+        container.innerHTML = `${barHtml}<iframe class="pdf-viewer" src="${foundUrl}"></iframe>`;
       } else {
         openTabBtn.style.display = "none";
-        container.innerHTML = `<p class="empty-state">No overview PDF found in <code>PDFs/</code>.</p>`;
+        container.innerHTML = `${barHtml}<p class="empty-state">No PDF found in <code>PDFs/</code>. Upload it to <code>PDFs/</code> in GitHub or click <strong>🔗 Repo PDF</strong> to link its path.</p>`;
       }
+      wireTopicPdfManagerBar(subtopicObj);
       return;
     }
 
     openTabBtn.style.display = "none";
     titleEl.textContent = `Overview: ${title}`;
     const targetPath = subtopicObj.overview_file || `Overviews/${sanitizeFilename(title)}.txt`;
-    container.innerHTML = `<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
+    container.innerHTML = `${renderTopicPdfManagerBar(subtopicObj)}<p class="empty-state">Loading <code>${targetPath}</code>...</p>`;
+    wireTopicPdfManagerBar(subtopicObj);
     const text = await fetchText(targetPath);
 
+    const bodyHtml = text
+      ? `<div id="overviewText">${formatOverviewText(text)}</div>`
+      : `<p class="empty-state">No overview file found at <code>${targetPath}</code>.</p>`;
+    container.innerHTML = `${renderTopicPdfManagerBar(subtopicObj)}${bodyHtml}`;
+    wireTopicPdfManagerBar(subtopicObj);
+
     if (text) {
-      container.innerHTML = `<div>${formatOverviewText(text)}</div>`;
       const docKey = "overview:" + (subtopicObj.overview_file || subtopicObj.subtopic_id || subtopicObj.subtopic_title);
-      applySavedHighlights(container, docKey);
-    } else {
-      container.innerHTML = `<p class="empty-state">No overview file found at <code>${targetPath}</code>.</p>`;
+      applySavedHighlights(document.getElementById("overviewText"), docKey);
     }
   }
 
@@ -1281,9 +1353,7 @@
         updateNoteButton();
         updateSyllabusNoteIcon(caseObj.id);
       });
-      if (openNotes) {
-        textarea.focus();
-      }
+      if (openNotes) textarea.focus();
     }
     updateNoteButton();
   }
@@ -1291,10 +1361,7 @@
   function updateNoteButton() {
     const btn = document.getElementById("pinNoteBtn");
     const panel = document.getElementById("notePanel");
-    if (!currentCase) {
-      btn.classList.remove("active");
-      return;
-    }
+    if (!currentCase) { btn.classList.remove("active"); return; }
     const isOpen = panel && panel.style.display !== "none";
     const hasNote = !!(state.notes[currentCase.id] && state.notes[currentCase.id].trim());
     btn.classList.toggle("active", isOpen || hasNote);
@@ -1429,9 +1496,8 @@
       e.stopPropagation();
       const nextState = !state.bookmarked[caseObj.id];
       state.bookmarked[caseObj.id] = nextState;
-      if (nextState) {
-        state.lastBookmarkId = caseObj.id;
-      } else if (state.lastBookmarkId === caseObj.id) {
+      if (nextState) state.lastBookmarkId = caseObj.id;
+      else if (state.lastBookmarkId === caseObj.id) {
         const remaining = allCases.find(c => state.bookmarked[c.id]);
         state.lastBookmarkId = remaining ? remaining.id : null;
       }
@@ -1545,6 +1611,16 @@
   }
 
   // Event listeners
+  document.getElementById("toggleTopicPdfPathBtn").onclick = (e) => {
+    if (!currentSubtopic) {
+      alert("Select a subtopic in the syllabus first.");
+      return;
+    }
+    showTopicPdfBar = !showTopicPdfBar;
+    e.target.classList.toggle("active", showTopicPdfBar);
+    loadOverview(currentSubtopic);
+  };
+
   document.getElementById("jumpBookmarkBtn").onclick = jumpToBookmark;
   document.getElementById("jumpLastReadBtn").onclick = jumpToLastRead;
 
@@ -1577,9 +1653,7 @@
     if (!panel) return;
     const isOpening = panel.style.display === "none";
     panel.style.display = isOpening ? "block" : "none";
-    if (isOpening) {
-      document.getElementById("digestContainer").scrollTop = 0;
-    }
+    if (isOpening) document.getElementById("digestContainer").scrollTop = 0;
   };
 
   document.getElementById("fontUpBtn").onclick = () => {
@@ -1609,9 +1683,8 @@
     if (!currentCase) return;
     const nextRead = !state.read[currentCase.id];
     state.read[currentCase.id] = nextRead;
-    if (nextRead) {
-      state.lastReadId = currentCase.id;
-    } else if (state.lastReadId === currentCase.id) {
+    if (nextRead) state.lastReadId = currentCase.id;
+    else if (state.lastReadId === currentCase.id) {
       const readCases = allCases.filter(c => state.read[c.id]);
       state.lastReadId = readCases.length ? readCases[readCases.length - 1].id : null;
     }
