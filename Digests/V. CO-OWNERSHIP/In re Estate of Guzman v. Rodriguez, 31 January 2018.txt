@@ -1,1 +1,30 @@
+FACTS
+Anita and Reynaldo had a joint bank account. After Reynaldo died, his children claimed the funds. Anita showed that the exact amount used to open the account came from her own account in another bank on the same day. There was no survivorship agreement.
 
+ISSUE
+Are co-depositors conclusively co-owners in equal shares of the money in a joint account?
+
+RULING
+No. The equal share is only presumed, and Anita proved sole ownership. In the SC's words:
+
+"Under such setup, the depositors are joint owners or co-owners of the said account, and their share in the deposits shall be presumed equal, unless the contrary is proved."
+
+"Hence, the mere fact that an account is joint is not conclusive of the fact that the owners thereof have equal claims over the funds in question."
+
+LEGAL BASIS
+- Civil Code, Art. 485
+- Apique v. Fahnenstich
+- Rivera v. People's Bank (survivorship agreements)
+
+RATIO DECIDENDI
+"While the rule is that the shares of the owners of the joint account holders are equal, the same may be overturned by evidence to the contrary."
+
+FALLO
+"WHEREFORE, premises considered, the Petition is GRANTED. The Decision dated June 13, 2016 and Resolution dated March 3, 2017 of the Court of Appeals in CA-G.R. CV No. 105665 are REVERSED and SET ASIDE. Accordingly, the Order dated March 13, 2015 of the Regional Trial Court of Malabon City, Branch 74 is REINSTATED.
+SO ORDERED."
+
+REVIEW NOTES: DISTINCTIONS AND SOURCES
+(Study notes, not the Court's words)
+1. A joint account raises a presumption of co-ownership.
+2. The source of the funds may rebut it.
+3. Without a survivorship agreement, shares are determined by the evidence.
