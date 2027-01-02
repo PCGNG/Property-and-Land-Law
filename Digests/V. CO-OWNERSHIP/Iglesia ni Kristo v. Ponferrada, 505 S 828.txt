@@ -1,1 +1,31 @@
+FACTS
+The heirs of Enrique Santos sued INC to quiet title or recover land that INC claimed under its own title. Only one heir signed the verification and certification against forum shopping. The heirs alleged that they had been in possession.
 
+ISSUES
+1. May one co-owner act for the others in suing to recover the property?
+2. Had the action prescribed?
+
+RULING
+He may, and it had not. In the SC's words:
+
+"As such co-owners, each of the heirs may properly bring an action for ejectment, forcible entry and detainer, or any kind of action for the recovery of possession of the subject properties. Thus, a co-owner may bring such an action, even without joining all the other co-owners as co-plaintiffs, because the suit is deemed to be instituted for the benefit of all."
+
+"An action for quieting of title is imprescriptible until the claimant is ousted of his possession."
+
+LEGAL BASIS
+- Civil Code, Arts. 476, 477 and 487
+- Rules of Court, Rule 7, Secs. 4 and 5 (substantial compliance)
+- Vda. de Cabrera v. CA
+
+RATIO DECIDENDI
+"The commonality of their interest gave Enrique G. Santos the authority to inform the RTC on behalf of the other plaintiffs therein that they have not commenced any action or claim involving the same issues"
+
+FALLO
+"IN LIGHT OF ALL THE FOREGOING, the petition is DENIED. The decision of the Court of Appeals in CA-G.R. SP No. 72686 is AFFIRMED. Costs against petitioner.
+SO ORDERED."
+
+REVIEW NOTES: RIGHTS OF A CO-OWNER
+(Study notes, not the Court's words)
+1. Heirs are co-owners before adjudication.
+2. One may protect the common title.
+3. The SC did not decide who owns the land.
