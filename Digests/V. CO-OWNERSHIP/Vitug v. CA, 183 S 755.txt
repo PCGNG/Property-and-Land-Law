@@ -1,1 +1,35 @@
+FACTS
+Romarico and his wife Dolores opened a joint account with conjugal funds and agreed with the bank that upon the death of either, the money would belong solely to the survivor. Dolores died, leaving wills. Her executrix contended that the funds formed part of her estate.
+
+ISSUE
+Is a survivorship agreement over a joint account of commonly owned funds valid, so that the survivor becomes sole owner?
+
+RULING
+Yes. In the SC's words:
+
+"The conveyance in question is not, first or all, one of mortis causa, which should be embodied in a will."
+
+"[T]hat contract imposed a mere obligation with a term, the term being death. Such agreements are permitted by the Civil Code."
+
+"[W]hen the spouses Vitug opened savings account No. 35342-038, they merely put what rightfully belonged to them in a money-making venture."
+
+LEGAL BASIS
+- Civil Code, Art. 2010 (aleatory contracts)
+- Art. 1193 (obligations with a term)
+- Rivera v. People's Bank and Macam v. Gatmaitan
+- Presumption that property acquired during marriage is conjugal
+
+RATIO DECIDENDI
+"[T]he latter has acquired upon her death a vested right over the amounts under savings account No. 35342-038"
+
+FALLO
+"WHEREFORE, the decision of the respondent appellate court, dated June 29, 1987, and its resolution, dated February 9, 1988, are SET ASIDE.
+No costs.
+SO ORDERED."
+
+REVIEW NOTES: DISTINCTIONS AND SOURCES
+(Study notes, not the Court's words)
+1. A survivorship feature comes from contract, not from co-ownership itself.
+2. It may be annulled if used to hide an inofficious donation, defraud creditors or defeat a legitime.
+3. The case involved spouses, whose funds were conjugal.
 
