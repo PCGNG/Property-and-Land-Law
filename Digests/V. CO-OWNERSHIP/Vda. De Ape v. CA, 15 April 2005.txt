@@ -1,1 +1,17 @@
+GEMINI
+
+FACTS:
+Cleopas died leaving Lot No. 2319 to his eleven children, including Fortunato. Generosa purchased the portions occupied by several of Fortunato's siblings separately. Generosa also claimed that Fortunato, who was illiterate ("no read, no write"), sold his share to her under a receipt prepared by her son-in-law. Fortunato denied the sale and sought to exercise his right of legal redemption under Article 1623 over the shares sold by his siblings. Generosa argued that the delivery of the second owner's duplicate title constituted written notice to trigger the 30-day redemption period.
+
+ISSUE:
+Does the receipt signed by an illiterate co-owner prove a valid sale, and does a co-owner retain the right of legal redemption under Article 1623 when an informal partition has already occurred?
+
+RULING & LEGAL BASIS:
+No to both. On the sale, the SC held that for consent to be valid, it must be intelligent, free, and spontaneous; because Fortunato was illiterate, Generosa failed to prove the contract's terms were fully explained to him. On legal redemption, the SC ruled that Fortunato's heirs lost redemption rights due to the informal partition among the heirs.
+
+RATIO DECIDENDI:
+First, a contract of sale with an illiterate party is voidable/unenforceable for lack of intelligent consent unless the other party proves the terms were clearly explained before signing. Second, legal redemption under Articles 1620 and 1623 presupposes an existing co-ownership; once heirs informally partition the estate and occupy distinct portions, the right of legal redemption ceases.
+
+FALLO:
+Petition GRANTED in part; the alleged sale by Fortunato was declared invalid for lack of valid consent, while the claim for legal redemption over the siblings' shares was denied.
 
