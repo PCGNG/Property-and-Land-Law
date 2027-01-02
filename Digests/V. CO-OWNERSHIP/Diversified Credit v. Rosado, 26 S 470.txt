@@ -1,1 +1,17 @@
+GEMINI
+
+FACTS:
+A parcel of land was owned in common by several co-owners, including Rosado's spouse. A portion of the co-owned property was sold/transferred without the consent of all co-owners, leading to a dispute over whether the transferee acquired exclusive ownership of a specific physical portion or merely an undivided interest in the property.
+
+ISSUE:
+Does the alienation by a co-owner of a portion of co-owned property transfer ownership over a specific physical part prior to partition?
+
+RULING & LEGAL BASIS:
+No. Applying Article 493 of the Civil Code and the principle nemo dat quod non habet (no one can give what he does not have), the SC held that a co-owner's right before partition is limited to his ideal, undivided share.
+
+RATIO DECIDENDI:
+Until a partition is effected, no co-owner can claim ownership over any definite, concrete portion of the property held in common. Consequently, any alienation or encumbrance by a co-owner affects only his undivided share, and the transferee's right is limited to the portion that may be allotted to the transferor upon termination of the co-ownership.
+
+FALLO:
+Lower court decision declaring rights limited to the undivided share (subject to partition) AFFIRMED.
 
