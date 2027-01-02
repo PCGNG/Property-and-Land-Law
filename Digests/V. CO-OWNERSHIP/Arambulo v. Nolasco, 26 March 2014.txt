@@ -1,1 +1,17 @@
+GEMINI
+
+FACTS:
+Raul, Teresita, and their siblings co-owned two adjacent parcels of land in Manila with their sister Iraida. When Iraida died, her share passed to her husband Genaro and son Jeremy. All co-owners except Genaro and Jeremy agreed to sell the entire property. Relying on Article 491 of the Civil Code, Raul and Teresita sued to compel Genaro and Jeremy to consent to the sale, arguing that their refusal was prejudicial to the common interest.
+
+ISSUE:
+May the majority co-owners compel a dissenting co-owner to consent to the sale of his undivided share in co-owned property under Article 491 of the Civil Code?
+
+RULING & LEGAL BASIS:
+No. The SC held that Article 491 (alterations) does not govern the proposed sale of co-owned property; rather, Article 493 applies. Under Article 493, each co-owner has full ownership of his part and may alienate, assign, or mortgage it independently, with the effect limited to the portion allotted to him upon division.
+
+RATIO DECIDENDI:
+A co-owner is the absolute owner of his ideal or undivided share and cannot be forced to sell it against his will; each party is the sole judge of what is good for him. A sale by the other co-owners affects only their own shares, substituting the buyer as a new co-owner without affecting the dissenting co-owners' rights. The proper remedy for co-owners who wish to end the co-ownership is an action for partition under Article 494 (or sale and distribution of proceeds under Article 498 if essentially indivisible).
+
+FALLO:
+Petition DENIED without prejudice to the filing of an action for partition; CA decision AFFIRMED.
 
