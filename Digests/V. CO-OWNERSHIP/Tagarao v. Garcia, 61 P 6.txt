@@ -1,1 +1,34 @@
+FACTS
+Brothers Marcos and Ventura Garcia owned a parcel of land. After Ventura and his daughter Merced died, Marcos had it titled in his and his second wife's names, and they possessed it as owners for more than ten years. They later made fictitious transfers to relatives.
 
+Merced's three children sued for their share. Two were protected from prescription by their age. Resurreccion was already of age but claimed that the protection of her brothers also saved her.
+
+ISSUE
+Does the disability of some co-owners stop prescription from running against a co-owner who is not disabled, when their relation is a tenancy in common and not a joint tenancy?
+
+RULING
+No. In the SC's words:
+
+"The distinguishing feature between the one and the other [...] is that the surviving coowner in joint tenancy is subrogated in the rights of the deceased coowner immediately upon the death of the latter, by the mere fact of said death, but this does not take place in cases of tenancy in common which corresponds to what is known in our law as community of property (articles 392 et seq. of the Civil Code)."
+
+"[I]t is logical to conclude that the right of action of the plaintiff Resurreccion Tagarao is barred, and the fact that that of her brothers and coplaintiffs Serafin and Buenaventura Tagarao still subsists does not inure to her benefit."
+
+LEGAL BASIS
+- Civil Code of 1889, Arts. 392 and following (community of property) and Art. 400 (partition)
+- Civil Code of 1889, rule that each part owner owns his share and may alienate or mortgage it
+- Act No. 190, Secs. 40 to 42 (prescription and disability)
+- Moore v. Armstrong (Ohio)
+
+RATIO DECIDENDI
+Because each co-owner's right is separable, the disability of one does not protect another who is free to sue. (Summary; quote the Ruling above.)
+
+FALLO
+"For all the foregoing, the judgment appealed from is affirmed in so far as it favors the plaintiffs Serafin Tagarao and Buenaventura Tagarao [...] Said judgment is reversed as to the plaintiff Resurreccion Tagarao. So ordered."
+
+The brothers received two-twelfths of the lot or its value, with their share of the produce.
+
+REVIEW NOTES: DISTINCTIONS AND SOURCES
+(Study notes, not the Court's words)
+1. Source here: succession.
+2. Joint tenancy has survivorship; Philippine co-ownership does not carry it by operation of law.
+3. Separate opinions would have saved all three. They are not controlling.
